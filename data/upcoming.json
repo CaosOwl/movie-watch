@@ -1,6 +1,6 @@
 {
   "home_country": "CH",
-  "generated": "2026-11-28T12:58:16.704Z",
+  "generated": "2026-11-29T13:21:56.052Z",
   "movies": [
     {
       "tmdb_id": 1523140,
@@ -9,7 +9,7 @@
       "original_title": "Man of Tomorrow",
       "tagline": "",
       "overview": "Superman and Lex Luthor find themselves forced to work together—to a certain degree—against a much, much bigger threat when Brainiac sets his sights on Earth.",
-      "poster": "/ddGvmGaA2HSIEL9uqVCKcTMBQBE.jpg",
+      "poster": "/tYLgfKk3cEk7LskgxWyW37Nty01.jpg",
       "backdrop": "/lX2TpAZxdIus6cnMCDBOrs96NBY.jpg",
       "runtime": null,
       "genres": [
@@ -77,7 +77,7 @@
         "where": "World"
       },
       "trailer": null,
-      "match": 65,
+      "match": 64,
       "reasons": [
         "You like Science Fiction & Adventure",
         "Themes: superhero, based on comic, sequel"
@@ -106,8 +106,8 @@
         "Conrad Vernon"
       ],
       "writers": [
-        "William Steig",
         "Michael McCullers",
+        "William Steig",
         "Chris Meledandri"
       ],
       "cast": [
@@ -148,7 +148,7 @@
         },
         {
           "name": "Cody Cameron",
-          "character": "Pinocchio (voice)",
+          "character": "Pinocchio / Three Little Pigs (voice)",
           "photo": "/gmlav8ikKPojgvQOQ8vQSQt9hoj.jpg"
         }
       ],
@@ -327,7 +327,7 @@
       "title": "Godzilla x Kong: Supernova",
       "original_title": "Godzilla x Kong: Supernova",
       "tagline": "",
-      "overview": "Godzilla and Kong return in an all-new adventure as Earth's greatest titans face an unthinkable threat from beyond the stars. When an Apex cosmic predator sets its sights on Earth, only the combined might of monsters and humanity can avert total extinction.",
+      "overview": "Godzilla and Kong are back, bigger than ever. When a mysterious cosmic threat crashes on Earth, nature is turned on itself and catastrophic Titan activity breaks out all over the world. Kong is infected and turned into a foe, while Godzilla is faced with his deadliest opponent to date. Now people and the Titans must join forces to prevent a global disaster.",
       "poster": "/gEGDDG6QMDFZ1sV32CGxvzaVPnv.jpg",
       "backdrop": "/gLjZC1YGcujC82DF5subtEXWg7F.jpg",
       "runtime": null,
@@ -362,7 +362,7 @@
         {
           "name": "Delroy Lindo",
           "character": "Director Conway",
-          "photo": "/fmnE0pLaQPrWFlRHsHWehq2L8fq.jpg"
+          "photo": "/kLwUBBmEIdchrLqwsYzgLB2B6q5.jpg"
         },
         {
           "name": "Matthew Modine",
@@ -372,7 +372,7 @@
         {
           "name": "Alycia Debnam-Carey",
           "character": "",
-          "photo": "/Awcn5iv2Rwke3tXXFV67wIsFgXG.jpg"
+          "photo": "/upeSfJVt6IW0H8RzJ39iVHDh09d.jpg"
         },
         {
           "name": "Sam Neill",
@@ -394,7 +394,7 @@
         "where": "World"
       },
       "trailer": null,
-      "match": 55,
+      "match": 54,
       "reasons": [
         "You like Science Fiction & Adventure",
         "Themes: sequel"
@@ -643,6 +643,87 @@
       ]
     },
     {
+      "tmdb_id": 1231322,
+      "imdb_id": "tt32174149",
+      "title": "The Wandering Earth III",
+      "original_title": "流浪地球3（上）",
+      "tagline": "",
+      "overview": "The sun is about to be destroyed, and humans have built huge thrusters on the surface of the earth to find a new home. However, the road to the universe is full of dangers. In order to save the earth, young people from the wandering earth era stepped forward for the third time and started a life-and-death battle against time.",
+      "poster": "/7pNAki9AIaJGhNFOs8ePTFI0lDc.jpg",
+      "backdrop": "/cCzMePim8EXRHExizmBhJC063Ju.jpg",
+      "runtime": null,
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "category": "general",
+      "directors": [
+        "Frant Gwo"
+      ],
+      "writers": [
+        "Liu Cixin",
+        "Frant Gwo",
+        "Gong Geer"
+      ],
+      "cast": [
+        {
+          "name": "Wu Jing",
+          "character": "Liu Peiqiang",
+          "photo": "/s7DOAkkBII5JuS7CcjaifGnJZlG.jpg"
+        },
+        {
+          "name": "Shen Teng",
+          "character": "You Li",
+          "photo": "/h9l1fHqty8EdCqDWNWjO5tp48xZ.jpg"
+        },
+        {
+          "name": "Andy Lau Tak-wah",
+          "character": "Tu Hengyu",
+          "photo": "/eYZL8INePysNznxnRSDmPY9uiKc.jpg"
+        },
+        {
+          "name": "Li Xuejian",
+          "character": "Zhou Zhezhi",
+          "photo": "/22QFJKWJPNj3O3A6PdRKJc0qeKK.jpg"
+        },
+        {
+          "name": "Qu Chuxiao",
+          "character": "Liu Qi",
+          "photo": "/gaYaPnO6gRfEW4jeVWWno8fwPB2.jpg"
+        },
+        {
+          "name": "Ma Li",
+          "character": "",
+          "photo": "/qyZrvxKCUHMXTyrqXSi78X2Sgu8.jpg"
+        },
+        {
+          "name": "Michelle Yeoh",
+          "character": "",
+          "photo": "/klATAW2KEfV2Glm5uhWAhJWt2ip.jpg"
+        },
+        {
+          "name": "Li Guangjie",
+          "character": "Wang Lei",
+          "photo": "/snTfuCkX8Q1GHJJwB3UHQJt7KZs.jpg"
+        }
+      ],
+      "countries": [
+        "CN"
+      ],
+      "release": {
+        "date": "2027-02-06",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": null,
+      "match": 53,
+      "reasons": [
+        "You like Science Fiction & Adventure",
+        "Themes: based on novel or book"
+      ]
+    },
+    {
       "tmdb_id": 1177369,
       "imdb_id": "tt29873948",
       "title": "The Legend of Zelda",
@@ -743,9 +824,9 @@
         "Josh Greenbaum"
       ],
       "writers": [
-        "Dan Hernandez",
+        "Benji Samit",
         "Josh Gad",
-        "Benji Samit"
+        "Dan Hernandez"
       ],
       "cast": [
         {
@@ -864,7 +945,7 @@
         "where": "World"
       },
       "trailer": "https://www.youtube.com/watch?v=zG8TU7GTaoo",
-      "match": 48,
+      "match": 49,
       "reasons": [
         "You like Adventure & Action",
         "Themes: based on comic, sequel"
@@ -929,7 +1010,7 @@
         {
           "name": "Psalm West",
           "character": "Olly (voice)",
-          "photo": null
+          "photo": "/cD441qav5WxGGqRjDGXI3X6uQRc.jpg"
         },
         {
           "name": "James Austin Johnson",
@@ -1508,6 +1589,90 @@
       ]
     },
     {
+      "tmdb_id": 1195803,
+      "imdb_id": "tt29611136",
+      "title": "Wicker",
+      "original_title": "Wicker",
+      "tagline": "Marriage material.",
+      "overview": "When the ostracized Fisherwoman commissions a wicker husband from the local Basketmaker, her unexpected romance with the creation sparks jealousy and threatens the village's social order.",
+      "poster": "/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
+      "backdrop": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
+      "runtime": 105,
+      "genres": [
+        "Romance",
+        "Fantasy",
+        "Comedy"
+      ],
+      "category": "general",
+      "directors": [
+        "Eleanor Wilson",
+        "Alex Huston Fischer"
+      ],
+      "writers": [
+        "Ursula Wills-Jones",
+        "Alex Huston Fischer",
+        "Eleanor Wilson"
+      ],
+      "cast": [
+        {
+          "name": "Olivia Colman",
+          "character": "The Fisherwoman",
+          "photo": "/lawJUdbLb1YW0niaYjiVGR9IBG8.jpg"
+        },
+        {
+          "name": "Alexander Skarsgård",
+          "character": "The Wicker Husband",
+          "photo": "/6VNNddrSrIVgdzhXr4Zg89gmOzY.jpg"
+        },
+        {
+          "name": "Peter Dinklage",
+          "character": "The Basketmaker",
+          "photo": "/9CAd7wr8QZyIN0E7nm8v1B6WkGn.jpg"
+        },
+        {
+          "name": "Elizabeth Debicki",
+          "character": "The Tailor's Wife",
+          "photo": "/sJxj44aKdY0pjSIgnxBgMWLrQmw.jpg"
+        },
+        {
+          "name": "Marli Siu",
+          "character": "The Bottlewasher's Wife",
+          "photo": "/pNi3TfnnJuDz25m93Nr2AKIYV4R.jpg"
+        },
+        {
+          "name": "Nabhaan Rizwan",
+          "character": "The Tailor",
+          "photo": "/ljDpNmRnx9Mxe6DZbOMVZlGVXAN.jpg"
+        },
+        {
+          "name": "Richard E. Grant",
+          "character": "The Doctor",
+          "photo": "/92oaBntIXhndCxUXaGywUyILIIE.jpg"
+        },
+        {
+          "name": "Phil Daniels",
+          "character": "The Butcher",
+          "photo": "/6yNFNjo3cWEcuAUrl0CNQnAnQ5M.jpg"
+        }
+      ],
+      "countries": [
+        "GB",
+        "US"
+      ],
+      "release": {
+        "date": "2027-02-11",
+        "type": "Cinema",
+        "where": "CH"
+      },
+      "trailer": "https://www.youtube.com/watch?v=kA9NfV4pM_Q",
+      "match": 38,
+      "reasons": [
+        "You like Fantasy & Comedy",
+        "Starring Richard E. Grant (Wildwood)",
+        "Themes: based on novel or book, satirical"
+      ]
+    },
+    {
       "tmdb_id": 1384758,
       "imdb_id": "tt34512981",
       "title": "Ice Age: Boiling Point",
@@ -1583,7 +1748,7 @@
         "where": "World"
       },
       "trailer": "https://www.youtube.com/watch?v=uYtay82EPfk",
-      "match": 38,
+      "match": 37,
       "reasons": [
         "You like Adventure & Animation",
         "Themes: sequel"
@@ -1615,7 +1780,7 @@
         {
           "name": "Emily Blunt",
           "character": "Evelyn Abbott",
-          "photo": "/mjvs6fx2v9237HCLYZbgh3QQASb.jpg"
+          "photo": "/5nCSG5TL1bP1geD8aaBfaLnLLCD.jpg"
         },
         {
           "name": "Cillian Murphy",
@@ -1662,92 +1827,10 @@
         "where": "World"
       },
       "trailer": null,
-      "match": 37,
+      "match": 36,
       "reasons": [
         "You like Science Fiction & Horror",
         "Themes: sequel"
-      ]
-    },
-    {
-      "tmdb_id": 1492198,
-      "imdb_id": "tt37171180",
-      "title": "Artificial",
-      "original_title": "Artificial",
-      "tagline": "Save. Delete.",
-      "overview": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later.",
-      "poster": "/tD4JOGcI5SSBKSFo4coObYwRlxE.jpg",
-      "backdrop": "/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
-      "runtime": 140,
-      "genres": [
-        "History",
-        "Drama",
-        "Comedy"
-      ],
-      "category": "general",
-      "directors": [
-        "Luca Guadagnino"
-      ],
-      "writers": [
-        "Simon Rich"
-      ],
-      "cast": [
-        {
-          "name": "Andrew Garfield",
-          "character": "Sam Altman",
-          "photo": "/beO5YvbTjrr5yy8hW26KVDMSr35.jpg"
-        },
-        {
-          "name": "Yura Borisov",
-          "character": "Ilya Sutskever",
-          "photo": "/zLcD2UmXJG6m3qOQhNZs13SQRIp.jpg"
-        },
-        {
-          "name": "Jason Schwartzman",
-          "character": "Zeke",
-          "photo": "/gCjMdmW1DiPAClHVl4zHEIffIsE.jpg"
-        },
-        {
-          "name": "Cooper Koch",
-          "character": "Patrick",
-          "photo": "/vqSQfHQEUMad8ZkU4GtNXHdFip2.jpg"
-        },
-        {
-          "name": "Cooper Hoffman",
-          "character": "Greg Brockman",
-          "photo": "/yvrh3ayw2BJa1tJb3R6RzPVHPX1.jpg"
-        },
-        {
-          "name": "Monica Barbaro",
-          "character": "Mira Murati",
-          "photo": "/5vwytS9o5t8EINBGOGx677iowQi.jpg"
-        },
-        {
-          "name": "Billie Lourd",
-          "character": "Helen Toner",
-          "photo": "/1u8bZL6ZXu5iDbPO3Z0Spetyt34.jpg"
-        },
-        {
-          "name": "Zosia Mamet",
-          "character": "Tasha McCauley",
-          "photo": "/8G4n5CMVhzKfYworKrc9Pd2QjHm.jpg"
-        }
-      ],
-      "countries": [
-        "IT",
-        "GB",
-        "US"
-      ],
-      "release": {
-        "date": "2026-12-25",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": "https://www.youtube.com/watch?v=ufeJbTNq-BI",
-      "match": 36,
-      "reasons": [
-        "You like Comedy & Drama",
-        "Starring Jason Schwartzman (Spider-Man: Beyond the Spider-Verse)",
-        "Themes: silicon valley, based on true story, aftercreditsstinger"
       ]
     },
     {
@@ -1834,67 +1917,71 @@
       ]
     },
     {
-      "tmdb_id": 1421903,
-      "imdb_id": "tt35514120",
-      "title": "Werwulf",
-      "original_title": "Werwulf",
-      "tagline": "Every nightmare has a beginning.",
-      "overview": "A harrowing tale of devotion, damnation and the devil within.",
-      "poster": "/whdGCRa5giUYXPJy7wzUvxllM6i.jpg",
-      "backdrop": "/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
-      "runtime": 120,
+      "tmdb_id": 1138528,
+      "imdb_id": "tt28018076",
+      "title": "Bad Fairies",
+      "original_title": "Bad Fairies",
+      "tagline": "",
+      "overview": "Hidden beneath the streets of modern London exists a secret magical world powered by an ancient code that fairies have followed for centuries. But when a fearless gang of rule-breaking fairies accidentally transforms an ordinary tween into a fairy, they uncover a far bigger problem: the magic system itself is failing. With their world on the brink of collapse, the group's toughest renegade hero, Jayne Staplegun, must forge an unlikely alliance with the very human they transformed, embarking on a race against time through both London and the hidden magical realm. Together, they'll discover that saving magic may require breaking every rule in the book -proving that sometimes doing a little bad is the only way to do a whole lot of good.",
+      "poster": "/qv5bf7IXmVHpGE0TpYKA8tD2NFi.jpg",
+      "backdrop": "/tlaX8NISwLalsbhlnGHqFWIhQY2.jpg",
+      "runtime": 109,
       "genres": [
-        "Horror",
-        "Fantasy"
+        "Adventure",
+        "Animation",
+        "Comedy",
+        "Fantasy",
+        "Family"
       ],
-      "category": "horror",
+      "category": "animation",
       "directors": [
-        "Robert Eggers"
+        "Megan Nicole Dong"
       ],
       "writers": [
-        "Robert Eggers",
-        "Sjón"
+        "Deborah Frances-White",
+        "Zoë Tomalin",
+        "Toby Marlow"
       ],
       "cast": [
         {
-          "name": "Aaron Taylor-Johnson",
-          "character": "Man",
-          "photo": "/pFtHhih2XEaFaD3qOFyQW6q83br.jpg"
+          "name": "Cynthia Erivo",
+          "character": "Jayne Staplegun (voice)",
+          "photo": "/gIAXqZwZCBqkh2ppfAV4xcnMxki.jpg"
         },
         {
-          "name": "Lily-Rose Depp",
-          "character": "Woman",
-          "photo": "/pBv5Gz31kXaqNJFJEpihepzFncE.jpg"
+          "name": "Kylie Minogue",
+          "character": "Clowder (voice)",
+          "photo": "/sVe6DQ1iFlk4nad0Bd3WVVVj23P.jpg"
         },
         {
-          "name": "Willem Dafoe",
-          "character": "Old Hunter",
-          "photo": "/ui8e4sgZAwMPi3hzEO53jyBJF9B.jpg"
+          "name": "Ncuti Gatwa",
+          "character": "Butterwort (voice)",
+          "photo": "/vLFh9kdB2G06ugwYmRNpxiXhbN0.jpg"
         },
         {
-          "name": "Bodhi Rae Breathnach",
-          "character": "Daughter",
-          "photo": "/v4PXpYOKUQtcUCp85KAW2bIiS51.jpg"
+          "name": "Jonathan Groff",
+          "character": "Robin Goodfellow (voice)",
+          "photo": "/3kmnYKAzSc3Lp7iK5pcj97Hx9Cm.jpg"
         },
         {
-          "name": "Ralph Ineson",
-          "character": "One-Eyed Hunter",
-          "photo": "/sn3ONJw2pJxMHiCqPwvkaiWr5mc.jpg"
+          "name": "Catherine Tate",
+          "character": "Fairy Gothmother (voice)",
+          "photo": "/xqaqetDBODzlm4Yky99NOOzLstL.jpg"
         },
         {
-          "name": "Vidal Arzoni",
-          "character": "Man (young)",
-          "photo": "/dKyVt8FvccmqrMcP19aKGlnZykI.jpg"
+          "name": "Serrana Su-Ling Bliss",
+          "character": "Fei Chang (voice)",
+          "photo": "/h3FCGvanMlV6FQjE3p3TQ5llcNU.jpg"
         },
         {
-          "name": "Ned Dennehy",
-          "character": "Friar",
-          "photo": "/gSEtkD9YwYnIPbnagDc797kMVJ2.jpg"
+          "name": "James Acaster",
+          "character": "Stickers (voice)",
+          "photo": "/nSmGGHanMbYTFLWePqufd9TRrsp.jpg"
         },
         {
-          "name": "Jack Morris",
-          "character": "Young Hunter",
-          "photo": "/dQbK7ZBX1ERN2zxMnyWAkBmYAfX.jpg"
+          "name": "Dee Bradley Baker",
+          "character": "Groundbeef (voice)",
+          "photo": "/9oFnToDZWp0I484s7Ua1EzNQQ2m.jpg"
         }
       ],
       "countries": [
@@ -1902,15 +1989,97 @@
         "US"
       ],
       "release": {
-        "date": "2026-12-24",
+        "date": "2027-05-20",
         "type": "Release",
         "where": "World"
       },
-      "trailer": "https://www.youtube.com/watch?v=CL1EFACsWag",
+      "trailer": null,
       "match": 35,
       "reasons": [
-        "You like Horror & Fantasy",
-        "Themes: monster, creature, body horror"
+        "You like Adventure & Animation",
+        "Themes: witch"
+      ]
+    },
+    {
+      "tmdb_id": 1492198,
+      "imdb_id": "tt37171180",
+      "title": "Artificial",
+      "original_title": "Artificial",
+      "tagline": "Save. Delete.",
+      "overview": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later.",
+      "poster": "/tD4JOGcI5SSBKSFo4coObYwRlxE.jpg",
+      "backdrop": "/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
+      "runtime": 140,
+      "genres": [
+        "History",
+        "Drama",
+        "Comedy"
+      ],
+      "category": "general",
+      "directors": [
+        "Luca Guadagnino"
+      ],
+      "writers": [
+        "Simon Rich"
+      ],
+      "cast": [
+        {
+          "name": "Andrew Garfield",
+          "character": "Sam Altman",
+          "photo": "/beO5YvbTjrr5yy8hW26KVDMSr35.jpg"
+        },
+        {
+          "name": "Yura Borisov",
+          "character": "Ilya Sutskever",
+          "photo": "/zLcD2UmXJG6m3qOQhNZs13SQRIp.jpg"
+        },
+        {
+          "name": "Jason Schwartzman",
+          "character": "Zeke",
+          "photo": "/gCjMdmW1DiPAClHVl4zHEIffIsE.jpg"
+        },
+        {
+          "name": "Cooper Koch",
+          "character": "Patrick",
+          "photo": "/vqSQfHQEUMad8ZkU4GtNXHdFip2.jpg"
+        },
+        {
+          "name": "Cooper Hoffman",
+          "character": "Greg Brockman",
+          "photo": "/yvrh3ayw2BJa1tJb3R6RzPVHPX1.jpg"
+        },
+        {
+          "name": "Monica Barbaro",
+          "character": "Mira Murati",
+          "photo": "/5vwytS9o5t8EINBGOGx677iowQi.jpg"
+        },
+        {
+          "name": "Billie Lourd",
+          "character": "Helen Toner",
+          "photo": "/1u8bZL6ZXu5iDbPO3Z0Spetyt34.jpg"
+        },
+        {
+          "name": "Zosia Mamet",
+          "character": "Tasha McCauley",
+          "photo": "/8G4n5CMVhzKfYworKrc9Pd2QjHm.jpg"
+        }
+      ],
+      "countries": [
+        "IT",
+        "GB",
+        "US"
+      ],
+      "release": {
+        "date": "2026-12-25",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": "https://www.youtube.com/watch?v=ufeJbTNq-BI",
+      "match": 35,
+      "reasons": [
+        "You like Comedy & Drama",
+        "Starring Jason Schwartzman (Spider-Man: Beyond the Spider-Verse)",
+        "Themes: silicon valley, based on true story, aftercreditsstinger"
       ]
     },
     {
@@ -2064,70 +2233,66 @@
       ]
     },
     {
-      "tmdb_id": 1195803,
-      "imdb_id": "tt29611136",
-      "title": "Wicker",
-      "original_title": "Wicker",
-      "tagline": "Marriage material.",
-      "overview": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
-      "poster": "/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
-      "backdrop": "/r4DTGm1f1r23cyjRJ5kFMh7qYlj.jpg",
-      "runtime": 105,
+      "tmdb_id": 1421903,
+      "imdb_id": "tt35514120",
+      "title": "Werwulf",
+      "original_title": "Werwulf",
+      "tagline": "Every nightmare has a beginning.",
+      "overview": "A harrowing tale of devotion, damnation and the devil within.",
+      "poster": "/jRG1yzGvN0OC0Umon2mzLrFRVll.jpg",
+      "backdrop": "/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
+      "runtime": 120,
       "genres": [
-        "Romance",
-        "Fantasy",
-        "Comedy"
+        "Horror"
       ],
-      "category": "general",
+      "category": "horror",
       "directors": [
-        "Alex Huston Fischer",
-        "Eleanor Wilson"
+        "Robert Eggers"
       ],
       "writers": [
-        "Ursula Wills-Jones",
-        "Alex Huston Fischer",
-        "Eleanor Wilson"
+        "Robert Eggers",
+        "Sjón"
       ],
       "cast": [
         {
-          "name": "Olivia Colman",
-          "character": "The Fisherwoman",
-          "photo": "/lawJUdbLb1YW0niaYjiVGR9IBG8.jpg"
+          "name": "Aaron Taylor-Johnson",
+          "character": "Man",
+          "photo": "/pFtHhih2XEaFaD3qOFyQW6q83br.jpg"
         },
         {
-          "name": "Alexander Skarsgård",
-          "character": "The Wicker Husband",
-          "photo": "/6VNNddrSrIVgdzhXr4Zg89gmOzY.jpg"
+          "name": "Lily-Rose Depp",
+          "character": "Woman",
+          "photo": "/pBv5Gz31kXaqNJFJEpihepzFncE.jpg"
         },
         {
-          "name": "Peter Dinklage",
-          "character": "The Basketmaker",
-          "photo": "/9CAd7wr8QZyIN0E7nm8v1B6WkGn.jpg"
+          "name": "Willem Dafoe",
+          "character": "Old Hunter",
+          "photo": "/ui8e4sgZAwMPi3hzEO53jyBJF9B.jpg"
         },
         {
-          "name": "Elizabeth Debicki",
-          "character": "The Tailor's Wife",
-          "photo": "/sJxj44aKdY0pjSIgnxBgMWLrQmw.jpg"
+          "name": "Bodhi Rae Breathnach",
+          "character": "Daughter",
+          "photo": "/v4PXpYOKUQtcUCp85KAW2bIiS51.jpg"
         },
         {
-          "name": "Marli Siu",
-          "character": "The Bottlewasher's Wife",
-          "photo": "/pNi3TfnnJuDz25m93Nr2AKIYV4R.jpg"
+          "name": "Ralph Ineson",
+          "character": "One-Eyed Hunter",
+          "photo": "/sn3ONJw2pJxMHiCqPwvkaiWr5mc.jpg"
         },
         {
-          "name": "Nabhaan Rizwan",
-          "character": "The Tailor",
-          "photo": "/ljDpNmRnx9Mxe6DZbOMVZlGVXAN.jpg"
+          "name": "Vidal Arzoni",
+          "character": "Man (young)",
+          "photo": "/dKyVt8FvccmqrMcP19aKGlnZykI.jpg"
         },
         {
-          "name": "Richard E. Grant",
-          "character": "The Doctor",
-          "photo": "/92oaBntIXhndCxUXaGywUyILIIE.jpg"
+          "name": "Ned Dennehy",
+          "character": "Friar",
+          "photo": "/gSEtkD9YwYnIPbnagDc797kMVJ2.jpg"
         },
         {
-          "name": "Phil Daniels",
-          "character": "The Butcher",
-          "photo": "/6yNFNjo3cWEcuAUrl0CNQnAnQ5M.jpg"
+          "name": "Jack Morris",
+          "character": "Young Hunter",
+          "photo": "/dQbK7ZBX1ERN2zxMnyWAkBmYAfX.jpg"
         }
       ],
       "countries": [
@@ -2135,16 +2300,15 @@
         "US"
       ],
       "release": {
-        "date": "2027-02-11",
-        "type": "Cinema",
-        "where": "CH"
+        "date": "2026-12-24",
+        "type": "Release",
+        "where": "World"
       },
-      "trailer": "https://www.youtube.com/watch?v=kA9NfV4pM_Q",
-      "match": 33,
+      "trailer": "https://www.youtube.com/watch?v=CL1EFACsWag",
+      "match": 32,
       "reasons": [
-        "You like Fantasy & Comedy",
-        "Starring Richard E. Grant (Wildwood)",
-        "Themes: based on novel or book"
+        "You like Horror",
+        "Themes: monster, creature, body horror"
       ]
     },
     {
@@ -2383,6 +2547,86 @@
       ]
     },
     {
+      "tmdb_id": 1540936,
+      "imdb_id": "tt38120758",
+      "title": "Anything but Ghosts",
+      "original_title": "Anything but Ghosts",
+      "tagline": "",
+      "overview": "When a group of fame-seeking wannabe \"ghosthunters\" find themselves in over their heads, things spiral wildly and terrifyingly out of control.",
+      "poster": "/xOIlWYYR3lOJWuMTjAU5U1MDlpS.jpg",
+      "backdrop": "/6fgiG1e8zu7FHG7Wckp8I8syDtC.jpg",
+      "runtime": null,
+      "genres": [
+        "Horror",
+        "Comedy"
+      ],
+      "category": "horror",
+      "directors": [
+        "Curry Barker"
+      ],
+      "writers": [
+        "Curry Barker",
+        "Cooper Tomlinson"
+      ],
+      "cast": [
+        {
+          "name": "Curry Barker",
+          "character": "Mouse",
+          "photo": "/A16CxGKlkQYryoxGpxzKj4Wxk83.jpg"
+        },
+        {
+          "name": "Cooper Tomlinson",
+          "character": "Eddy",
+          "photo": "/vBMQbYT1DyWPCUp11dIiqZR9zhd.jpg"
+        },
+        {
+          "name": "Aaron Paul",
+          "character": "",
+          "photo": "/8Ac9uuoYwZoYVAIJfRLzzLsGGJn.jpg"
+        },
+        {
+          "name": "Bryce Dallas Howard",
+          "character": "",
+          "photo": "/6yhDkPXythZavS6Wk57XQ2sg5AW.jpg"
+        },
+        {
+          "name": "Violet McGraw",
+          "character": "",
+          "photo": "/dvErrHU0FVNP5GFkxJxZbNayC1x.jpg"
+        },
+        {
+          "name": "Matthew Lillard",
+          "character": "",
+          "photo": "/mIEKAfe0iC41RDXibbTy48LtNOi.jpg"
+        },
+        {
+          "name": "Chris Reinacher",
+          "character": "",
+          "photo": "/u0Rr9rEI8thUp9GE5OYZH7toagf.jpg"
+        },
+        {
+          "name": "Matty Finochio",
+          "character": "Scoot",
+          "photo": "/7I2iawz7YHZDbH15V4Om0Tdep9c.jpg"
+        }
+      ],
+      "countries": [
+        "US",
+        "AE"
+      ],
+      "release": {
+        "date": "2027-05-05",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": null,
+      "match": 30,
+      "reasons": [
+        "You like Horror & Comedy",
+        "Themes: supernatural, demon, paranormal investigation"
+      ]
+    },
+    {
       "tmdb_id": 1497464,
       "imdb_id": "tt26443610",
       "title": "Gatto",
@@ -2520,7 +2764,7 @@
         {
           "name": "Gracen Newton",
           "character": "Manny (voice)",
-          "photo": "/3eF4M0mIlPfgGwJSnEzkSobovpO.jpg"
+          "photo": "/4qkeWu62o0BxrYsRh147eIcQfZ5.jpg"
         },
         {
           "name": "Fred Armisen",
@@ -2705,86 +2949,162 @@
       ]
     },
     {
-      "tmdb_id": 1138528,
-      "imdb_id": "tt28018076",
-      "title": "Bad Fairies",
-      "original_title": "Bad Fairies",
+      "tmdb_id": 1588626,
+      "imdb_id": "tt34691287",
+      "title": "In a Holidaze",
+      "original_title": "In a Holidaze",
       "tagline": "",
-      "overview": "Hidden beneath the streets of modern London exists a secret magical world powered by an ancient code that fairies have followed for centuries. But when a fearless gang of rule-breaking fairies accidentally transforms an ordinary tween into a fairy, they uncover a far bigger problem: the magic system itself is failing. With their world on the brink of collapse, the group's toughest renegade hero, Jayne Staplegun, must forge an unlikely alliance with the very human they transformed, embarking on a race against time through both London and the hidden magical realm. Together, they'll discover that saving magic may require breaking every rule in the book -proving that sometimes doing a little bad is the only way to do a whole lot of good.",
-      "poster": "/qv5bf7IXmVHpGE0TpYKA8tD2NFi.jpg",
-      "backdrop": "/tlaX8NISwLalsbhlnGHqFWIhQY2.jpg",
-      "runtime": 109,
+      "overview": "After making a romantic mistake of epic proportions, an aimless twentysomething finds herself trapped in a holiday time-loop, forced to relive the same Christmas at her family’s cabin until she discovers what truly makes her happy.",
+      "poster": "/umvhsREOf98f4T6F1MIa6XlSJz6.jpg",
+      "backdrop": "/1fUaEYlsk9ep0ukHrDpiRLePfip.jpg",
+      "runtime": 107,
       "genres": [
-        "Animation",
-        "Comedy",
-        "Fantasy",
-        "Family"
+        "Science Fiction",
+        "Romance",
+        "Comedy"
       ],
-      "category": "animation",
+      "category": "general",
       "directors": [
-        "Megan Nicole Dong"
+        "Tiffany Paulsen"
       ],
       "writers": [
-        "Deborah Frances-White",
-        "Zoë Tomalin",
-        "Toby Marlow"
+        "Tiffany Paulsen",
+        "Christina Lauren"
       ],
       "cast": [
         {
-          "name": "Cynthia Erivo",
-          "character": "Jayne Staplegun (voice)",
-          "photo": "/gIAXqZwZCBqkh2ppfAV4xcnMxki.jpg"
+          "name": "Maddie Ziegler",
+          "character": "",
+          "photo": "/uYMtRyQS78el5XRLLnGBfMhVhif.jpg"
         },
         {
-          "name": "Kylie Minogue",
-          "character": "Clowder (voice)",
-          "photo": "/sVe6DQ1iFlk4nad0Bd3WVVVj23P.jpg"
+          "name": "Rob Lowe",
+          "character": "",
+          "photo": "/uY0u865QqHqT0YBtwdBXFfVI6Hr.jpg"
         },
         {
-          "name": "Ncuti Gatwa",
-          "character": "Butterwort (voice)",
-          "photo": "/vLFh9kdB2G06ugwYmRNpxiXhbN0.jpg"
+          "name": "Graham Phillips",
+          "character": "",
+          "photo": "/tDQQamh95HT4XcYJXyHzvT7QFE7.jpg"
         },
         {
-          "name": "Jonathan Groff",
-          "character": "Robin Goodfellow (voice)",
-          "photo": "/3kmnYKAzSc3Lp7iK5pcj97Hx9Cm.jpg"
+          "name": "Elias Kacavas",
+          "character": "",
+          "photo": "/4KzuVpFgp1MOzRBdOAfyIYS4blE.jpg"
         },
         {
-          "name": "Catherine Tate",
-          "character": "Fairy Gothmother (voice)",
-          "photo": "/xqaqetDBODzlm4Yky99NOOzLstL.jpg"
+          "name": "Patton Oswalt",
+          "character": "",
+          "photo": "/ljQvjbPmcIAl205Lb2Mu4CW8WO7.jpg"
         },
         {
-          "name": "Serrana Su-Ling Bliss",
-          "character": "Fei Chang (voice)",
-          "photo": "/h3FCGvanMlV6FQjE3p3TQ5llcNU.jpg"
+          "name": "Jackie Sandler",
+          "character": "",
+          "photo": "/7oLSJ2Ewlzg75m9dm2N9GqDQXvk.jpg"
         },
         {
-          "name": "James Acaster",
-          "character": "Stickers (voice)",
-          "photo": "/nSmGGHanMbYTFLWePqufd9TRrsp.jpg"
+          "name": "Gil Bellows",
+          "character": "",
+          "photo": "/eCOIv2nSGnWTHdn88NoMyNOKWyR.jpg"
         },
         {
-          "name": "Dee Bradley Baker",
-          "character": "Groundbeef (voice)",
-          "photo": "/9oFnToDZWp0I484s7Ua1EzNQQ2m.jpg"
+          "name": "Andrea Anders",
+          "character": "",
+          "photo": "/qFIuWcEunEnFsS82wkEP2aVrj9B.jpg"
         }
       ],
       "countries": [
-        "GB",
         "US"
       ],
       "release": {
-        "date": "2027-05-20",
+        "date": "2026-12-02",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": "https://www.youtube.com/watch?v=5f1H5Rk9l4o",
+      "match": 25,
+      "reasons": [
+        "You like Science Fiction & Comedy"
+      ]
+    },
+    {
+      "tmdb_id": 1566920,
+      "imdb_id": "tt39110207",
+      "title": "The Apothecary Diaries: The Late Lady's Treasure",
+      "original_title": "劇場版 薬屋のひとりごと 亡妃の秘宝",
+      "tagline": "A hidden truth, a final wish.",
+      "overview": "The emperor gives Jinshi an order: He must grant the final wish of a concubine who passed away five years ago by returning her to her homeland. In order to return her to her family, Jinshi examines the remains, only to discover that they're in pristine condition. To solve the mystery of the remains, Jinshi drags Maomao along on a journey to Binan-shu, the southern province ruled by the Bi clan. Maomao is excited to see herbs and medicines she has never seen before, but tensions are high in the area, as pirates are viciously trying to find the treasure their late leader hid away. On the day of the concubine's funeral, a huge incident occurs, triggering a chain of events that nobody could see coming.",
+      "poster": "/2EqHHvFwcJLG1cxJTTLwefO3dfT.jpg",
+      "backdrop": "/yOUg48i59CeX4Qd20ItYi8lTAW2.jpg",
+      "runtime": null,
+      "genres": [
+        "Animation",
+        "Drama",
+        "Mystery"
+      ],
+      "category": "animation",
+      "directors": [
+        "Norihiro Naganuma"
+      ],
+      "writers": [
+        "Natsu Hyūga",
+        "Yuko Kakihara"
+      ],
+      "cast": [
+        {
+          "name": "Aoi Yuki",
+          "character": "Maomao (voice)",
+          "photo": "/a5Mkd66GV1l3c9bZZtnvjUf33T2.jpg"
+        },
+        {
+          "name": "Takeo Otsuka",
+          "character": "Jinshi (voice)",
+          "photo": "/wqeAMR0HOGUPBXz0TCNxDR51cQy.jpg"
+        },
+        {
+          "name": "Katsuyuki Konishi",
+          "character": "Gaoshun (voice)",
+          "photo": "/nYM5cH6U7cp4x9dIzW0enmEKmeV.jpg"
+        },
+        {
+          "name": "Mariya Ise",
+          "character": "Mu Qing (voice)",
+          "photo": "/uMHWTKGolzzjXCiv20F0n8h2Pqu.jpg"
+        },
+        {
+          "name": "Nobuo Tobita",
+          "character": "Birō (voice)",
+          "photo": "/8p47dHvcEvr7CPYIHpxlQcpZmtm.jpg"
+        },
+        {
+          "name": "Kumiko Watanabe",
+          "character": "Shūu (voice)",
+          "photo": "/4Os8XPmWoF65Y6tUrIyffpQJyqL.jpg"
+        },
+        {
+          "name": "Hirofumi Nojima",
+          "character": "Bisen (voice)",
+          "photo": "/sKj8nGVxv4hci3xuZgiFYPZvaX5.jpg"
+        },
+        {
+          "name": "Kensho Ono",
+          "character": "Suija (voice)",
+          "photo": "/wUYJ3HIeygHfh4rAqupE4RPoG3W.jpg"
+        }
+      ],
+      "countries": [
+        "JP"
+      ],
+      "release": {
+        "date": "2026-12-11",
         "type": "Release",
         "where": "World"
       },
       "trailer": null,
-      "match": 25,
+      "match": 24,
       "reasons": [
-        "You like Animation & Fantasy",
-        "Themes: witch"
+        "You like Animation & Drama",
+        "Themes: detective, anime"
       ]
     },
     {
@@ -2860,326 +3180,11 @@
         "where": "World"
       },
       "trailer": "https://www.youtube.com/watch?v=6Z-78xNh2KI",
-      "match": 25,
+      "match": 24,
       "reasons": [
         "You like Thriller & Drama",
         "Starring Javier Bardem (Dune: Part Two)",
         "Themes: husband wife relationship"
-      ]
-    },
-    {
-      "tmdb_id": 1588626,
-      "imdb_id": "tt34691287",
-      "title": "In a Holidaze",
-      "original_title": "In a Holidaze",
-      "tagline": "",
-      "overview": "After making a romantic mistake of epic proportions, an aimless twentysomething finds herself trapped in a holiday time-loop, forced to relive the same Christmas at her family’s cabin until she discovers what truly makes her happy.",
-      "poster": "/7B4pJ0sZNJgIdFn4q5SiRnOIflZ.jpg",
-      "backdrop": "/1fUaEYlsk9ep0ukHrDpiRLePfip.jpg",
-      "runtime": 107,
-      "genres": [
-        "Science Fiction",
-        "Romance",
-        "Comedy"
-      ],
-      "category": "general",
-      "directors": [
-        "Tiffany Paulsen"
-      ],
-      "writers": [
-        "Tiffany Paulsen",
-        "Christina Lauren"
-      ],
-      "cast": [
-        {
-          "name": "Maddie Ziegler",
-          "character": "",
-          "photo": "/uYMtRyQS78el5XRLLnGBfMhVhif.jpg"
-        },
-        {
-          "name": "Rob Lowe",
-          "character": "",
-          "photo": "/uY0u865QqHqT0YBtwdBXFfVI6Hr.jpg"
-        },
-        {
-          "name": "Graham Phillips",
-          "character": "",
-          "photo": "/tDQQamh95HT4XcYJXyHzvT7QFE7.jpg"
-        },
-        {
-          "name": "Elias Kacavas",
-          "character": "",
-          "photo": "/4KzuVpFgp1MOzRBdOAfyIYS4blE.jpg"
-        },
-        {
-          "name": "Patton Oswalt",
-          "character": "",
-          "photo": "/ljQvjbPmcIAl205Lb2Mu4CW8WO7.jpg"
-        },
-        {
-          "name": "Jackie Sandler",
-          "character": "",
-          "photo": "/7oLSJ2Ewlzg75m9dm2N9GqDQXvk.jpg"
-        },
-        {
-          "name": "Gil Bellows",
-          "character": "",
-          "photo": "/eCOIv2nSGnWTHdn88NoMyNOKWyR.jpg"
-        },
-        {
-          "name": "Andrea Anders",
-          "character": "",
-          "photo": "/qFIuWcEunEnFsS82wkEP2aVrj9B.jpg"
-        }
-      ],
-      "countries": [
-        "US"
-      ],
-      "release": {
-        "date": "2026-12-02",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": "https://www.youtube.com/watch?v=5f1H5Rk9l4o",
-      "match": 24,
-      "reasons": [
-        "You like Science Fiction & Comedy"
-      ]
-    },
-    {
-      "tmdb_id": 1145110,
-      "imdb_id": "tt28228084",
-      "title": "King",
-      "original_title": "किंग",
-      "tagline": "",
-      "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
-      "poster": "/Aq5J3pzesN7WJLIzEkWD2b4FqV9.jpg",
-      "backdrop": "/mjiDUz5idO9LrJC40JphKmSqjfF.jpg",
-      "runtime": null,
-      "genres": [
-        "Action",
-        "Thriller"
-      ],
-      "category": "general",
-      "directors": [
-        "Siddharth Anand"
-      ],
-      "writers": [
-        "Sujoy Ghosh",
-        "Sagar Pandya",
-        "Suresh Nair"
-      ],
-      "cast": [
-        {
-          "name": "Shah Rukh Khan",
-          "character": "",
-          "photo": "/tKeQhSyXyzlzxNtxFq24iIvzXrC.jpg"
-        },
-        {
-          "name": "Suhana Khan",
-          "character": "",
-          "photo": "/iOwA7DenXjNqF9CpUnPoKeAZrRm.jpg"
-        },
-        {
-          "name": "Deepika Padukone",
-          "character": "",
-          "photo": "/rzvvBQ0r6oiqDdzcsdTRB7jN4Rx.jpg"
-        },
-        {
-          "name": "Abhishek Bachchan",
-          "character": "",
-          "photo": "/cALtfAvfUtS0Luf8MZaSiLfFRwd.jpg"
-        },
-        {
-          "name": "Jackie Shroff",
-          "character": "",
-          "photo": "/sVqe6VioM37LQwgQLd8wnC5vapK.jpg"
-        },
-        {
-          "name": "Rani Mukerji",
-          "character": "",
-          "photo": "/t82PAPb2ZGicWvHco72V2XEh0Lo.jpg"
-        },
-        {
-          "name": "Jaideep Ahlawat",
-          "character": "",
-          "photo": "/uILn4y8EWbMdeu71laMsh8zHY0M.jpg"
-        },
-        {
-          "name": "Anil Kapoor",
-          "character": "",
-          "photo": "/dwvnpiwg9m2zj0VHzlgzEotFl0G.jpg"
-        }
-      ],
-      "countries": [
-        "IN"
-      ],
-      "release": {
-        "date": "2026-12-24",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": null,
-      "match": 23,
-      "reasons": [
-        "You like Action & Thriller"
-      ]
-    },
-    {
-      "tmdb_id": 718833,
-      "imdb_id": "tt12574330",
-      "title": "Bokshi",
-      "original_title": "बोक्सी",
-      "tagline": "A witch is born twice.",
-      "overview": "Anahita, traumatised by the brutal disappearance of her mother, finds comfort in Shalini, her history teacher. On an unconventional school excursion to a mysterious prehistoric site, she confronts her terrifying destiny.",
-      "poster": "/iHYu4aCDIjnt6aa5WmKZvmDPJvh.jpg",
-      "backdrop": "/x7WIdVKmWpablnx6TJcrUprosAK.jpg",
-      "runtime": 142,
-      "genres": [
-        "Horror",
-        "Drama"
-      ],
-      "category": "horror",
-      "directors": [
-        "Bhargav Saikia"
-      ],
-      "writers": [
-        "Harsh Vaibhav"
-      ],
-      "cast": [
-        {
-          "name": "Prasanna Bisht",
-          "character": "Anahita",
-          "photo": "/2Y3yCH7EswDLekyoexZ7hxxfJiD.jpg"
-        },
-        {
-          "name": "Mansi Multani",
-          "character": "Shalini",
-          "photo": "/l6QOJLPK6ijdmDjln0u2CufakFC.jpg"
-        },
-        {
-          "name": "Swaroopa Ghosh",
-          "character": "Kadambari",
-          "photo": "/12p3p0GMDagVZvelK4RgZfZ3pJt.jpg"
-        },
-        {
-          "name": "Rohit Tiwari",
-          "character": "Lalit",
-          "photo": null
-        },
-        {
-          "name": "Sandeep Shridhar Dhabale",
-          "character": "Avinash",
-          "photo": null
-        },
-        {
-          "name": "Shernaz Patel",
-          "character": "Bokshi (voice)",
-          "photo": "/rmF9GXYp2gaXOtXhAs3cscv1604.jpg"
-        },
-        {
-          "name": "Siddharth Shaw",
-          "character": "Rishav",
-          "photo": null
-        },
-        {
-          "name": "Trishala Tamang",
-          "character": "Punam",
-          "photo": null
-        }
-      ],
-      "countries": [
-        "IN"
-      ],
-      "release": {
-        "date": "2026-12-04",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": "https://www.youtube.com/watch?v=_WKwVQnoutg",
-      "match": 23,
-      "reasons": [
-        "You like Horror & Drama",
-        "Themes: independent film, fantasy"
-      ]
-    },
-    {
-      "tmdb_id": 1266643,
-      "imdb_id": "tt18795088",
-      "title": "Day Drinker",
-      "original_title": "Day Drinker",
-      "tagline": "Step into the dark.",
-      "overview": "A private-yacht bartender encounters a mysterious, onboard guest. They soon find themselves entangled with a criminal figure and connected in ways no one saw coming.",
-      "poster": "/5n1ObdUbJH8Irlm48IpPmt1tdVb.jpg",
-      "backdrop": "/o57I2Z3OSYDGElMmyAxR3dH75eE.jpg",
-      "runtime": null,
-      "genres": [
-        "Action",
-        "Thriller"
-      ],
-      "category": "general",
-      "directors": [
-        "Marc Webb"
-      ],
-      "writers": [
-        "Zach Dean"
-      ],
-      "cast": [
-        {
-          "name": "Johnny Depp",
-          "character": "Mr. Kelly",
-          "photo": "/k2xt6EUxQDwYRKIyI4IBdZxfs8n.jpg"
-        },
-        {
-          "name": "Penélope Cruz",
-          "character": "Cara Lazaro",
-          "photo": "/n5SFgmvJSENQt8poE4qYacUnKOi.jpg"
-        },
-        {
-          "name": "Madelyn Cline",
-          "character": "",
-          "photo": "/6bFItWARGJFRrkhBaZtvLJf6VRQ.jpg"
-        },
-        {
-          "name": "Manu Ríos",
-          "character": "",
-          "photo": "/jl8Ezri774ZtvJmtoi4dLrgInpQ.jpg"
-        },
-        {
-          "name": "Arón Piper",
-          "character": "",
-          "photo": "/v4zaydubluolMYxKlzyQBfXCoP5.jpg"
-        },
-        {
-          "name": "Juan Diego Botto",
-          "character": "",
-          "photo": "/6iu1uNMl511ZmEn0y828ZeLiuox.jpg"
-        },
-        {
-          "name": "Anika Boyle",
-          "character": "",
-          "photo": "/cLHIxxGKWSTjOQB4CTjgnXMp0da.jpg"
-        },
-        {
-          "name": "Jean-Marc Barr",
-          "character": "Father Lyon",
-          "photo": "/65aLM2ZvBjJu2JWGSrTGHqXyc8w.jpg"
-        }
-      ],
-      "countries": [
-        "US",
-        "ES",
-        "GB"
-      ],
-      "release": {
-        "date": "2027-03-25",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": null,
-      "match": 22,
-      "reasons": [
-        "You like Action & Thriller"
       ]
     }
   ]

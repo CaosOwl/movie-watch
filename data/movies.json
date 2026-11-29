@@ -1,6 +1,6 @@
 {
   "home_country": "CH",
-  "generated": "2026-11-28T12:58:01.081Z",
+  "generated": "2026-11-29T13:21:43.505Z",
   "movies": [
     {
       "imdb_id": "tt1457767",
@@ -112,8 +112,8 @@
       "trailer": "https://www.youtube.com/watch?v=k10ETZ41q5o",
       "ratings": {
         "tmdb": {
-          "value": 7.544,
-          "votes": 13339
+          "value": 7.545,
+          "votes": 13341
         },
         "imdb": null,
         "metascore": null,
@@ -3659,7 +3659,7 @@
             27,
             9648
           ],
-          "vote": 5.923
+          "vote": 5.924
         },
         {
           "tmdb_id": 756999,
@@ -3681,7 +3681,7 @@
             27,
             53
           ],
-          "vote": 6.959
+          "vote": 7
         },
         {
           "tmdb_id": 423108,
@@ -3726,7 +3726,18 @@
             27,
             53
           ],
-          "vote": 6.026
+          "vote": 6
+        },
+        {
+          "tmdb_id": 44698,
+          "title": "The Evil",
+          "year": "1978",
+          "poster": "/LmdVqM8DrCZmcghCyPZDHLI1Xm.jpg",
+          "genre_ids": [
+            53,
+            27
+          ],
+          "vote": 5.826
         },
         {
           "tmdb_id": 709631,
@@ -3739,29 +3750,18 @@
           "vote": 6.414
         },
         {
-          "tmdb_id": 1282980,
-          "title": "825 Forest Road",
-          "year": "2025",
-          "poster": "/mxvRZxq6ACTeJYJZKsHQAhz76yF.jpg",
+          "tmdb_id": 930600,
+          "title": "The Deliverance",
+          "year": "2024",
+          "poster": "/og1FteMFRInoQnlZeWqEn8XpXHh.jpg",
           "genre_ids": [
             27,
             53
           ],
-          "vote": 5.854
-        },
-        {
-          "tmdb_id": 44698,
-          "title": "The Evil",
-          "year": "1978",
-          "poster": "/LmdVqM8DrCZmcghCyPZDHLI1Xm.jpg",
-          "genre_ids": [
-            53,
-            27
-          ],
-          "vote": 5.826
+          "vote": 6
         }
       ],
-      "updated": "2026-11-28T12:57:53.322Z"
+      "updated": "2026-11-29T13:21:37.570Z"
     },
     {
       "imdb_id": "tt0245429",
@@ -3874,7 +3874,7 @@
       "ratings": {
         "tmdb": {
           "value": 8.537,
-          "votes": 19301
+          "votes": 19312
         },
         "imdb": null,
         "metascore": null,
@@ -6667,6 +6667,18 @@
       },
       "recommendations": [
         {
+          "tmdb_id": 1538497,
+          "title": "Hexed",
+          "year": "2026",
+          "poster": "/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
+          "genre_ids": [
+            16,
+            14,
+            10751
+          ],
+          "vote": 6.4
+        },
+        {
           "tmdb_id": 573683,
           "title": "The Wonderland",
           "year": "2019",
@@ -6768,7 +6780,7 @@
             10751,
             14
           ],
-          "vote": 6.6
+          "vote": 6.572
         },
         {
           "tmdb_id": 10144,
@@ -6780,19 +6792,7 @@
             10751,
             14
           ],
-          "vote": 7.352
-        },
-        {
-          "tmdb_id": 152042,
-          "title": "Puella Magi Madoka Magica the Movie Part I: Beginnings",
-          "year": "2012",
-          "poster": "/kJjtXLRR1mV7kEUuSnCKDEmN94G.jpg",
-          "genre_ids": [
-            53,
-            16,
-            14
-          ],
-          "vote": 7.601
+          "vote": 7.4
         },
         {
           "tmdb_id": 21481,
@@ -6822,7 +6822,7 @@
           "vote": 7.24
         }
       ],
-      "updated": "2026-11-28T12:57:53.804Z"
+      "updated": "2026-11-29T13:21:37.923Z"
     },
     {
       "imdb_id": "tt15239678",
@@ -6935,8 +6935,8 @@
       "trailer": "https://www.youtube.com/watch?v=U2Qp5pL3ovA",
       "ratings": {
         "tmdb": {
-          "value": 8.142,
-          "votes": 9069
+          "value": 8.143,
+          "votes": 9079
         },
         "imdb": null,
         "metascore": null,
@@ -7006,6 +7006,11 @@
               "typeId": 4,
               "date": "2024-05-21",
               "note": "HBO Max"
+            },
+            {
+              "type": "Theatrical",
+              "typeId": 3,
+              "date": "2026-12-10"
             }
           ],
           "AS": [
@@ -8126,6 +8131,12 @@
               "type": "Theatrical",
               "typeId": 3,
               "date": "2024-03-01"
+            },
+            {
+              "type": "Theatrical",
+              "typeId": 3,
+              "date": "2026-12-11",
+              "note": "Re-release"
             }
           ],
           "TT": [
@@ -11023,19 +11034,7 @@
             878,
             12
           ],
-          "vote": 7.786
-        },
-        {
-          "tmdb_id": 841,
-          "title": "Dune",
-          "year": "1984",
-          "poster": "/4kJmUCE7mkVJjXa7A0g2rY4IGTm.jpg",
-          "genre_ids": [
-            28,
-            878,
-            12
-          ],
-          "vote": 6.197
+          "vote": 7.8
         },
         {
           "tmdb_id": 1895,
@@ -11074,6 +11073,18 @@
           "vote": 6.315
         },
         {
+          "tmdb_id": 559,
+          "title": "Spider-Man 3",
+          "year": "2007",
+          "poster": "/qFmwhVUoUSXjkKRmca5yGDEXBIj.jpg",
+          "genre_ids": [
+            28,
+            12,
+            878
+          ],
+          "vote": 6.489
+        },
+        {
           "tmdb_id": 188927,
           "title": "Star Trek Beyond",
           "year": "2016",
@@ -11083,7 +11094,19 @@
             12,
             878
           ],
-          "vote": 6.79
+          "vote": 6.791
+        },
+        {
+          "tmdb_id": 604,
+          "title": "The Matrix Reloaded",
+          "year": "2003",
+          "poster": "/8xEVAe84zlL9rkfYT6dZXero4KK.jpg",
+          "genre_ids": [
+            28,
+            53,
+            878
+          ],
+          "vote": 7.087
         },
         {
           "tmdb_id": 127585,
@@ -11098,6 +11121,18 @@
           "vote": 7.541
         },
         {
+          "tmdb_id": 80274,
+          "title": "Ender's Game",
+          "year": "2013",
+          "poster": "/pVcRI5YKnkkgaAD876jBeKb189d.jpg",
+          "genre_ids": [
+            878,
+            28,
+            12
+          ],
+          "vote": 6.593
+        },
+        {
           "tmdb_id": 447365,
           "title": "Guardians of the Galaxy Vol. 3",
           "year": "2023",
@@ -11107,7 +11142,7 @@
             12,
             28
           ],
-          "vote": 7.931
+          "vote": 7.932
         },
         {
           "tmdb_id": 262504,
@@ -11119,7 +11154,7 @@
             878,
             28
           ],
-          "vote": 6.097
+          "vote": 6.096
         },
         {
           "tmdb_id": 81005,
@@ -11131,34 +11166,10 @@
             28,
             12
           ],
-          "vote": 5.92
-        },
-        {
-          "tmdb_id": 181812,
-          "title": "Star Wars: The Rise of Skywalker",
-          "year": "2019",
-          "poster": "/db32LaOibwEliAmSL2jjDF6oDdj.jpg",
-          "genre_ids": [
-            12,
-            28,
-            878
-          ],
-          "vote": 6.235
-        },
-        {
-          "tmdb_id": 1300968,
-          "title": "The Hunger Games: Sunrise on the Reaping",
-          "year": "2026",
-          "poster": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-          "genre_ids": [
-            878,
-            28,
-            12
-          ],
-          "vote": 7.741
+          "vote": 5.9
         }
       ],
-      "updated": "2026-11-28T12:57:54.297Z"
+      "updated": "2026-11-29T13:21:38.283Z"
     },
     {
       "imdb_id": "tt2056785",
@@ -11274,7 +11285,7 @@
       "trailer": "https://www.youtube.com/watch?v=bJQGtSeLPII",
       "ratings": {
         "tmdb": {
-          "value": 8.455,
+          "value": 8.5,
           "votes": 334
         },
         "imdb": null,
@@ -11764,7 +11775,7 @@
             10751,
             14
           ],
-          "vote": 8.828
+          "vote": 8.8
         },
         {
           "tmdb_id": 59981,
@@ -11802,7 +11813,7 @@
             10751,
             14
           ],
-          "vote": 6.6
+          "vote": 6.572
         },
         {
           "tmdb_id": 10315,
@@ -11905,10 +11916,10 @@
             16,
             18
           ],
-          "vote": 7.213
+          "vote": 7.216
         }
       ],
-      "updated": "2026-11-28T12:57:54.744Z"
+      "updated": "2026-11-29T13:21:38.655Z"
     },
     {
       "imdb_id": "tt22084616",
@@ -12024,8 +12035,8 @@
       "trailer": "https://www.youtube.com/watch?v=P3uI5sLosKU",
       "ratings": {
         "tmdb": {
-          "value": 8.453,
-          "votes": 7167
+          "value": 8.452,
+          "votes": 7194
         },
         "imdb": null,
         "metascore": null,
@@ -12963,6 +12974,15 @@
         }
       },
       "availability": {
+        "AG": {
+          "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=AG",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            }
+          ]
+        },
         "AO": {
           "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=AO",
           "flatrate": [
@@ -12974,6 +12994,12 @@
         },
         "AR": {
           "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=AR",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            }
+          ],
           "rent": [
             {
               "name": "MovistarTV",
@@ -13058,10 +13084,6 @@
             {
               "name": "Apple TV Store",
               "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-            },
-            {
-              "name": "Amazon Video",
-              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
             }
           ],
           "buy": [
@@ -13081,6 +13103,15 @@
             {
               "name": "Netflix",
               "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "BB": {
+          "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=BB",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
             }
           ]
         },
@@ -13138,6 +13169,12 @@
         },
         "BO": {
           "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=BO",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            }
+          ],
           "buy": [
             {
               "name": "Apple TV Store",
@@ -13149,8 +13186,16 @@
           "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=BR",
           "flatrate": [
             {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            },
+            {
               "name": "Claro tv+",
               "logo": "/olzQMHt2SX7iNy8WDMR299hVFcL.png"
+            },
+            {
+              "name": "HBO Max Amazon Channel",
+              "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
             }
           ],
           "buy": [
@@ -13164,12 +13209,30 @@
             }
           ]
         },
+        "BS": {
+          "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=BS",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            }
+          ]
+        },
         "BY": {
           "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=BY",
           "flatrate": [
             {
               "name": "Netflix",
               "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "BZ": {
+          "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=BZ",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
             }
           ]
         },
@@ -13269,8 +13332,23 @@
             }
           ]
         },
+        "CI": {
+          "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=CI",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
         "CL": {
           "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=CL",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            }
+          ],
           "buy": [
             {
               "name": "Apple TV Store",
@@ -13293,6 +13371,16 @@
         },
         "CO": {
           "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=CO",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            },
+            {
+              "name": "HBO Max Amazon Channel",
+              "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+            }
+          ],
           "buy": [
             {
               "name": "Apple TV Store",
@@ -13306,6 +13394,12 @@
         },
         "CR": {
           "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=CR",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            }
+          ],
           "buy": [
             {
               "name": "Apple TV Store",
@@ -13500,8 +13594,23 @@
             }
           ]
         },
+        "DO": {
+          "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=DO",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            }
+          ]
+        },
         "EC": {
           "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=EC",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            }
+          ],
           "buy": [
             {
               "name": "Apple TV Store",
@@ -13798,6 +13907,12 @@
         },
         "GT": {
           "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=GT",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            }
+          ],
           "buy": [
             {
               "name": "Apple TV Store",
@@ -13805,8 +13920,23 @@
             }
           ]
         },
+        "GY": {
+          "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=GY",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            }
+          ]
+        },
         "HK": {
           "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=HK",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ],
           "rent": [
             {
               "name": "Apple TV Store",
@@ -13822,6 +13952,12 @@
         },
         "HN": {
           "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=HN",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            }
+          ],
           "buy": [
             {
               "name": "Apple TV Store",
@@ -14061,6 +14197,15 @@
             }
           ]
         },
+        "JM": {
+          "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=JM",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            }
+          ]
+        },
         "JP": {
           "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=JP",
           "rent": [
@@ -14111,6 +14256,15 @@
             {
               "name": "Netflix Standard with Ads",
               "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+            }
+          ]
+        },
+        "LC": {
+          "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=LC",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
             }
           ]
         },
@@ -14210,6 +14364,15 @@
             }
           ]
         },
+        "MG": {
+          "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=MG",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
         "ML": {
           "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=ML",
           "flatrate": [
@@ -14251,6 +14414,16 @@
         },
         "MX": {
           "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=MX",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            },
+            {
+              "name": "HBO Max Amazon Channel",
+              "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+            }
+          ],
           "buy": [
             {
               "name": "Apple TV Store",
@@ -14312,12 +14485,30 @@
             }
           ]
         },
+        "NE": {
+          "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=NE",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
         "NG": {
           "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=NG",
           "flatrate": [
             {
               "name": "Netflix",
               "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "NI": {
+          "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=NI",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
             }
           ]
         },
@@ -14466,8 +14657,23 @@
             }
           ]
         },
+        "PA": {
+          "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=PA",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            }
+          ]
+        },
         "PE": {
           "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=PE",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            }
+          ],
           "buy": [
             {
               "name": "Apple TV Store",
@@ -14617,6 +14823,12 @@
         },
         "PY": {
           "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=PY",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            }
+          ],
           "buy": [
             {
               "name": "Apple TV Store",
@@ -14768,6 +14980,33 @@
             }
           ]
         },
+        "SN": {
+          "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=SN",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "SV": {
+          "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=SV",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            }
+          ]
+        },
+        "TC": {
+          "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=TC",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            }
+          ]
+        },
         "TD": {
           "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=TD",
           "flatrate": [
@@ -14803,6 +15042,15 @@
             {
               "name": "Amazon Video",
               "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+            }
+          ]
+        },
+        "TT": {
+          "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=TT",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
             }
           ]
         },
@@ -14933,8 +15181,23 @@
             }
           ]
         },
+        "UY": {
+          "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=UY",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            }
+          ]
+        },
         "VE": {
           "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=VE",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            }
+          ],
           "buy": [
             {
               "name": "Apple TV Store",
@@ -14993,7 +15256,7 @@
             12,
             878
           ],
-          "vote": 7.945
+          "vote": 7.9
         },
         {
           "tmdb_id": 102382,
@@ -15017,7 +15280,7 @@
             12,
             878
           ],
-          "vote": 6.194
+          "vote": 6.2
         },
         {
           "tmdb_id": 271110,
@@ -15029,7 +15292,7 @@
             28,
             878
           ],
-          "vote": 7.456
+          "vote": 7.5
         },
         {
           "tmdb_id": 298618,
@@ -15041,7 +15304,7 @@
             878,
             12
           ],
-          "vote": 6.591
+          "vote": 6.592
         },
         {
           "tmdb_id": 447365,
@@ -15053,7 +15316,7 @@
             12,
             28
           ],
-          "vote": 7.931
+          "vote": 7.932
         },
         {
           "tmdb_id": 100402,
@@ -15113,7 +15376,7 @@
             28,
             12
           ],
-          "vote": 8.086
+          "vote": 8.087
         },
         {
           "tmdb_id": 246655,
@@ -15125,10 +15388,10 @@
             14,
             28
           ],
-          "vote": 6.531
+          "vote": 6.5
         }
       ],
-      "updated": "2026-11-28T12:57:55.304Z"
+      "updated": "2026-11-29T13:21:39.010Z"
     },
     {
       "imdb_id": "tt45368240",
@@ -15168,7 +15431,7 @@
         "intense",
         "biographical documentary"
       ],
-      "poster": "/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
+      "poster": "/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
       "backdrop": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
       "directors": [
         "Nathan Fielder",
@@ -15236,8 +15499,8 @@
       "trailer": "https://www.youtube.com/watch?v=IEx8D1Wb__U",
       "ratings": {
         "tmdb": {
-          "value": 8.547,
-          "votes": 256
+          "value": 8.541,
+          "votes": 279
         },
         "imdb": null,
         "metascore": null,
@@ -15923,16 +16186,6 @@
           "vote": 6.492
         },
         {
-          "tmdb_id": 42296,
-          "title": "Catfish",
-          "year": "2010",
-          "poster": "/mXNxee2ix6Ke0bSIqFST0UhbVLR.jpg",
-          "genre_ids": [
-            99
-          ],
-          "vote": 6.814
-        },
-        {
           "tmdb_id": 1061671,
           "title": "Pamela, a love story",
           "year": "2023",
@@ -15951,6 +16204,16 @@
             99
           ],
           "vote": 6.723
+        },
+        {
+          "tmdb_id": 42296,
+          "title": "Catfish",
+          "year": "2010",
+          "poster": "/mXNxee2ix6Ke0bSIqFST0UhbVLR.jpg",
+          "genre_ids": [
+            99
+          ],
+          "vote": 6.814
         },
         {
           "tmdb_id": 1114590,
@@ -16013,7 +16276,7 @@
           "vote": 6
         }
       ],
-      "updated": "2026-11-28T12:57:55.792Z"
+      "updated": "2026-11-29T13:21:39.355Z"
     },
     {
       "imdb_id": "tt21357150",
@@ -16027,7 +16290,7 @@
       "year": "2026",
       "release_date": "2026-12-16",
       "status": "Post Production",
-      "runtime": 165,
+      "runtime": 151,
       "tagline": "Meet your doom.",
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "genres": [
@@ -16305,6 +16568,13 @@
               "date": "2026-12-18"
             }
           ],
+          "IE": [
+            {
+              "type": "Theatrical",
+              "typeId": 3,
+              "date": "2026-12-16"
+            }
+          ],
           "IL": [
             {
               "type": "Theatrical",
@@ -16557,7 +16827,7 @@
             12,
             878
           ],
-          "vote": 6.063
+          "vote": 6.062
         },
         {
           "tmdb_id": 299536,
@@ -16581,7 +16851,7 @@
             878,
             28
           ],
-          "vote": 8.246
+          "vote": 8.247
         },
         {
           "tmdb_id": 447365,
@@ -16593,7 +16863,7 @@
             12,
             28
           ],
-          "vote": 7.931
+          "vote": 7.932
         },
         {
           "tmdb_id": 320288,
@@ -16605,7 +16875,7 @@
             28,
             12
           ],
-          "vote": 6
+          "vote": 5.957
         },
         {
           "tmdb_id": 283995,
@@ -16653,7 +16923,7 @@
             12,
             878
           ],
-          "vote": 6.194
+          "vote": 6.195
         },
         {
           "tmdb_id": 1155089,
@@ -16665,7 +16935,7 @@
             878,
             28
           ],
-          "vote": 7.225
+          "vote": 7.22
         },
         {
           "tmdb_id": 24428,
@@ -16677,10 +16947,10 @@
             28,
             12
           ],
-          "vote": 8.086
+          "vote": 8.087
         }
       ],
-      "updated": "2026-11-28T12:57:56.226Z"
+      "updated": "2026-11-29T13:21:39.770Z"
     },
     {
       "imdb_id": "tt31378509",
@@ -17371,7 +17641,7 @@
             878,
             12
           ],
-          "vote": 8.142
+          "vote": 8.143
         },
         {
           "tmdb_id": 188927,
@@ -17383,7 +17653,7 @@
             12,
             878
           ],
-          "vote": 6.79
+          "vote": 6.791
         },
         {
           "tmdb_id": 934632,
@@ -17430,7 +17700,7 @@
             28,
             878
           ],
-          "vote": 6.235
+          "vote": 6.2
         },
         {
           "tmdb_id": 330459,
@@ -17442,19 +17712,19 @@
             12,
             878
           ],
-          "vote": 7.512
+          "vote": 7.5
         },
         {
-          "tmdb_id": 841,
-          "title": "Dune",
-          "year": "1984",
-          "poster": "/4kJmUCE7mkVJjXa7A0g2rY4IGTm.jpg",
+          "tmdb_id": 80274,
+          "title": "Ender's Game",
+          "year": "2013",
+          "poster": "/pVcRI5YKnkkgaAD876jBeKb189d.jpg",
           "genre_ids": [
-            28,
             878,
+            28,
             12
           ],
-          "vote": 6.197
+          "vote": 6.593
         },
         {
           "tmdb_id": 339964,
@@ -17502,10 +17772,10 @@
             878,
             28
           ],
-          "vote": 6.097
+          "vote": 6.096
         }
       ],
-      "updated": "2026-11-28T12:57:56.665Z"
+      "updated": "2026-11-29T13:21:40.115Z"
     },
     {
       "imdb_id": "tt16360004",
@@ -17671,13 +17941,6 @@
               "type": "Theatrical",
               "typeId": 3,
               "date": "2027-06-18"
-            }
-          ],
-          "KZ": [
-            {
-              "type": "Theatrical",
-              "typeId": 3,
-              "date": "2027-06-17"
             }
           ],
           "SG": [
@@ -17848,7 +18111,7 @@
             878,
             28
           ],
-          "vote": 7.225
+          "vote": 7.22
         },
         {
           "tmdb_id": 242643,
@@ -17864,20 +18127,21 @@
           "vote": 7.324
         },
         {
-          "tmdb_id": 1506560,
-          "title": "Clash of the Thundermans",
-          "year": "2026",
-          "poster": "/16oqRrWVzQm6qdGfBxvziZ2UiMT.jpg",
+          "tmdb_id": 270768,
+          "title": "Daredevil vs. Spider-Man",
+          "year": "2003",
+          "poster": "/mEtyZBbVl0sx0y1blYuVDgeNLkr.jpg",
           "genre_ids": [
-            10770,
-            10751,
+            16,
+            12,
             28,
+            80,
             878
           ],
-          "vote": 6.632
+          "vote": 7.5
         }
       ],
-      "updated": "2026-11-28T12:57:57.100Z"
+      "updated": "2026-11-29T13:21:40.464Z"
     },
     {
       "imdb_id": "tt18270542",
@@ -18669,6 +18933,19 @@
       "availability": {},
       "recommendations": [
         {
+          "tmdb_id": 142061,
+          "title": "Batman: The Dark Knight Returns, Part 2",
+          "year": "2013",
+          "poster": "/d1TqoVkyL4x0dlu9w3F9Ah4LjNv.jpg",
+          "genre_ids": [
+            878,
+            28,
+            16,
+            9648
+          ],
+          "vote": 7.929
+        },
+        {
           "tmdb_id": 123025,
           "title": "Batman: The Dark Knight Returns, Part 1",
           "year": "2012",
@@ -18706,7 +18983,7 @@
             10751,
             28
           ],
-          "vote": 6.636
+          "vote": 6.635
         },
         {
           "tmdb_id": 158852,
@@ -18719,7 +18996,7 @@
             9648,
             878
           ],
-          "vote": 6.3
+          "vote": 6.312
         },
         {
           "tmdb_id": 354857,
@@ -18757,7 +19034,7 @@
             878,
             28
           ],
-          "vote": 6.377
+          "vote": 6.38
         },
         {
           "tmdb_id": 16577,
@@ -18808,21 +19085,9 @@
             878
           ],
           "vote": 6.2
-        },
-        {
-          "tmdb_id": 14919,
-          "title": "Batman: Mask of the Phantasm",
-          "year": "1993",
-          "poster": "/hT4ehUteagUrhUOHAtmYiY7mp5l.jpg",
-          "genre_ids": [
-            16,
-            80,
-            9648
-          ],
-          "vote": 7.517
         }
       ],
-      "updated": "2026-11-28T12:57:57.534Z"
+      "updated": "2026-11-29T13:21:40.817Z"
     },
     {
       "imdb_id": "tt16744566",
@@ -19107,7 +19372,7 @@
             10751,
             12
           ],
-          "vote": 6.784
+          "vote": 6.783
         },
         {
           "tmdb_id": 136793,
@@ -19133,7 +19398,7 @@
             12,
             10751
           ],
-          "vote": 6.395
+          "vote": 6.396
         },
         {
           "tmdb_id": 280217,
@@ -19147,7 +19412,7 @@
             35,
             10751
           ],
-          "vote": 6.636
+          "vote": 6.637
         },
         {
           "tmdb_id": 258509,
@@ -19189,7 +19454,7 @@
           "vote": 6.409
         }
       ],
-      "updated": "2026-11-28T12:57:57.967Z"
+      "updated": "2026-11-29T13:21:41.164Z"
     },
     {
       "imdb_id": "tt31450459",
@@ -20039,18 +20304,7 @@
             53,
             35
           ],
-          "vote": 7.294
-        },
-        {
-          "tmdb_id": 497828,
-          "title": "Triangle of Sadness",
-          "year": "2022",
-          "poster": "/k9eLozCgCed5FGTSdHu0bBElAV8.jpg",
-          "genre_ids": [
-            35,
-            18
-          ],
-          "vote": 6.997
+          "vote": 7.3
         },
         {
           "tmdb_id": 646376,
@@ -20064,6 +20318,17 @@
           "vote": 6.1
         },
         {
+          "tmdb_id": 497828,
+          "title": "Triangle of Sadness",
+          "year": "2022",
+          "poster": "/k9eLozCgCed5FGTSdHu0bBElAV8.jpg",
+          "genre_ids": [
+            35,
+            18
+          ],
+          "vote": 6.997
+        },
+        {
           "tmdb_id": 26639,
           "title": "Britannia Hospital",
           "year": "1982",
@@ -20073,17 +20338,6 @@
             878
           ],
           "vote": 6.217
-        },
-        {
-          "tmdb_id": 28973,
-          "title": "A King in New York",
-          "year": "1957",
-          "poster": "/e6KtBoiXa5D3LLZtiMCkiqIDnZv.jpg",
-          "genre_ids": [
-            35,
-            18
-          ],
-          "vote": 6.731
         },
         {
           "tmdb_id": 1190012,
@@ -20110,15 +20364,15 @@
           "vote": 6.219
         },
         {
-          "tmdb_id": 717693,
-          "title": "Playing God",
-          "year": "2021",
-          "poster": "/5eXtK7BQMAYVktjVf78s0scMTdX.jpg",
+          "tmdb_id": 231,
+          "title": "Syriana",
+          "year": "2005",
+          "poster": "/mO3hWUTOxmLJxihvDU0YFkb0Mb5.jpg",
           "genre_ids": [
-            35,
-            18
+            18,
+            53
           ],
-          "vote": 6
+          "vote": 6.429
         },
         {
           "tmdb_id": 646380,
@@ -20133,17 +20387,6 @@
           "vote": 7.048
         },
         {
-          "tmdb_id": 231,
-          "title": "Syriana",
-          "year": "2005",
-          "poster": "/mO3hWUTOxmLJxihvDU0YFkb0Mb5.jpg",
-          "genre_ids": [
-            18,
-            53
-          ],
-          "vote": 6.429
-        },
-        {
           "tmdb_id": 507244,
           "title": "Afterburn",
           "year": "2025",
@@ -20156,6 +20399,17 @@
           "vote": 6.196
         },
         {
+          "tmdb_id": 717693,
+          "title": "Playing God",
+          "year": "2021",
+          "poster": "/5eXtK7BQMAYVktjVf78s0scMTdX.jpg",
+          "genre_ids": [
+            35,
+            18
+          ],
+          "vote": 6
+        },
+        {
           "tmdb_id": 13282,
           "title": "Death Race 2000",
           "year": "1975",
@@ -20166,9 +20420,19 @@
             35
           ],
           "vote": 6.148
+        },
+        {
+          "tmdb_id": 14771,
+          "title": "The Onion Movie",
+          "year": "2008",
+          "poster": "/AikMOGbaKpCzHnupsdBzyacsKC2.jpg",
+          "genre_ids": [
+            35
+          ],
+          "vote": 6.1
         }
       ],
-      "updated": "2026-11-28T12:57:58.403Z"
+      "updated": "2026-11-29T13:21:41.512Z"
     },
     {
       "imdb_id": "tt32820897",
@@ -20278,8 +20542,8 @@
       "trailer": "https://www.youtube.com/watch?v=EpAlHmuA2YM",
       "ratings": {
         "tmdb": {
-          "value": 8.8,
-          "votes": 2407
+          "value": 8.799,
+          "votes": 2410
         },
         "imdb": null,
         "metascore": null,
@@ -23444,7 +23708,7 @@
             28,
             14
           ],
-          "vote": 8.232
+          "vote": 8.231
         },
         {
           "tmdb_id": 895003,
@@ -23483,7 +23747,7 @@
             18,
             10749
           ],
-          "vote": 7.095
+          "vote": 7.098
         },
         {
           "tmdb_id": 968870,
@@ -23585,7 +23849,7 @@
           "vote": 7.6
         }
       ],
-      "updated": "2026-11-28T12:57:58.881Z"
+      "updated": "2026-11-29T13:21:41.857Z"
     },
     {
       "imdb_id": "tt34384661",
@@ -23697,8 +23961,8 @@
       "trailer": "https://www.youtube.com/watch?v=Pu0pH5BuCPM",
       "ratings": {
         "tmdb": {
-          "value": 7.642,
-          "votes": 317
+          "value": 7.638,
+          "votes": 323
         },
         "imdb": null,
         "metascore": null,
@@ -24315,7 +24579,20 @@
             27,
             28
           ],
-          "vote": 7.6
+          "vote": 7.633
+        },
+        {
+          "tmdb_id": 39468,
+          "title": "Godzilla vs. Megaguirus",
+          "year": "2000",
+          "poster": "/2KTmuhq1KJOsBBC0yK22sWZ6IX5.jpg",
+          "genre_ids": [
+            28,
+            878,
+            53,
+            27
+          ],
+          "vote": 6.657
         },
         {
           "tmdb_id": 3107,
@@ -24327,6 +24604,18 @@
             28
           ],
           "vote": 6.9
+        },
+        {
+          "tmdb_id": 315011,
+          "title": "Shin Godzilla",
+          "year": "2016",
+          "poster": "/jPNShaWZMpVF0iQ7j1dvTuZLD20.jpg",
+          "genre_ids": [
+            28,
+            878,
+            27
+          ],
+          "vote": 7.258
         },
         {
           "tmdb_id": 10643,
@@ -24375,19 +24664,19 @@
             12,
             878
           ],
-          "vote": 7.022
+          "vote": 7.023
         },
         {
-          "tmdb_id": 39464,
-          "title": "Godzilla vs. Hedorah",
-          "year": "1971",
-          "poster": "/sy9k4VKud71zhY4a7kaq9flptw.jpg",
+          "tmdb_id": 19336,
+          "title": "Godzilla vs. Gigan",
+          "year": "1972",
+          "poster": "/pNQro37cFrg4Lfz5DUbRFZlMG3y.jpg",
           "genre_ids": [
-            878,
             28,
-            27
+            12,
+            878
           ],
-          "vote": 6.8
+          "vote": 6.383
         },
         {
           "tmdb_id": 340382,
@@ -24402,6 +24691,18 @@
           "vote": 6.355
         },
         {
+          "tmdb_id": 449574,
+          "title": "Godzilla: Planet of the Monsters",
+          "year": "2017",
+          "poster": "/hAuZ7g6TqDLv5fOqXIPgYRguOkm.jpg",
+          "genre_ids": [
+            16,
+            28,
+            878
+          ],
+          "vote": 6.378
+        },
+        {
           "tmdb_id": 60159,
           "title": "Gamera 3: Revenge of Iris",
           "year": "1999",
@@ -24413,44 +24714,9 @@
             28
           ],
           "vote": 7.4
-        },
-        {
-          "tmdb_id": 3146,
-          "title": "The War of the Gargantuas",
-          "year": "1966",
-          "poster": "/q8EH0y601mhYJmchoTRoo92Q0FS.jpg",
-          "genre_ids": [
-            28,
-            27,
-            878
-          ],
-          "vote": 6.3
-        },
-        {
-          "tmdb_id": 268896,
-          "title": "Pacific Rim: Uprising",
-          "year": "2018",
-          "poster": "/nFWhttU8PM50t25NPdy7PE7rv3G.jpg",
-          "genre_ids": [
-            28,
-            14,
-            878
-          ],
-          "vote": 6.106
-        },
-        {
-          "tmdb_id": 19742,
-          "title": "Rodan",
-          "year": "1956",
-          "poster": "/mSrpaNrAIH2u0tiYvjca8yakj28.jpg",
-          "genre_ids": [
-            27,
-            878
-          ],
-          "vote": 6.5
         }
       ],
-      "updated": "2026-11-28T12:57:59.364Z"
+      "updated": "2026-11-29T13:21:42.203Z"
     },
     {
       "imdb_id": "tt35538033",
@@ -24566,8 +24832,8 @@
       "trailer": "https://www.youtube.com/watch?v=mNd1gb19A-c",
       "ratings": {
         "tmdb": {
-          "value": 7.523,
-          "votes": 2617
+          "value": 7.52,
+          "votes": 2640
         },
         "imdb": null,
         "metascore": null,
@@ -25915,10 +26181,6 @@
               "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
             },
             {
-              "name": "Movistar Plus+ Ficción Total ",
-              "logo": "/7OEtlOKTmjTXh40eHUES11Oc1i7.png"
-            },
-            {
               "name": "Rakuten TV",
               "logo": "/872dfVu1biZISJ8rO143CZZutPR.png"
             },
@@ -26861,7 +27123,7 @@
             53,
             878
           ],
-          "vote": 7.24
+          "vote": 7.241
         },
         {
           "tmdb_id": 294254,
@@ -26924,18 +27186,6 @@
           "vote": 6.28
         },
         {
-          "tmdb_id": 9599,
-          "title": "The Blob",
-          "year": "1988",
-          "poster": "/n6nT4SMY6fLozm7AuGySpXUmjry.jpg",
-          "genre_ids": [
-            27,
-            878,
-            53
-          ],
-          "vote": 6.874
-        },
-        {
           "tmdb_id": 123105,
           "title": "The Bay",
           "year": "2012",
@@ -26982,9 +27232,21 @@
             878
           ],
           "vote": 5.87
+        },
+        {
+          "tmdb_id": 72190,
+          "title": "World War Z",
+          "year": "2013",
+          "poster": "/aCnVdvExw6UWSeQfr0tUH3jr4qG.jpg",
+          "genre_ids": [
+            28,
+            27,
+            878
+          ],
+          "vote": 6.857
         }
       ],
-      "updated": "2026-11-28T12:57:59.802Z"
+      "updated": "2026-11-29T13:21:42.563Z"
     },
     {
       "imdb_id": "tt34890576",
@@ -27100,8 +27362,8 @@
       "trailer": "https://www.youtube.com/watch?v=f7jlCqdtwdM",
       "ratings": {
         "tmdb": {
-          "value": 7.41,
-          "votes": 480
+          "value": 7.4,
+          "votes": 486
         },
         "imdb": null,
         "metascore": null,
@@ -27858,6 +28120,11 @@
               "type": "Theatrical",
               "typeId": 3,
               "date": "2026-10-23"
+            },
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2026-12-08"
             }
           ],
           "UY": [
@@ -27963,16 +28230,16 @@
           "vote": 7.451
         },
         {
-          "tmdb_id": 614205,
-          "title": "Dark Light",
-          "year": "2019",
-          "poster": "/quplqArDwiRV9sn3kl8gH8u29nA.jpg",
+          "tmdb_id": 46261,
+          "title": "Don't Be Afraid of the Dark",
+          "year": "2010",
+          "poster": "/jMBMm1jwqvILV8p1K44brBnmwLK.jpg",
           "genre_ids": [
+            14,
             27,
-            878,
             53
           ],
-          "vote": 6.212
+          "vote": 5.8
         },
         {
           "tmdb_id": 13059,
@@ -27987,16 +28254,16 @@
           "vote": 5.912
         },
         {
-          "tmdb_id": 46261,
-          "title": "Don't Be Afraid of the Dark",
-          "year": "2010",
-          "poster": "/jMBMm1jwqvILV8p1K44brBnmwLK.jpg",
+          "tmdb_id": 614205,
+          "title": "Dark Light",
+          "year": "2019",
+          "poster": "/quplqArDwiRV9sn3kl8gH8u29nA.jpg",
           "genre_ids": [
-            14,
             27,
+            878,
             53
           ],
-          "vote": 5.8
+          "vote": 6.212
         },
         {
           "tmdb_id": 12476,
@@ -28020,7 +28287,7 @@
             878,
             53
           ],
-          "vote": 6.874
+          "vote": 6.9
         },
         {
           "tmdb_id": 812320,
@@ -28046,18 +28313,19 @@
           "vote": 6.2
         },
         {
-          "tmdb_id": 48660,
-          "title": "The Kindred",
-          "year": "1987",
-          "poster": "/bDMUr5IQWAwUpFZFFxltLuAIb7N.jpg",
+          "tmdb_id": 1141182,
+          "title": "Die Alone",
+          "year": "2024",
+          "poster": "/dQdIj2OYELhLzECWONY932wGRxA.jpg",
           "genre_ids": [
             27,
+            53,
             878
           ],
-          "vote": 5.965
+          "vote": 6.445
         }
       ],
-      "updated": "2026-11-28T12:58:00.247Z"
+      "updated": "2026-11-29T13:21:42.909Z"
     },
     {
       "imdb_id": "tt32558705",
@@ -28114,9 +28382,9 @@
           "photo": "/9im3Kn4J41tK2j90E3YhKbjd8qg.jpg"
         },
         {
-          "name": "Ralph Fiennes",
-          "character": "President Snow",
-          "photo": "/tJr9GcmGNHhLVVEH3i7QYbj6hBi.jpg"
+          "name": "Mckenna Grace",
+          "character": "Maysilee Donner / Merrilee Donner",
+          "photo": "/sK0CVa56IIpFhCDrcXSTqPWxNbx.jpg"
         },
         {
           "name": "Jesse Plemons",
@@ -28124,14 +28392,14 @@
           "photo": "/v6WBJbm02mfzLhs8zeUzFRDtoly.jpg"
         },
         {
+          "name": "Ralph Fiennes",
+          "character": "President Snow",
+          "photo": "/tJr9GcmGNHhLVVEH3i7QYbj6hBi.jpg"
+        },
+        {
           "name": "Glenn Close",
           "character": "Drusilla Sickle",
           "photo": "/4VHZ1GfLwN7MUgApy0LCBzdDF9L.jpg"
-        },
-        {
-          "name": "Mckenna Grace",
-          "character": "Maysilee Donner / Merrilee Donner",
-          "photo": "/sK0CVa56IIpFhCDrcXSTqPWxNbx.jpg"
         },
         {
           "name": "Whitney Peak",
@@ -28149,14 +28417,14 @@
           "photo": "/4TiNEWVb5R0E62H9ljkY9RU4PoK.jpg"
         },
         {
-          "name": "Woody Harrelson",
-          "character": "Older Haymitch Abernathy",
-          "photo": "/igxYDQBbTEdAqaJxaW6ffqswmUU.jpg"
+          "name": "Kelvin Harrison Jr.",
+          "character": "Beetee Latier",
+          "photo": "/eZzlQfYpvDc649h17tXpKKQusnt.jpg"
         },
         {
-          "name": "Kelvin Harrison Jr.",
-          "character": "Beetee",
-          "photo": "/eZzlQfYpvDc649h17tXpKKQusnt.jpg"
+          "name": "Maya Hawke",
+          "character": "Wiress",
+          "photo": "/7oihORN6wlSC9qKULcpVq7Kqv1l.jpg"
         }
       ],
       "countries": [
@@ -28169,8 +28437,8 @@
       "trailer": "https://www.youtube.com/watch?v=Dr060OLTodE",
       "ratings": {
         "tmdb": {
-          "value": 7.731,
-          "votes": 404
+          "value": 7.72,
+          "votes": 439
         },
         "imdb": null,
         "metascore": null,
@@ -28408,6 +28676,13 @@
               "date": "2026-11-19"
             }
           ],
+          "IN": [
+            {
+              "type": "Theatrical",
+              "typeId": 3,
+              "date": "2026-11-20"
+            }
+          ],
           "IQ": [
             {
               "type": "Theatrical",
@@ -28643,8 +28918,7 @@
             {
               "type": "Theatrical",
               "typeId": 3,
-              "date": "2026-11-19",
-              "note": "B"
+              "date": "2026-11-19"
             }
           ],
           "VN": [
@@ -28686,7 +28960,7 @@
             12,
             878
           ],
-          "vote": 6.9
+          "vote": 6.901
         },
         {
           "tmdb_id": 101299,
@@ -28698,7 +28972,7 @@
             28,
             878
           ],
-          "vote": 7.427
+          "vote": 7.428
         },
         {
           "tmdb_id": 131631,
@@ -28722,7 +28996,7 @@
             28,
             12
           ],
-          "vote": 6.945
+          "vote": 6.9
         },
         {
           "tmdb_id": 428078,
@@ -28745,7 +29019,7 @@
             878,
             28
           ],
-          "vote": 6.097
+          "vote": 6.096
         },
         {
           "tmdb_id": 336843,
@@ -28770,7 +29044,7 @@
             12,
             878
           ],
-          "vote": 6.294
+          "vote": 6.3
         },
         {
           "tmdb_id": 487186,
@@ -28818,10 +29092,10 @@
             28,
             878
           ],
-          "vote": 6.235
+          "vote": 6.2
         }
       ],
-      "updated": "2026-11-28T12:58:00.831Z"
+      "updated": "2026-11-29T13:21:43.255Z"
     }
   ]
 }
