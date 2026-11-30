@@ -1,6 +1,6 @@
 {
   "home_country": "CH",
-  "generated": "2026-11-29T13:21:56.052Z",
+  "generated": "2026-11-30T15:24:41.476Z",
   "movies": [
     {
       "tmdb_id": 1523140,
@@ -394,7 +394,7 @@
         "where": "World"
       },
       "trailer": null,
-      "match": 54,
+      "match": 55,
       "reasons": [
         "You like Science Fiction & Adventure",
         "Themes: sequel"
@@ -643,87 +643,6 @@
       ]
     },
     {
-      "tmdb_id": 1231322,
-      "imdb_id": "tt32174149",
-      "title": "The Wandering Earth III",
-      "original_title": "流浪地球3（上）",
-      "tagline": "",
-      "overview": "The sun is about to be destroyed, and humans have built huge thrusters on the surface of the earth to find a new home. However, the road to the universe is full of dangers. In order to save the earth, young people from the wandering earth era stepped forward for the third time and started a life-and-death battle against time.",
-      "poster": "/7pNAki9AIaJGhNFOs8ePTFI0lDc.jpg",
-      "backdrop": "/cCzMePim8EXRHExizmBhJC063Ju.jpg",
-      "runtime": null,
-      "genres": [
-        "Science Fiction",
-        "Action",
-        "Adventure"
-      ],
-      "category": "general",
-      "directors": [
-        "Frant Gwo"
-      ],
-      "writers": [
-        "Liu Cixin",
-        "Frant Gwo",
-        "Gong Geer"
-      ],
-      "cast": [
-        {
-          "name": "Wu Jing",
-          "character": "Liu Peiqiang",
-          "photo": "/s7DOAkkBII5JuS7CcjaifGnJZlG.jpg"
-        },
-        {
-          "name": "Shen Teng",
-          "character": "You Li",
-          "photo": "/h9l1fHqty8EdCqDWNWjO5tp48xZ.jpg"
-        },
-        {
-          "name": "Andy Lau Tak-wah",
-          "character": "Tu Hengyu",
-          "photo": "/eYZL8INePysNznxnRSDmPY9uiKc.jpg"
-        },
-        {
-          "name": "Li Xuejian",
-          "character": "Zhou Zhezhi",
-          "photo": "/22QFJKWJPNj3O3A6PdRKJc0qeKK.jpg"
-        },
-        {
-          "name": "Qu Chuxiao",
-          "character": "Liu Qi",
-          "photo": "/gaYaPnO6gRfEW4jeVWWno8fwPB2.jpg"
-        },
-        {
-          "name": "Ma Li",
-          "character": "",
-          "photo": "/qyZrvxKCUHMXTyrqXSi78X2Sgu8.jpg"
-        },
-        {
-          "name": "Michelle Yeoh",
-          "character": "",
-          "photo": "/klATAW2KEfV2Glm5uhWAhJWt2ip.jpg"
-        },
-        {
-          "name": "Li Guangjie",
-          "character": "Wang Lei",
-          "photo": "/snTfuCkX8Q1GHJJwB3UHQJt7KZs.jpg"
-        }
-      ],
-      "countries": [
-        "CN"
-      ],
-      "release": {
-        "date": "2027-02-06",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": null,
-      "match": 53,
-      "reasons": [
-        "You like Science Fiction & Adventure",
-        "Themes: based on novel or book"
-      ]
-    },
-    {
       "tmdb_id": 1177369,
       "imdb_id": "tt29873948",
       "title": "The Legend of Zelda",
@@ -765,7 +684,7 @@
         {
           "name": "Dichen Lachman",
           "character": "Impa",
-          "photo": "/yLrpMHBNtuUAu3M9EjaYHnn5EEY.jpg"
+          "photo": "/ySRHqthzU1gcEhV5rt7awZCzcwd.jpg"
         },
         {
           "name": "Sam Neill",
@@ -948,6 +867,80 @@
       "match": 49,
       "reasons": [
         "You like Adventure & Action",
+        "Themes: based on comic, sequel"
+      ]
+    },
+    {
+      "tmdb_id": 1156621,
+      "imdb_id": "tt31512072",
+      "title": "Teenage Mutant Ninja Turtles: Mutant Mayhem 2",
+      "original_title": "Teenage Mutant Ninja Turtles: Mutant Mayhem 2",
+      "tagline": "",
+      "overview": "Donnie, Raph, Leo, and Mikey are back for their next adventure with Master Splinter, the Mutants, April, and a new villain they have to face: The Shredder.",
+      "poster": "/yukp9qq3JmgatfMSGnxdyn6jtRX.jpg",
+      "backdrop": "/dYsXhu97sNCQbObZjq3awyrdoaf.jpg",
+      "runtime": null,
+      "genres": [
+        "Action",
+        "Animation",
+        "Comedy",
+        "Family",
+        "Science Fiction"
+      ],
+      "category": "animation",
+      "directors": [
+        "Jeff Rowe"
+      ],
+      "writers": [
+        "Jeff Rowe",
+        "Seth Rogen",
+        "Evan Goldberg"
+      ],
+      "cast": [
+        {
+          "name": "Micah Abbey",
+          "character": "Donatello (voice)",
+          "photo": "/nfQGd7AblQuHloLY3R4Lr46jQhL.jpg"
+        },
+        {
+          "name": "Nicolas Cantu",
+          "character": "Leonardo (voice)",
+          "photo": "/ySFxLOQ9ejiZddviRVf9bhZvDsf.jpg"
+        },
+        {
+          "name": "Brady Noon",
+          "character": "Raphael (voice)",
+          "photo": "/qn7dJS2XxKfSoJdK9BVgFiPEeCJ.jpg"
+        },
+        {
+          "name": "Shamon Brown Jr.",
+          "character": "Michelangelo (voice)",
+          "photo": "/wLg3pI7xqV5swxHnH7IfcSL5wjN.jpg"
+        },
+        {
+          "name": "Jackie Chan",
+          "character": "Splinter (voice)",
+          "photo": "/nraZoTzwJQPHspAVsKfgl3RXKKa.jpg"
+        },
+        {
+          "name": "Ayo Edebiri",
+          "character": "April O'Neil (voice)",
+          "photo": "/wrqYWaAmVPM2yueEEQUtMo6kCp2.jpg"
+        }
+      ],
+      "countries": [
+        "US",
+        "FR"
+      ],
+      "release": {
+        "date": "2027-08-12",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": null,
+      "match": 48,
+      "reasons": [
+        "You like Science Fiction & Action",
         "Themes: based on comic, sequel"
       ]
     },
@@ -1827,7 +1820,7 @@
         "where": "World"
       },
       "trailer": null,
-      "match": 36,
+      "match": 37,
       "reasons": [
         "You like Science Fiction & Horror",
         "Themes: sequel"
@@ -1946,7 +1939,7 @@
         {
           "name": "Cynthia Erivo",
           "character": "Jayne Staplegun (voice)",
-          "photo": "/gIAXqZwZCBqkh2ppfAV4xcnMxki.jpg"
+          "photo": "/eiFzhLYPkKuud8DIUsganj6K9ip.jpg"
         },
         {
           "name": "Kylie Minogue",
@@ -2009,7 +2002,7 @@
       "overview": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later.",
       "poster": "/tD4JOGcI5SSBKSFo4coObYwRlxE.jpg",
       "backdrop": "/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
-      "runtime": 140,
+      "runtime": 141,
       "genres": [
         "History",
         "Drama",
@@ -2623,7 +2616,7 @@
       "match": 30,
       "reasons": [
         "You like Horror & Comedy",
-        "Themes: supernatural, demon, paranormal investigation"
+        "Themes: supernatural, manipulation, demon"
       ]
     },
     {
@@ -2979,7 +2972,7 @@
         },
         {
           "name": "Rob Lowe",
-          "character": "",
+          "character": "Benny",
           "photo": "/uY0u865QqHqT0YBtwdBXFfVI6Hr.jpg"
         },
         {
@@ -3025,6 +3018,86 @@
       "match": 25,
       "reasons": [
         "You like Science Fiction & Comedy"
+      ]
+    },
+    {
+      "tmdb_id": 1732866,
+      "imdb_id": "tt43678558",
+      "title": "3726 MDPL",
+      "original_title": "3726 MDPL",
+      "tagline": "",
+      "overview": "For four years, Rangga only dared to greet Andini through a phone screen. Mount Rinjani and its 3,726-meter peak become witnesses to his courage as he finally confesses the sincerity of his feelings. Andini welcomes his love, but behind her smile, doubt lingers. Bintang, the ex-boyfriend who once caused her deepest heartbreak, returns with regret, a changed attitude, and a declaration of love that is just as sincere. Along a climbing trail that tests both body and mind, Andini faces the biggest question of her life: move forward with someone new, or turn back to resolve the unfinished memories of the past?",
+      "poster": "/pYmcnFIcUpRTupl3iznoVDFBSYV.jpg",
+      "backdrop": "/5Hi7bdFmHpUzBoE652Eq1URs7ht.jpg",
+      "runtime": 94,
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Romance"
+      ],
+      "category": "general",
+      "directors": [
+        "Fajar Bustomi"
+      ],
+      "writers": [
+        "Nurwina Sari",
+        "Alim Sudio"
+      ],
+      "cast": [
+        {
+          "name": "Abun Sungkar",
+          "character": "Rangga Raja",
+          "photo": "/rHB05VNVlD4SBuierFesb2KvcPe.jpg"
+        },
+        {
+          "name": "Callista Arum",
+          "character": "Andini Hangura",
+          "photo": "/1GaAlD5Qeg1KkBND9kCKWtMEmZu.jpg"
+        },
+        {
+          "name": "Rey Bong",
+          "character": "Bintang",
+          "photo": "/gzVVmRM51jVyjY7YfPAGpmxRNDm.jpg"
+        },
+        {
+          "name": "Jasmine Nadya",
+          "character": "Angguni Naira",
+          "photo": "/rPpbNcMGr1uGdjU27pT95bYUYv4.jpg"
+        },
+        {
+          "name": "Andryan Didi",
+          "character": "Madani",
+          "photo": "/nLlE3hDQkytfcCwsT3yvWYG9YCV.jpg"
+        },
+        {
+          "name": "Farandika",
+          "character": "Arjuna",
+          "photo": "/7zh0S5yUVq2pwMvbFPZLIsLmiTl.jpg"
+        },
+        {
+          "name": "Jerhemy Owen",
+          "character": "Januar",
+          "photo": "/bFZsxzRZLWuYnQqLSocX90CPcG3.jpg"
+        },
+        {
+          "name": "Moh Iqbal Sulaiman",
+          "character": "",
+          "photo": "/yqNXl0D93Sl8KOrPFhkZfhgOmH3.jpg"
+        }
+      ],
+      "countries": [
+        "ID"
+      ],
+      "release": {
+        "date": "2026-12-03",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": "https://www.youtube.com/watch?v=CSOBUQSDtbs",
+      "match": 25,
+      "reasons": [
+        "You like Adventure & Drama",
+        "Themes: based on novel or book"
       ]
     },
     {
@@ -3105,86 +3178,6 @@
       "reasons": [
         "You like Animation & Drama",
         "Themes: detective, anime"
-      ]
-    },
-    {
-      "tmdb_id": 1473784,
-      "imdb_id": "tt36770512",
-      "title": "Bunker",
-      "original_title": "Bunker",
-      "tagline": "",
-      "overview": "When an architect accepts a morally ambiguous project — building a survivalist bunker for a tech billionaire — his wife of 17 years begins to question their relationship.",
-      "poster": "/gPo96q7vKzoCiZlLH4T78FYStk0.jpg",
-      "backdrop": "/6wGVsj5R33KSSCiZpQy6akylJ0y.jpg",
-      "runtime": 118,
-      "genres": [
-        "Drama",
-        "Thriller"
-      ],
-      "category": "general",
-      "directors": [
-        "Florian Zeller"
-      ],
-      "writers": [
-        "Florian Zeller"
-      ],
-      "cast": [
-        {
-          "name": "Javier Bardem",
-          "character": "Miguel",
-          "photo": "/zfRID0jx8DKBluPGU9xtk9sZWUt.jpg"
-        },
-        {
-          "name": "Penélope Cruz",
-          "character": "Sofia",
-          "photo": "/n5SFgmvJSENQt8poE4qYacUnKOi.jpg"
-        },
-        {
-          "name": "Stephen Graham",
-          "character": "Toby",
-          "photo": "/yguEO9zFvuccq87kOJpFLsmUgvs.jpg"
-        },
-        {
-          "name": "Paul Dano",
-          "character": "Andrew",
-          "photo": "/hGWZBC5dNrQJkcJ0JuhGp07eG6n.jpg"
-        },
-        {
-          "name": "Patrick Schwarzenegger",
-          "character": "Jeremy",
-          "photo": "/jKbI0OpFMMz4SPCU1VoMHXIbA3Y.jpg"
-        },
-        {
-          "name": "Chloe Conh",
-          "character": "Lucia",
-          "photo": null
-        },
-        {
-          "name": "Leah Conh",
-          "character": "Rosa",
-          "photo": null
-        },
-        {
-          "name": "Mark Gatiss",
-          "character": "Simon",
-          "photo": "/rkZKKDRbnGqqg2fjd5iPYDS4syy.jpg"
-        }
-      ],
-      "countries": [
-        "FR",
-        "ES"
-      ],
-      "release": {
-        "date": "2026-12-11",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": "https://www.youtube.com/watch?v=6Z-78xNh2KI",
-      "match": 24,
-      "reasons": [
-        "You like Thriller & Drama",
-        "Starring Javier Bardem (Dune: Part Two)",
-        "Themes: husband wife relationship"
       ]
     }
   ]
