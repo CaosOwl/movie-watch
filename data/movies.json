@@ -1,6 +1,6 @@
 {
   "home_country": "CH",
-  "generated": "2026-11-30T15:24:30.870Z",
+  "generated": "2026-12-01T14:04:01.893Z",
   "movies": [
     {
       "imdb_id": "tt1457767",
@@ -90,7 +90,7 @@
         {
           "name": "Mackenzie Foy",
           "character": "Cindy",
-          "photo": "/gW9BdiA9eooBWa5bzHWkV7rbTa8.jpg"
+          "photo": "/6n8yZKJ3YHkm4Ds3zNjJpankHUk.jpg"
         },
         {
           "name": "Joey King",
@@ -113,7 +113,7 @@
       "ratings": {
         "tmdb": {
           "value": 7.545,
-          "votes": 13345
+          "votes": 13348
         },
         "imdb": null,
         "metascore": null,
@@ -1677,10 +1677,6 @@
             {
               "name": "Amazon Prime Video with Ads",
               "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
-            },
-            {
-              "name": "AMC Channels Amazon Channel",
-              "logo": "/7Jci44J05dp1zCP92pa9D5ynRTp.png"
             }
           ],
           "rent": [
@@ -3637,7 +3633,7 @@
           "genre_ids": [
             27
           ],
-          "vote": 6.949
+          "vote": 6.95
         },
         {
           "tmdb_id": 91586,
@@ -3648,7 +3644,7 @@
             27,
             53
           ],
-          "vote": 6.71
+          "vote": 6.711
         },
         {
           "tmdb_id": 72571,
@@ -3659,7 +3655,7 @@
             27,
             9648
           ],
-          "vote": 5.9
+          "vote": 5.923
         },
         {
           "tmdb_id": 756999,
@@ -3715,7 +3711,7 @@
             27,
             9648
           ],
-          "vote": 6.4
+          "vote": 6.387
         },
         {
           "tmdb_id": 44698,
@@ -3761,7 +3757,7 @@
           "vote": 6
         }
       ],
-      "updated": "2026-11-30T15:24:25.866Z"
+      "updated": "2026-12-01T14:03:55.826Z"
     },
     {
       "imdb_id": "tt0245429",
@@ -3874,7 +3870,7 @@
       "ratings": {
         "tmdb": {
           "value": 8.537,
-          "votes": 19321
+          "votes": 19327
         },
         "imdb": null,
         "metascore": null,
@@ -4681,10 +4677,6 @@
           ],
           "buy": [
             {
-              "name": "Amazon Video",
-              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-            },
-            {
               "name": "Apple TV Store",
               "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
             },
@@ -5164,10 +5156,6 @@
               "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
             },
             {
-              "name": "Amazon Video",
-              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-            },
-            {
               "name": "YouTube",
               "logo": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png"
             },
@@ -5426,10 +5414,6 @@
             {
               "name": "Sooner",
               "logo": "/a9ZXOebUSXGUFxTi3N36sA8wSSh.png"
-            },
-            {
-              "name": "Amazon Video",
-              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
             },
             {
               "name": "VIVA by videofutur",
@@ -6668,13 +6652,13 @@
           "year": "2026",
           "poster": "/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
           "genre_ids": [
-            12,
             16,
+            12,
             14,
             10751,
             35
           ],
-          "vote": 6.477
+          "vote": 6.486
         },
         {
           "tmdb_id": 573683,
@@ -6778,7 +6762,7 @@
             10751,
             14
           ],
-          "vote": 6.6
+          "vote": 6.572
         },
         {
           "tmdb_id": 10144,
@@ -6790,7 +6774,7 @@
             10751,
             14
           ],
-          "vote": 7.4
+          "vote": 7.351
         },
         {
           "tmdb_id": 21481,
@@ -6820,7 +6804,7 @@
           "vote": 6.884
         }
       ],
-      "updated": "2026-11-30T15:24:26.166Z"
+      "updated": "2026-12-01T14:03:56.176Z"
     },
     {
       "imdb_id": "tt15239678",
@@ -6934,7 +6918,7 @@
       "ratings": {
         "tmdb": {
           "value": 8.144,
-          "votes": 9096
+          "votes": 9104
         },
         "imdb": null,
         "metascore": null,
@@ -8419,10 +8403,6 @@
           ],
           "buy": [
             {
-              "name": "Amazon Video",
-              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-            },
-            {
               "name": "Apple TV Store",
               "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
             },
@@ -8537,10 +8517,6 @@
             {
               "name": "Rakuten TV",
               "logo": "/872dfVu1biZISJ8rO143CZZutPR.png"
-            },
-            {
-              "name": "Amazon Video",
-              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
             }
           ]
         },
@@ -8750,10 +8726,6 @@
             {
               "name": "Sky Store",
               "logo": "/nNkZ1JKe6vNhzti14KiKEUWHE6H.png"
-            },
-            {
-              "name": "Amazon Video",
-              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
             }
           ]
         },
@@ -9019,10 +8991,6 @@
             {
               "name": "Apple TV Store",
               "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-            },
-            {
-              "name": "Amazon Video",
-              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
             },
             {
               "name": "YouTube",
@@ -9368,10 +9336,6 @@
             {
               "name": "Sooner",
               "logo": "/a9ZXOebUSXGUFxTi3N36sA8wSSh.png"
-            },
-            {
-              "name": "Amazon Video",
-              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
             },
             {
               "name": "Pathé Home",
@@ -10226,10 +10190,6 @@
             {
               "name": "Rakuten TV",
               "logo": "/872dfVu1biZISJ8rO143CZZutPR.png"
-            },
-            {
-              "name": "Amazon Video",
-              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
             }
           ]
         },
@@ -10300,6 +10260,16 @@
         },
         "NZ": {
           "link": "https://www.themoviedb.org/movie/693134-dune-part-two/watch?locale=NZ",
+          "flatrate": [
+            {
+              "name": "HBO Max Amazon Channel",
+              "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+            },
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            }
+          ],
           "rent": [
             {
               "name": "Neon TV",
@@ -10322,10 +10292,6 @@
             {
               "name": "Apple TV Store",
               "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-            },
-            {
-              "name": "Amazon Video",
-              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
             }
           ]
         },
@@ -11041,18 +11007,6 @@
           "vote": 7.787
         },
         {
-          "tmdb_id": 841,
-          "title": "Dune",
-          "year": "1984",
-          "poster": "/4kJmUCE7mkVJjXa7A0g2rY4IGTm.jpg",
-          "genre_ids": [
-            28,
-            878,
-            12
-          ],
-          "vote": 6.198
-        },
-        {
           "tmdb_id": 1895,
           "title": "Star Wars: Episode III - Revenge of the Sith",
           "year": "2005",
@@ -11077,6 +11031,18 @@
           "vote": 6.542
         },
         {
+          "tmdb_id": 299687,
+          "title": "The 5th Wave",
+          "year": "2016",
+          "poster": "/4Dd79cz5qxKNoKWg1xsfrpOchEr.jpg",
+          "genre_ids": [
+            878,
+            12,
+            28
+          ],
+          "vote": 5.9
+        },
+        {
           "tmdb_id": 9543,
           "title": "Prince of Persia: The Sands of Time",
           "year": "2010",
@@ -11086,19 +11052,7 @@
             14,
             28
           ],
-          "vote": 6.315
-        },
-        {
-          "tmdb_id": 559,
-          "title": "Spider-Man 3",
-          "year": "2007",
-          "poster": "/qFmwhVUoUSXjkKRmca5yGDEXBIj.jpg",
-          "genre_ids": [
-            28,
-            12,
-            878
-          ],
-          "vote": 6.489
+          "vote": 6.316
         },
         {
           "tmdb_id": 188927,
@@ -11113,18 +11067,6 @@
           "vote": 6.791
         },
         {
-          "tmdb_id": 604,
-          "title": "The Matrix Reloaded",
-          "year": "2003",
-          "poster": "/8xEVAe84zlL9rkfYT6dZXero4KK.jpg",
-          "genre_ids": [
-            28,
-            53,
-            878
-          ],
-          "vote": 7.087
-        },
-        {
           "tmdb_id": 127585,
           "title": "X-Men: Days of Future Past",
           "year": "2014",
@@ -11135,6 +11077,18 @@
             878
           ],
           "vote": 7.541
+        },
+        {
+          "tmdb_id": 80274,
+          "title": "Ender's Game",
+          "year": "2013",
+          "poster": "/pVcRI5YKnkkgaAD876jBeKb189d.jpg",
+          "genre_ids": [
+            878,
+            28,
+            12
+          ],
+          "vote": 6.593
         },
         {
           "tmdb_id": 447365,
@@ -11171,9 +11125,21 @@
             12
           ],
           "vote": 5.9
+        },
+        {
+          "tmdb_id": 181812,
+          "title": "Star Wars: The Rise of Skywalker",
+          "year": "2019",
+          "poster": "/db32LaOibwEliAmSL2jjDF6oDdj.jpg",
+          "genre_ids": [
+            12,
+            28,
+            878
+          ],
+          "vote": 6.234
         }
       ],
-      "updated": "2026-11-30T15:24:26.465Z"
+      "updated": "2026-12-01T14:03:56.518Z"
     },
     {
       "imdb_id": "tt2056785",
@@ -11290,7 +11256,7 @@
       "ratings": {
         "tmdb": {
           "value": 8.5,
-          "votes": 340
+          "votes": 341
         },
         "imdb": null,
         "metascore": null,
@@ -11817,7 +11783,7 @@
             10751,
             14
           ],
-          "vote": 6.6
+          "vote": 6.572
         },
         {
           "tmdb_id": 10315,
@@ -11858,19 +11824,6 @@
           "vote": 6.058
         },
         {
-          "tmdb_id": 805051,
-          "title": "Welcome to Smelliville",
-          "year": "2021",
-          "poster": "/ArjU46Pq0TaPVhvjedZ0zfT82qM.jpg",
-          "genre_ids": [
-            16,
-            12,
-            10751,
-            14
-          ],
-          "vote": 6.699
-        },
-        {
           "tmdb_id": 10837,
           "title": "DuckTales: The Movie - Treasure of the Lost Lamp",
           "year": "1990",
@@ -11885,6 +11838,18 @@
           "vote": 6.698
         },
         {
+          "tmdb_id": 256439,
+          "title": "My Little Pony: The Runaway Rainbow",
+          "year": "2006",
+          "poster": "/dnEqkXi0oUo9jlQCUzhCN0Vxyx7.jpg",
+          "genre_ids": [
+            16,
+            12,
+            14
+          ],
+          "vote": 7.4
+        },
+        {
           "tmdb_id": 12222,
           "title": "Horton Hears a Who!",
           "year": "2008",
@@ -11896,19 +11861,20 @@
             12,
             14
           ],
-          "vote": 6.5
+          "vote": 6.529
         },
         {
-          "tmdb_id": 256439,
-          "title": "My Little Pony: The Runaway Rainbow",
-          "year": "2006",
-          "poster": "/dnEqkXi0oUo9jlQCUzhCN0Vxyx7.jpg",
+          "tmdb_id": 805051,
+          "title": "Welcome to Smelliville",
+          "year": "2021",
+          "poster": "/ArjU46Pq0TaPVhvjedZ0zfT82qM.jpg",
           "genre_ids": [
             16,
             12,
+            10751,
             14
           ],
-          "vote": 7.4
+          "vote": 6.699
         },
         {
           "tmdb_id": 11837,
@@ -11923,7 +11889,7 @@
           "vote": 7.216
         }
       ],
-      "updated": "2026-11-30T15:24:26.771Z"
+      "updated": "2026-12-01T14:03:56.919Z"
     },
     {
       "imdb_id": "tt22084616",
@@ -12007,7 +11973,7 @@
         {
           "name": "Jon Bernthal",
           "character": "Frank Castle / Punisher",
-          "photo": "/bjcglF1IpDcZNs1HwFxakGpzBo6.jpg"
+          "photo": "/aSH27tGD4PJoCO54RQnARSSSIQy.jpg"
         },
         {
           "name": "Mark Ruffalo",
@@ -12039,8 +12005,8 @@
       "trailer": "https://www.youtube.com/watch?v=P3uI5sLosKU",
       "ratings": {
         "tmdb": {
-          "value": 8.452,
-          "votes": 7222
+          "value": 8.449,
+          "votes": 7246
         },
         "imdb": null,
         "metascore": null,
@@ -15270,7 +15236,7 @@
             12,
             878
           ],
-          "vote": 7.9
+          "vote": 7.945
         },
         {
           "tmdb_id": 102382,
@@ -15294,7 +15260,19 @@
             12,
             878
           ],
-          "vote": 6.2
+          "vote": 6.192
+        },
+        {
+          "tmdb_id": 580489,
+          "title": "Venom: Let There Be Carnage",
+          "year": "2021",
+          "poster": "/pzKsRuKLFmYrW5Q0q8E8G78Tcgo.jpg",
+          "genre_ids": [
+            878,
+            28,
+            12
+          ],
+          "vote": 6.715
         },
         {
           "tmdb_id": 271110,
@@ -15306,7 +15284,7 @@
             28,
             878
           ],
-          "vote": 7.455
+          "vote": 7.456
         },
         {
           "tmdb_id": 298618,
@@ -15318,7 +15296,7 @@
             878,
             12
           ],
-          "vote": 6.592
+          "vote": 6.593
         },
         {
           "tmdb_id": 447365,
@@ -15342,7 +15320,7 @@
             12,
             878
           ],
-          "vote": 7.7
+          "vote": 7.652
         },
         {
           "tmdb_id": 283995,
@@ -15355,6 +15333,18 @@
             28
           ],
           "vote": 7.607
+        },
+        {
+          "tmdb_id": 141052,
+          "title": "Justice League",
+          "year": "2017",
+          "poster": "/eifGNCSDuxJeS1loAXil5bIGgvC.jpg",
+          "genre_ids": [
+            28,
+            12,
+            878
+          ],
+          "vote": 6.063
         },
         {
           "tmdb_id": 10138,
@@ -15379,33 +15369,9 @@
             12
           ],
           "vote": 8.087
-        },
-        {
-          "tmdb_id": 246655,
-          "title": "X-Men: Apocalypse",
-          "year": "2016",
-          "poster": "/ikA8UhYdTGpqbatFa93nIf6noSr.jpg",
-          "genre_ids": [
-            878,
-            14,
-            28
-          ],
-          "vote": 6.531
-        },
-        {
-          "tmdb_id": 1452,
-          "title": "Superman Returns",
-          "year": "2006",
-          "poster": "/385XwTQZDpRX2d3kxtnpiLrjBXw.jpg",
-          "genre_ids": [
-            878,
-            28,
-            12
-          ],
-          "vote": 5.832
         }
       ],
-      "updated": "2026-11-30T15:24:27.113Z"
+      "updated": "2026-12-01T14:03:57.249Z"
     },
     {
       "imdb_id": "tt45368240",
@@ -15513,8 +15479,8 @@
       "trailer": "https://www.youtube.com/watch?v=IEx8D1Wb__U",
       "ratings": {
         "tmdb": {
-          "value": 8.449,
-          "votes": 306
+          "value": 8.427,
+          "votes": 322
         },
         "imdb": null,
         "metascore": null,
@@ -15793,8 +15759,8 @@
               "note": "Torino Film Festival"
             },
             {
-              "type": "Theatrical",
-              "typeId": 3,
+              "type": "Theatrical (limited)",
+              "typeId": 2,
               "date": "2026-11-27"
             }
           ],
@@ -16001,8 +15967,8 @@
           ],
           "SG": [
             {
-              "type": "Theatrical",
-              "typeId": 3,
+              "type": "Theatrical (limited)",
+              "typeId": 2,
               "date": "2026-11-26"
             }
           ],
@@ -16239,17 +16205,17 @@
             99,
             80
           ],
-          "vote": 7
+          "vote": 6.924
         },
         {
-          "tmdb_id": 430830,
-          "title": "Nobody Speak: Trials of the Free Press",
-          "year": "2017",
-          "poster": "/beWrI8ykYq95C0VSWrBoz4dec23.jpg",
+          "tmdb_id": 1061671,
+          "title": "Pamela, a love story",
+          "year": "2023",
+          "poster": "/zkVnRwZWbrd55P3Tx7BZZQ1gU89.jpg",
           "genre_ids": [
             99
           ],
-          "vote": 6
+          "vote": 7
         },
         {
           "tmdb_id": 473415,
@@ -16263,16 +16229,6 @@
           "vote": 5.86
         },
         {
-          "tmdb_id": 1061671,
-          "title": "Pamela, a love story",
-          "year": "2023",
-          "poster": "/zkVnRwZWbrd55P3Tx7BZZQ1gU89.jpg",
-          "genre_ids": [
-            99
-          ],
-          "vote": 7
-        },
-        {
           "tmdb_id": 852851,
           "title": "Memories of a Murderer: The Nilsen Tapes",
           "year": "2021",
@@ -16283,17 +16239,27 @@
           "vote": 5.995
         },
         {
-          "tmdb_id": 1360610,
-          "title": "The Menendez Brothers",
-          "year": "2024",
-          "poster": "/zQ32RXVzrNq93TgfKMP4Q3rkzDe.jpg",
+          "tmdb_id": 430830,
+          "title": "Nobody Speak: Trials of the Free Press",
+          "year": "2017",
+          "poster": "/beWrI8ykYq95C0VSWrBoz4dec23.jpg",
           "genre_ids": [
             99
           ],
-          "vote": 7.161
+          "vote": 6
+        },
+        {
+          "tmdb_id": 407806,
+          "title": "13th",
+          "year": "2016",
+          "poster": "/tcKNWD6IFPPsvkpvyZ548naz0is.jpg",
+          "genre_ids": [
+            99
+          ],
+          "vote": 7.825
         }
       ],
-      "updated": "2026-11-30T15:24:27.401Z"
+      "updated": "2026-12-01T14:03:57.591Z"
     },
     {
       "imdb_id": "tt21357150",
@@ -16329,7 +16295,7 @@
         "team up",
         "multiverse"
       ],
-      "poster": "/1zqWkLwC1zLBBBtIWzmkmWeMWnT.jpg",
+      "poster": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
       "backdrop": "/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
       "directors": [
         "Joe Russo",
@@ -16613,6 +16579,13 @@
               "date": "2026-12-17"
             }
           ],
+          "IS": [
+            {
+              "type": "Theatrical",
+              "typeId": 3,
+              "date": "2026-12-17"
+            }
+          ],
           "IT": [
             {
               "type": "Theatrical",
@@ -16832,7 +16805,19 @@
             28,
             878
           ],
-          "vote": 7.455
+          "vote": 7.456
+        },
+        {
+          "tmdb_id": 141052,
+          "title": "Justice League",
+          "year": "2017",
+          "poster": "/eifGNCSDuxJeS1loAXil5bIGgvC.jpg",
+          "genre_ids": [
+            28,
+            12,
+            878
+          ],
+          "vote": 6.063
         },
         {
           "tmdb_id": 299536,
@@ -16916,7 +16901,7 @@
             28,
             12
           ],
-          "vote": 5.831
+          "vote": 5.832
         },
         {
           "tmdb_id": 640146,
@@ -16928,7 +16913,7 @@
             12,
             878
           ],
-          "vote": 6.2
+          "vote": 6.192
         },
         {
           "tmdb_id": 1155089,
@@ -16952,22 +16937,10 @@
             28,
             12
           ],
-          "vote": 8.086
-        },
-        {
-          "tmdb_id": 453395,
-          "title": "Doctor Strange in the Multiverse of Madness",
-          "year": "2022",
-          "poster": "/ddJcSKbcp4rKZTmuyWaMhuwcfMz.jpg",
-          "genre_ids": [
-            14,
-            28,
-            12
-          ],
-          "vote": 7.214
+          "vote": 8.087
         }
       ],
-      "updated": "2026-11-30T15:24:27.687Z"
+      "updated": "2026-12-01T14:03:57.916Z"
     },
     {
       "imdb_id": "tt31378509",
@@ -17336,6 +17309,13 @@
               "date": "2026-12-17"
             }
           ],
+          "ID": [
+            {
+              "type": "Theatrical",
+              "typeId": 3,
+              "date": "2026-12-16"
+            }
+          ],
           "IE": [
             {
               "type": "Theatrical",
@@ -17358,6 +17338,13 @@
             }
           ],
           "IQ": [
+            {
+              "type": "Theatrical",
+              "typeId": 3,
+              "date": "2026-12-17"
+            }
+          ],
+          "IS": [
             {
               "type": "Theatrical",
               "typeId": 3,
@@ -17606,6 +17593,12 @@
           ],
           "US": [
             {
+              "type": "Premiere",
+              "typeId": 1,
+              "date": "2026-12-02",
+              "note": "Hollywood, CA"
+            },
+            {
               "type": "Theatrical",
               "typeId": 3,
               "date": "2026-12-18"
@@ -17658,7 +17651,7 @@
             878,
             12
           ],
-          "vote": 8.1
+          "vote": 8.144
         },
         {
           "tmdb_id": 188927,
@@ -17732,16 +17725,16 @@
           "vote": 7.512
         },
         {
-          "tmdb_id": 841,
-          "title": "Dune",
-          "year": "1984",
-          "poster": "/4kJmUCE7mkVJjXa7A0g2rY4IGTm.jpg",
+          "tmdb_id": 80274,
+          "title": "Ender's Game",
+          "year": "2013",
+          "poster": "/pVcRI5YKnkkgaAD876jBeKb189d.jpg",
           "genre_ids": [
-            28,
             878,
+            28,
             12
           ],
-          "vote": 6.198
+          "vote": 6.593
         },
         {
           "tmdb_id": 339964,
@@ -17756,6 +17749,18 @@
           "vote": 6.654
         },
         {
+          "tmdb_id": 848326,
+          "title": "Rebel Moon - Part One: A Child of Fire",
+          "year": "2023",
+          "poster": "/ui4DrH1cKk2vkHshcUcGt2lKxCm.jpg",
+          "genre_ids": [
+            878,
+            28,
+            12
+          ],
+          "vote": 6.203
+        },
+        {
           "tmdb_id": 54138,
           "title": "Star Trek Into Darkness",
           "year": "2013",
@@ -17768,31 +17773,19 @@
           "vote": 7.322
         },
         {
-          "tmdb_id": 262504,
-          "title": "Allegiant",
+          "tmdb_id": 299687,
+          "title": "The 5th Wave",
           "year": "2016",
-          "poster": "/faq9JlF8znUGQ5p3En1W61Fi5p0.jpg",
+          "poster": "/4Dd79cz5qxKNoKWg1xsfrpOchEr.jpg",
           "genre_ids": [
-            12,
             878,
+            12,
             28
           ],
-          "vote": 6.096
-        },
-        {
-          "tmdb_id": 559581,
-          "title": "Stowaway",
-          "year": "2021",
-          "poster": "/eFyRjhJfhNgM565U2mwEp5YUUOv.jpg",
-          "genre_ids": [
-            878,
-            18,
-            53
-          ],
-          "vote": 6.029
+          "vote": 5.9
         }
       ],
-      "updated": "2026-11-30T15:24:27.972Z"
+      "updated": "2026-12-01T14:03:58.245Z"
     },
     {
       "imdb_id": "tt16360004",
@@ -17846,8 +17839,8 @@
       ],
       "writers": [
         "Christopher Miller",
-        "David Callaham",
         "Phil Lord",
+        "David Callaham",
         "Samantha Suyi Lee"
       ],
       "cast": [
@@ -18028,6 +18021,18 @@
           "vote": 5.868
         },
         {
+          "tmdb_id": 913205,
+          "title": "Teen Titans Go! & DC Super Hero Girls: Mayhem in the Multiverse",
+          "year": "2022",
+          "poster": "/sCOt6rm6bcppXeYIHalAXJGIZZE.jpg",
+          "genre_ids": [
+            16,
+            28,
+            35
+          ],
+          "vote": 5.908
+        },
+        {
           "tmdb_id": 1154598,
           "title": "LEGO Marvel Avengers: Code Red",
           "year": "2023",
@@ -18039,18 +18044,6 @@
             878
           ],
           "vote": 6.5
-        },
-        {
-          "tmdb_id": 913205,
-          "title": "Teen Titans Go! & DC Super Hero Girls: Mayhem in the Multiverse",
-          "year": "2022",
-          "poster": "/sCOt6rm6bcppXeYIHalAXJGIZZE.jpg",
-          "genre_ids": [
-            16,
-            28,
-            35
-          ],
-          "vote": 5.908
         },
         {
           "tmdb_id": 558,
@@ -18103,7 +18096,7 @@
             14,
             878
           ],
-          "vote": 7.5
+          "vote": 7.496
         },
         {
           "tmdb_id": 76589,
@@ -18116,7 +18109,7 @@
             878,
             14
           ],
-          "vote": 7.418
+          "vote": 7.42
         },
         {
           "tmdb_id": 1155089,
@@ -18131,6 +18124,19 @@
           "vote": 7.22
         },
         {
+          "tmdb_id": 242643,
+          "title": "Batman: Assault on Arkham",
+          "year": "2014",
+          "poster": "/b9KxvIAZkl2f57kjObj8Z9z9LhL.jpg",
+          "genre_ids": [
+            53,
+            16,
+            28,
+            80
+          ],
+          "vote": 7.327
+        },
+        {
           "tmdb_id": 270768,
           "title": "Daredevil vs. Spider-Man",
           "year": "2003",
@@ -18143,22 +18149,9 @@
             878
           ],
           "vote": 7.5
-        },
-        {
-          "tmdb_id": 242643,
-          "title": "Batman: Assault on Arkham",
-          "year": "2014",
-          "poster": "/b9KxvIAZkl2f57kjObj8Z9z9LhL.jpg",
-          "genre_ids": [
-            53,
-            16,
-            28,
-            80
-          ],
-          "vote": 7.326
         }
       ],
-      "updated": "2026-11-30T15:24:28.262Z"
+      "updated": "2026-12-01T14:03:58.588Z"
     },
     {
       "imdb_id": "tt18270542",
@@ -18205,7 +18198,7 @@
         "adult animation"
       ],
       "poster": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-      "backdrop": "/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg",
+      "backdrop": "/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
       "directors": [
         "Brad Bird"
       ],
@@ -18223,8 +18216,8 @@
         },
         {
           "name": "Scarlett Johansson",
-          "character": "Venus Nova (voice)",
-          "photo": "/2I2xAQmL87k5YswCnc4vHjpXxE0.jpg"
+          "character": "Venus Nova / Red (voice)",
+          "photo": "/xCr7ahGmwxQEjYNDXR09QfXWgEz.jpg"
         },
         {
           "name": "Tom Waits",
@@ -18960,7 +18953,7 @@
             16,
             9648
           ],
-          "vote": 7.929
+          "vote": 7.93
         },
         {
           "tmdb_id": 123025,
@@ -18973,7 +18966,7 @@
             16,
             9648
           ],
-          "vote": 7.745
+          "vote": 7.746
         },
         {
           "tmdb_id": 75612,
@@ -19039,19 +19032,7 @@
             10751,
             878
           ],
-          "vote": 6.514
-        },
-        {
-          "tmdb_id": 1003580,
-          "title": "Legion of Super-Heroes",
-          "year": "2023",
-          "poster": "/3whQLi8RI7h2h2Si2KTDFJxfEcR.jpg",
-          "genre_ids": [
-            16,
-            878,
-            28
-          ],
-          "vote": 6.38
+          "vote": 6.513
         },
         {
           "tmdb_id": 16577,
@@ -19102,9 +19083,21 @@
             80
           ],
           "vote": 6.901
+        },
+        {
+          "tmdb_id": 14919,
+          "title": "Batman: Mask of the Phantasm",
+          "year": "1993",
+          "poster": "/hT4ehUteagUrhUOHAtmYiY7mp5l.jpg",
+          "genre_ids": [
+            16,
+            80,
+            9648
+          ],
+          "vote": 7.517
         }
       ],
-      "updated": "2026-11-30T15:24:28.549Z"
+      "updated": "2026-12-01T14:03:58.913Z"
     },
     {
       "imdb_id": "tt16744566",
@@ -19350,7 +19343,7 @@
             35,
             10751
           ],
-          "vote": 7.6
+          "vote": 7.594
         },
         {
           "tmdb_id": 454626,
@@ -19389,7 +19382,7 @@
             10751,
             12
           ],
-          "vote": 6.783
+          "vote": 6.782
         },
         {
           "tmdb_id": 136793,
@@ -19415,7 +19408,7 @@
             12,
             10751
           ],
-          "vote": 6.396
+          "vote": 6.395
         },
         {
           "tmdb_id": 280217,
@@ -19471,7 +19464,7 @@
           "vote": 6.409
         }
       ],
-      "updated": "2026-11-30T15:24:28.834Z"
+      "updated": "2026-12-01T14:03:59.248Z"
     },
     {
       "imdb_id": "tt31450459",
@@ -19490,11 +19483,13 @@
       "overview": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
       "genres": [
         "Comedy",
-        "Drama"
+        "Drama",
+        "Science Fiction"
       ],
       "genre_ids": [
         35,
-        18
+        18,
+        878
       ],
       "keywords": [
         "capitalism",
@@ -19588,8 +19583,8 @@
       "trailer": "https://www.youtube.com/watch?v=job8V254NAE",
       "ratings": {
         "tmdb": {
-          "value": 7.502,
-          "votes": 543
+          "value": 7.501,
+          "votes": 544
         },
         "imdb": null,
         "metascore": null,
@@ -19687,6 +19682,12 @@
               "type": "Theatrical",
               "typeId": 3,
               "date": "2026-10-01"
+            },
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2027-01-05",
+              "note": "Prime Video"
             }
           ],
           "BY": [
@@ -20283,6 +20284,11 @@
               "type": "Theatrical",
               "typeId": 3,
               "date": "2026-10-02"
+            },
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2026-12-29"
             }
           ],
           "UY": [
@@ -20307,7 +20313,12 @@
             }
           ]
         },
-        "earliestDigital": null
+        "earliestDigital": {
+          "country": "US",
+          "type": "Digital",
+          "typeId": 4,
+          "date": "2026-12-29"
+        }
       },
       "availability": {},
       "recommendations": [
@@ -20324,37 +20335,16 @@
           "vote": 7.295
         },
         {
-          "tmdb_id": 497828,
-          "title": "Triangle of Sadness",
-          "year": "2022",
-          "poster": "/k9eLozCgCed5FGTSdHu0bBElAV8.jpg",
-          "genre_ids": [
-            35,
-            18
-          ],
-          "vote": 6.998
-        },
-        {
-          "tmdb_id": 646376,
-          "title": "The Middle Man",
+          "tmdb_id": 646380,
+          "title": "Don't Look Up",
           "year": "2021",
-          "poster": "/lp0wpfAih1g4yUB78x0fVvzAJzu.jpg",
+          "poster": "/th4E1yqsE8DGpAseLiUrI60Hf8V.jpg",
           "genre_ids": [
             35,
+            878,
             18
           ],
-          "vote": 6.1
-        },
-        {
-          "tmdb_id": 26639,
-          "title": "Britannia Hospital",
-          "year": "1982",
-          "poster": "/jbqfoco8nzpaPEHSxQIBTgGpAed.jpg",
-          "genre_ids": [
-            35,
-            878
-          ],
-          "vote": 6.217
+          "vote": 7.049
         },
         {
           "tmdb_id": 1190012,
@@ -20367,41 +20357,18 @@
             878,
             10770
           ],
-          "vote": 7.492
+          "vote": 7.5
         },
         {
-          "tmdb_id": 41479,
-          "title": "The Joneses",
-          "year": "2010",
-          "poster": "/5YINGouZK9pmPdMPAHv158eQf3o.jpg",
+          "tmdb_id": 26639,
+          "title": "Britannia Hospital",
+          "year": "1982",
+          "poster": "/jbqfoco8nzpaPEHSxQIBTgGpAed.jpg",
           "genre_ids": [
             35,
-            18
+            878
           ],
-          "vote": 6.219
-        },
-        {
-          "tmdb_id": 231,
-          "title": "Syriana",
-          "year": "2005",
-          "poster": "/mO3hWUTOxmLJxihvDU0YFkb0Mb5.jpg",
-          "genre_ids": [
-            18,
-            53
-          ],
-          "vote": 6.4
-        },
-        {
-          "tmdb_id": 646380,
-          "title": "Don't Look Up",
-          "year": "2021",
-          "poster": "/th4E1yqsE8DGpAseLiUrI60Hf8V.jpg",
-          "genre_ids": [
-            35,
-            878,
-            18
-          ],
-          "vote": 7.049
+          "vote": 6.217
         },
         {
           "tmdb_id": 507244,
@@ -20416,15 +20383,15 @@
           "vote": 6.181
         },
         {
-          "tmdb_id": 717693,
-          "title": "Playing God",
-          "year": "2021",
-          "poster": "/5eXtK7BQMAYVktjVf78s0scMTdX.jpg",
+          "tmdb_id": 13820,
+          "title": "Repo Man",
+          "year": "1984",
+          "poster": "/bjuu5UceuVUNUjnOC2fBzL3hZKC.jpg",
           "genre_ids": [
             35,
-            18
+            878
           ],
-          "vote": 6
+          "vote": 6.62
         },
         {
           "tmdb_id": 13282,
@@ -20439,17 +20406,65 @@
           "vote": 6.148
         },
         {
-          "tmdb_id": 14771,
-          "title": "The Onion Movie",
-          "year": "2008",
-          "poster": "/AikMOGbaKpCzHnupsdBzyacsKC2.jpg",
+          "tmdb_id": 15664,
+          "title": "Right at Your Door",
+          "year": "2006",
+          "poster": "/sBkCtdpkWRiisQ3vzyNOZ72biCB.jpg",
           "genre_ids": [
-            35
+            18,
+            53,
+            878
+          ],
+          "vote": 5.8
+        },
+        {
+          "tmdb_id": 7512,
+          "title": "Idiocracy",
+          "year": "2006",
+          "poster": "/6cTHBq49ApwsJaRr3ojlY1cmiXk.jpg",
+          "genre_ids": [
+            35,
+            878
+          ],
+          "vote": 6.382
+        },
+        {
+          "tmdb_id": 28973,
+          "title": "A King in New York",
+          "year": "1957",
+          "poster": "/e6KtBoiXa5D3LLZtiMCkiqIDnZv.jpg",
+          "genre_ids": [
+            35,
+            18
+          ],
+          "vote": 6.732
+        },
+        {
+          "tmdb_id": 646376,
+          "title": "The Middle Man",
+          "year": "2021",
+          "poster": "/lp0wpfAih1g4yUB78x0fVvzAJzu.jpg",
+          "genre_ids": [
+            35,
+            18
           ],
           "vote": 6.1
+        },
+        {
+          "tmdb_id": 68724,
+          "title": "Elysium",
+          "year": "2013",
+          "poster": "/aRjuJuPXHtVs6YegfeeQWXGRs1E.jpg",
+          "genre_ids": [
+            878,
+            28,
+            18,
+            53
+          ],
+          "vote": 6.525
         }
       ],
-      "updated": "2026-11-30T15:24:29.130Z"
+      "updated": "2026-12-01T14:03:59.605Z"
     },
     {
       "imdb_id": "tt32820897",
@@ -20559,8 +20574,8 @@
       "trailer": "https://www.youtube.com/watch?v=EpAlHmuA2YM",
       "ratings": {
         "tmdb": {
-          "value": 8.8,
-          "votes": 2412
+          "value": 8.798,
+          "votes": 2415
         },
         "imdb": null,
         "metascore": null,
@@ -23557,6 +23572,10 @@
               "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
             },
             {
+              "name": "Disney Plus",
+              "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
+            },
+            {
               "name": "Hulu",
               "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
             },
@@ -23725,7 +23744,7 @@
             28,
             14
           ],
-          "vote": 8.231
+          "vote": 8.23
         },
         {
           "tmdb_id": 895003,
@@ -23779,19 +23798,6 @@
           "vote": 7.098
         },
         {
-          "tmdb_id": 73245,
-          "title": "Bleach the Movie: Hell Verse",
-          "year": "2010",
-          "poster": "/pd7V5iCB19VBPJkihxFXFwSRW2M.jpg",
-          "genre_ids": [
-            28,
-            16,
-            14,
-            12
-          ],
-          "vote": 7.632
-        },
-        {
           "tmdb_id": 811948,
           "title": "Demon Slayer: Kimetsu no Yaiba - The Hashira Meeting Arc",
           "year": "2021",
@@ -23801,7 +23807,7 @@
             28,
             14
           ],
-          "vote": 7.039
+          "vote": 7
         },
         {
           "tmdb_id": 34295,
@@ -23816,18 +23822,6 @@
           "vote": 7.695
         },
         {
-          "tmdb_id": 802401,
-          "title": "Demon Slayer: Kimetsu no Yaiba Mt. Natagumo Arc",
-          "year": "2021",
-          "poster": "/wq1UG5lPCKpOJgmgpKJszKvoMUe.jpg",
-          "genre_ids": [
-            16,
-            28,
-            14
-          ],
-          "vote": 7.739
-        },
-        {
           "tmdb_id": 44179,
           "title": "Demon City Shinjuku",
           "year": "1988",
@@ -23839,6 +23833,18 @@
             27
           ],
           "vote": 6
+        },
+        {
+          "tmdb_id": 802401,
+          "title": "Demon Slayer: Kimetsu no Yaiba Mt. Natagumo Arc",
+          "year": "2021",
+          "poster": "/wq1UG5lPCKpOJgmgpKJszKvoMUe.jpg",
+          "genre_ids": [
+            16,
+            28,
+            14
+          ],
+          "vote": 7.739
         },
         {
           "tmdb_id": 1539104,
@@ -23864,9 +23870,21 @@
             878
           ],
           "vote": 7.183
+        },
+        {
+          "tmdb_id": 34297,
+          "title": "Inuyasha the Movie 4: Fire on the Mystic Island",
+          "year": "2004",
+          "poster": "/jOPgzW6oDuuG8OXosY04JUphhDY.jpg",
+          "genre_ids": [
+            14,
+            16,
+            12
+          ],
+          "vote": 7.57
         }
       ],
-      "updated": "2026-11-30T15:24:29.435Z"
+      "updated": "2026-12-01T14:03:59.936Z"
     },
     {
       "imdb_id": "tt34384661",
@@ -23978,8 +23996,8 @@
       "trailer": "https://www.youtube.com/watch?v=Pu0pH5BuCPM",
       "ratings": {
         "tmdb": {
-          "value": 7.64,
-          "votes": 326
+          "value": 7.6,
+          "votes": 328
         },
         "imdb": null,
         "metascore": null,
@@ -24619,7 +24637,7 @@
             878,
             27
           ],
-          "vote": 7.258
+          "vote": 7.3
         },
         {
           "tmdb_id": 10643,
@@ -24632,6 +24650,18 @@
             878
           ],
           "vote": 6.9
+        },
+        {
+          "tmdb_id": 18289,
+          "title": "Godzilla vs. Biollante",
+          "year": "1989",
+          "poster": "/dAr3SzPTfKP23uILP4BBiML8MVG.jpg",
+          "genre_ids": [
+            28,
+            27,
+            878
+          ],
+          "vote": 7.324
         },
         {
           "tmdb_id": 536115,
@@ -24647,18 +24677,6 @@
           "vote": 6.492
         },
         {
-          "tmdb_id": 18289,
-          "title": "Godzilla vs. Biollante",
-          "year": "1989",
-          "poster": "/dAr3SzPTfKP23uILP4BBiML8MVG.jpg",
-          "genre_ids": [
-            28,
-            27,
-            878
-          ],
-          "vote": 7.3
-        },
-        {
           "tmdb_id": 823464,
           "title": "Godzilla x Kong: The New Empire",
           "year": "2024",
@@ -24668,7 +24686,19 @@
             12,
             878
           ],
-          "vote": 7.022
+          "vote": 7.021
+        },
+        {
+          "tmdb_id": 39464,
+          "title": "Godzilla vs. Hedorah",
+          "year": "1971",
+          "poster": "/sy9k4VKud71zhY4a7kaq9flptw.jpg",
+          "genre_ids": [
+            878,
+            28,
+            27
+          ],
+          "vote": 6.821
         },
         {
           "tmdb_id": 340382,
@@ -24681,6 +24711,18 @@
             28
           ],
           "vote": 6.355
+        },
+        {
+          "tmdb_id": 449574,
+          "title": "Godzilla: Planet of the Monsters",
+          "year": "2017",
+          "poster": "/hAuZ7g6TqDLv5fOqXIPgYRguOkm.jpg",
+          "genre_ids": [
+            16,
+            28,
+            878
+          ],
+          "vote": 6.378
         },
         {
           "tmdb_id": 60159,
@@ -24696,18 +24738,6 @@
           "vote": 7.4
         },
         {
-          "tmdb_id": 3146,
-          "title": "The War of the Gargantuas",
-          "year": "1966",
-          "poster": "/q8EH0y601mhYJmchoTRoo92Q0FS.jpg",
-          "genre_ids": [
-            28,
-            27,
-            878
-          ],
-          "vote": 6.3
-        },
-        {
           "tmdb_id": 268896,
           "title": "Pacific Rim: Uprising",
           "year": "2018",
@@ -24718,20 +24748,9 @@
             878
           ],
           "vote": 6.106
-        },
-        {
-          "tmdb_id": 19742,
-          "title": "Rodan",
-          "year": "1956",
-          "poster": "/mSrpaNrAIH2u0tiYvjca8yakj28.jpg",
-          "genre_ids": [
-            27,
-            878
-          ],
-          "vote": 6.5
         }
       ],
-      "updated": "2026-11-30T15:24:29.726Z"
+      "updated": "2026-12-01T14:04:00.277Z"
     },
     {
       "imdb_id": "tt35538033",
@@ -24773,7 +24792,7 @@
         "courier service",
         "virus",
         "body horror",
-        "zombie horror"
+        "casual"
       ],
       "poster": "/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
       "backdrop": "/vqNSvCFknXObgqn7nOFrJVEeGht.jpg",
@@ -24847,8 +24866,8 @@
       "trailer": "https://www.youtube.com/watch?v=mNd1gb19A-c",
       "ratings": {
         "tmdb": {
-          "value": 7.525,
-          "votes": 2683
+          "value": 7.528,
+          "votes": 2699
         },
         "imdb": null,
         "metascore": null,
@@ -27158,16 +27177,16 @@
           "vote": 5.9
         },
         {
-          "tmdb_id": 1576,
-          "title": "Resident Evil",
-          "year": "2002",
-          "poster": "/1UKNef590A0ZaMnxsscIcWuK1Em.jpg",
+          "tmdb_id": 11683,
+          "title": "Land of the Dead",
+          "year": "2005",
+          "poster": "/xxp0qcZ3n2YA53SIzWilDSfIaA4.jpg",
           "genre_ids": [
             27,
-            28,
-            878
+            878,
+            53
           ],
-          "vote": 6.688
+          "vote": 6.279
         },
         {
           "tmdb_id": 123105,
@@ -27194,18 +27213,6 @@
           "vote": 6.452
         },
         {
-          "tmdb_id": 11683,
-          "title": "Land of the Dead",
-          "year": "2005",
-          "poster": "/xxp0qcZ3n2YA53SIzWilDSfIaA4.jpg",
-          "genre_ids": [
-            27,
-            878,
-            53
-          ],
-          "vote": 6.279
-        },
-        {
           "tmdb_id": 338676,
           "title": "Extinction",
           "year": "2015",
@@ -27218,16 +27225,16 @@
           "vote": 6.363
         },
         {
-          "tmdb_id": 1562,
-          "title": "28 Weeks Later",
-          "year": "2007",
-          "poster": "/oix0aNv1lvW3nUGspUyvSIBlpbs.jpg",
+          "tmdb_id": 1576,
+          "title": "Resident Evil",
+          "year": "2002",
+          "poster": "/1UKNef590A0ZaMnxsscIcWuK1Em.jpg",
           "genre_ids": [
             27,
-            53,
+            28,
             878
           ],
-          "vote": 6.6
+          "vote": 6.687
         },
         {
           "tmdb_id": 399894,
@@ -27242,6 +27249,18 @@
           "vote": 5.87
         },
         {
+          "tmdb_id": 1562,
+          "title": "28 Weeks Later",
+          "year": "2007",
+          "poster": "/oix0aNv1lvW3nUGspUyvSIBlpbs.jpg",
+          "genre_ids": [
+            27,
+            53,
+            878
+          ],
+          "vote": 6.589
+        },
+        {
           "tmdb_id": 72190,
           "title": "World War Z",
           "year": "2013",
@@ -27254,7 +27273,7 @@
           "vote": 6.857
         }
       ],
-      "updated": "2026-11-30T15:24:30.014Z"
+      "updated": "2026-12-01T14:04:00.616Z"
     },
     {
       "imdb_id": "tt34890576",
@@ -27370,8 +27389,8 @@
       "trailer": "https://www.youtube.com/watch?v=f7jlCqdtwdM",
       "ratings": {
         "tmdb": {
-          "value": 7.388,
-          "votes": 507
+          "value": 7.382,
+          "votes": 517
         },
         "imdb": null,
         "metascore": null,
@@ -28207,7 +28226,7 @@
             878,
             53
           ],
-          "vote": 5.993
+          "vote": 5.992
         },
         {
           "tmdb_id": 9426,
@@ -28219,6 +28238,17 @@
             878
           ],
           "vote": 7.451
+        },
+        {
+          "tmdb_id": 48660,
+          "title": "The Kindred",
+          "year": "1987",
+          "poster": "/bDMUr5IQWAwUpFZFFxltLuAIb7N.jpg",
+          "genre_ids": [
+            27,
+            878
+          ],
+          "vote": 5.965
         },
         {
           "tmdb_id": 338676,
@@ -28233,17 +28263,6 @@
           "vote": 6.363
         },
         {
-          "tmdb_id": 48660,
-          "title": "The Kindred",
-          "year": "1987",
-          "poster": "/bDMUr5IQWAwUpFZFFxltLuAIb7N.jpg",
-          "genre_ids": [
-            27,
-            878
-          ],
-          "vote": 5.965
-        },
-        {
           "tmdb_id": 812320,
           "title": "Slapface",
           "year": "2022",
@@ -28253,29 +28272,6 @@
             53
           ],
           "vote": 5.9
-        },
-        {
-          "tmdb_id": 46261,
-          "title": "Don't Be Afraid of the Dark",
-          "year": "2010",
-          "poster": "/jMBMm1jwqvILV8p1K44brBnmwLK.jpg",
-          "genre_ids": [
-            14,
-            27,
-            53
-          ],
-          "vote": 5.8
-        },
-        {
-          "tmdb_id": 3145,
-          "title": "The Horror of Frankenstein",
-          "year": "1970",
-          "poster": "/8lFv0ABZqINbHijXjCc41AmrRlm.jpg",
-          "genre_ids": [
-            27,
-            878
-          ],
-          "vote": 5.8
         },
         {
           "tmdb_id": 614205,
@@ -28288,6 +28284,18 @@
             53
           ],
           "vote": 6.212
+        },
+        {
+          "tmdb_id": 46261,
+          "title": "Don't Be Afraid of the Dark",
+          "year": "2010",
+          "poster": "/jMBMm1jwqvILV8p1K44brBnmwLK.jpg",
+          "genre_ids": [
+            14,
+            27,
+            53
+          ],
+          "vote": 5.8
         },
         {
           "tmdb_id": 528985,
@@ -28324,9 +28332,21 @@
             53
           ],
           "vote": 5.912
+        },
+        {
+          "tmdb_id": 934433,
+          "title": "Scream VI",
+          "year": "2023",
+          "poster": "/wDWwtvkRRlgTiUr6TyLSMX8FCuZ.jpg",
+          "genre_ids": [
+            27,
+            53,
+            80
+          ],
+          "vote": 6.905
         }
       ],
-      "updated": "2026-11-30T15:24:30.317Z"
+      "updated": "2026-12-01T14:04:00.968Z"
     },
     {
       "imdb_id": "tt32558705",
@@ -28366,7 +28386,7 @@
         "violent revenge"
       ],
       "poster": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-      "backdrop": "/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
+      "backdrop": "/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
       "directors": [
         "Francis Lawrence"
       ],
@@ -28378,18 +28398,18 @@
       "cast": [
         {
           "name": "Joseph Zada",
-          "character": "Haymitch Abernathy",
+          "character": "Your Favorites is Not an Intern",
           "photo": "/9im3Kn4J41tK2j90E3YhKbjd8qg.jpg"
-        },
-        {
-          "name": "Mckenna Grace",
-          "character": "Maysilee Donner / Merrilee Donner",
-          "photo": "/sK0CVa56IIpFhCDrcXSTqPWxNbx.jpg"
         },
         {
           "name": "Jesse Plemons",
           "character": "Plutarch Heavensbee",
           "photo": "/v6WBJbm02mfzLhs8zeUzFRDtoly.jpg"
+        },
+        {
+          "name": "Mckenna Grace",
+          "character": "Maysilee Donner / Merrilee Donner",
+          "photo": "/sK0CVa56IIpFhCDrcXSTqPWxNbx.jpg"
         },
         {
           "name": "Ralph Fiennes",
@@ -28437,8 +28457,8 @@
       "trailer": "https://www.youtube.com/watch?v=Dr060OLTodE",
       "ratings": {
         "tmdb": {
-          "value": 7.674,
-          "votes": 474
+          "value": 7.646,
+          "votes": 501
         },
         "imdb": null,
         "metascore": null,
@@ -28912,6 +28932,12 @@
               "type": "Theatrical",
               "typeId": 3,
               "date": "2026-11-20"
+            },
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2026-12-29",
+              "note": "iTunes"
             }
           ],
           "VE": [
@@ -28936,7 +28962,13 @@
             }
           ]
         },
-        "earliestDigital": null
+        "earliestDigital": {
+          "country": "US",
+          "type": "Digital",
+          "typeId": 4,
+          "date": "2026-12-29",
+          "note": "iTunes"
+        }
       },
       "availability": {
         "CA": {
@@ -28960,7 +28992,7 @@
             12,
             878
           ],
-          "vote": 6.9
+          "vote": 6.901
         },
         {
           "tmdb_id": 101299,
@@ -28972,7 +29004,7 @@
             28,
             878
           ],
-          "vote": 7.427
+          "vote": 7.428
         },
         {
           "tmdb_id": 695721,
@@ -29007,7 +29039,7 @@
             12,
             53
           ],
-          "vote": 6.817
+          "vote": 6.816
         },
         {
           "tmdb_id": 262504,
@@ -29035,18 +29067,6 @@
           "vote": 7.068
         },
         {
-          "tmdb_id": 72710,
-          "title": "The Host",
-          "year": "2013",
-          "poster": "/1mfIZw6WgkCX310eoe0Ys14c3Fi.jpg",
-          "genre_ids": [
-            28,
-            12,
-            878
-          ],
-          "vote": 6.294
-        },
-        {
           "tmdb_id": 487186,
           "title": "Halo: Nightfall",
           "year": "2014",
@@ -29059,6 +29079,18 @@
           "vote": 6.786
         },
         {
+          "tmdb_id": 72710,
+          "title": "The Host",
+          "year": "2013",
+          "poster": "/1mfIZw6WgkCX310eoe0Ys14c3Fi.jpg",
+          "genre_ids": [
+            28,
+            12,
+            878
+          ],
+          "vote": 6.294
+        },
+        {
           "tmdb_id": 1452,
           "title": "Superman Returns",
           "year": "2006",
@@ -29068,19 +29100,19 @@
             28,
             12
           ],
-          "vote": 5.831
+          "vote": 5.832
         },
         {
-          "tmdb_id": 15289,
-          "title": "Babylon 5: The Lost Tales - Voices in the Dark",
-          "year": "2007",
-          "poster": "/vJfaGrtbugADGYdlmtI6xfWxfpB.jpg",
+          "tmdb_id": 141052,
+          "title": "Justice League",
+          "year": "2017",
+          "poster": "/eifGNCSDuxJeS1loAXil5bIGgvC.jpg",
           "genre_ids": [
             28,
             12,
             878
           ],
-          "vote": 6.421
+          "vote": 6.063
         },
         {
           "tmdb_id": 181812,
@@ -29095,7 +29127,4130 @@
           "vote": 6.234
         }
       ],
-      "updated": "2026-11-30T15:24:30.619Z"
+      "updated": "2026-12-01T14:04:01.305Z"
+    },
+    {
+      "imdb_id": "tt23289160",
+      "category": "horror",
+      "added": "2026-12-01",
+      "watched": false,
+      "pending_title": "Godzilla Minus One",
+      "tmdb_id": 940721,
+      "title": "Godzilla Minus One",
+      "original_title": "ゴジラ-1.0",
+      "year": "2023",
+      "release_date": "2023-11-03",
+      "status": "Released",
+      "runtime": 125,
+      "tagline": "戦後、日本。無（ゼロ）から負（マイナス）へ。",
+      "overview": "In postwar Japan, Godzilla brings new devastation to an already scorched landscape. With no military intervention or government help in sight, the survivors must join together in the face of despair and fight back against an unrelenting horror.",
+      "genres": [
+        "Science Fiction",
+        "Horror",
+        "Action"
+      ],
+      "genre_ids": [
+        878,
+        27,
+        28
+      ],
+      "keywords": [
+        "monster",
+        "loss of loved one",
+        "giant monster",
+        "kamikaze",
+        "duty",
+        "atomic bomb test",
+        "radioactivity",
+        "naval combat",
+        "reboot",
+        "kaiju",
+        "duringcreditsstinger",
+        "post war japan",
+        "1940s",
+        "naval battle",
+        "naval battleship"
+      ],
+      "poster": "/2E2WTX0TJEflAged6kzErwqX1kt.jpg",
+      "backdrop": "/oHBhHoNe59VH6bUMazDtJmWOFSS.jpg",
+      "directors": [
+        "Takashi Yamazaki"
+      ],
+      "writers": [
+        "Takashi Yamazaki"
+      ],
+      "cast": [
+        {
+          "name": "Ryunosuke Kamiki",
+          "character": "Koichi Shikishima",
+          "photo": "/ut7ewXjdgUmgkhJ1EtbOo9tbc7s.jpg"
+        },
+        {
+          "name": "Minami Hamabe",
+          "character": "Noriko Oishi",
+          "photo": "/eQN8N2chINckvQDiNqzDXI0v9vN.jpg"
+        },
+        {
+          "name": "Yuki Yamada",
+          "character": "Shiro Mizushima",
+          "photo": "/1oRe8UYddBYzyqAjlSwMTIFgg4K.jpg"
+        },
+        {
+          "name": "Munetaka Aoki",
+          "character": "Sosaku Tachibana",
+          "photo": "/l5GdFPBBz717Kiimyqp5ieaglVo.jpg"
+        },
+        {
+          "name": "Hidetaka Yoshioka",
+          "character": "Kenji Noda",
+          "photo": "/xWNS6qStVthhWoxmKDfNS729BjJ.jpg"
+        },
+        {
+          "name": "Sakura Ando",
+          "character": "Sumiko Ota",
+          "photo": "/k2R2ryEFEuUe2f3Dsd5yH8aRdqV.jpg"
+        },
+        {
+          "name": "Kuranosuke Sasaki",
+          "character": "Yoji Akitsu",
+          "photo": "/lPDKfLKIKDCBdqig3uhYnPjwY5h.jpg"
+        },
+        {
+          "name": "Sae Nagatani",
+          "character": "Akiko",
+          "photo": "/tfHWenV2BLQ7qfr6mbHIeFrETFT.jpg"
+        },
+        {
+          "name": "Miou Tanaka",
+          "character": "Captain Tatsuo Hotta",
+          "photo": "/4dXKZqcF1K6n6yVAGVVRlsc1RU0.jpg"
+        },
+        {
+          "name": "Yuya Endo",
+          "character": "Tadayuki Saito",
+          "photo": "/wkM6ZBelFelI4iHu4kH3CCC1y2m.jpg"
+        }
+      ],
+      "countries": [
+        "JP"
+      ],
+      "languages": [
+        "English",
+        "Japanese"
+      ],
+      "trailer": "https://www.youtube.com/watch?v=MSp68m8OJus",
+      "ratings": {
+        "tmdb": {
+          "value": 7.634,
+          "votes": 3782
+        },
+        "imdb": null,
+        "metascore": null,
+        "others": []
+      },
+      "imdb_url": "https://www.imdb.com/title/tt23289160/",
+      "releases": {
+        "byCountry": {
+          "AD": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "AE": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "AF": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "AG": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "AI": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "AL": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "AM": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "AO": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "AQ": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "AR": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            },
+            {
+              "type": "Theatrical",
+              "typeId": 3,
+              "date": "2024-10-31"
+            }
+          ],
+          "AS": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-05-31",
+              "note": "Netflix (original version) / VOD (original and black and white versions)"
+            },
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-07-31",
+              "note": "Netflix (black and white version)"
+            }
+          ],
+          "AT": [
+            {
+              "type": "Theatrical",
+              "typeId": 3,
+              "date": "2023-12-01"
+            },
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "AU": [
+            {
+              "type": "Theatrical",
+              "typeId": 3,
+              "date": "2023-12-01"
+            },
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            },
+            {
+              "type": "Physical",
+              "typeId": 5,
+              "date": "2024-12-18"
+            }
+          ],
+          "AW": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "AZ": [
+            {
+              "type": "Theatrical",
+              "typeId": 3,
+              "date": "2023-12-01",
+              "note": "12+"
+            },
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "BA": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "BB": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "BD": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "BE": [
+            {
+              "type": "Theatrical",
+              "typeId": 3,
+              "date": "2023-12-01"
+            },
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "BF": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "BG": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "BH": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "BI": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "BJ": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "BM": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "BN": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "BO": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "BR": [
+            {
+              "type": "Theatrical",
+              "typeId": 3,
+              "date": "2023-12-14"
+            },
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            },
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-08-01"
+            },
+            {
+              "type": "Theatrical",
+              "typeId": 3,
+              "date": "2026-10-24",
+              "note": "Relançamento"
+            }
+          ],
+          "BS": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "BT": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "BW": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "BY": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "BZ": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "CA": [
+            {
+              "type": "Theatrical",
+              "typeId": 3,
+              "date": "2023-12-01"
+            },
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "CC": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "CD": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "CF": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "CG": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "CH": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "CI": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "CK": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "CL": [
+            {
+              "type": "Theatrical",
+              "typeId": 3,
+              "date": "2023-12-28"
+            },
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "CM": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "CO": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "CR": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "CU": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "CV": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "CX": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "CY": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "CZ": [
+            {
+              "type": "Theatrical",
+              "typeId": 3,
+              "date": "2023-12-01"
+            },
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "DE": [
+            {
+              "type": "Theatrical (limited)",
+              "typeId": 2,
+              "date": "2023-12-01"
+            },
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            },
+            {
+              "type": "TV",
+              "typeId": 6,
+              "date": "2025-04-04",
+              "note": "RTL Zwei"
+            }
+          ],
+          "DJ": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "DK": [
+            {
+              "type": "Theatrical",
+              "typeId": 3,
+              "date": "2023-12-01"
+            },
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "DM": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "DO": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "DZ": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "EC": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "EE": [
+            {
+              "type": "Theatrical",
+              "typeId": 3,
+              "date": "2023-12-01"
+            },
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "EG": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "EH": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "ER": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "ES": [
+            {
+              "type": "Theatrical",
+              "typeId": 3,
+              "date": "2023-12-15"
+            },
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "ET": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "FI": [
+            {
+              "type": "Theatrical (limited)",
+              "typeId": 2,
+              "date": "2023-12-01"
+            },
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "FJ": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "FK": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "FM": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "FO": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "FR": [
+            {
+              "type": "Premiere",
+              "typeId": 1,
+              "date": "2023-12-07",
+              "note": "Paris International Fantastic Film Festival"
+            },
+            {
+              "type": "Theatrical (limited)",
+              "typeId": 2,
+              "date": "2023-12-07"
+            },
+            {
+              "type": "Theatrical",
+              "typeId": 3,
+              "date": "2024-01-17"
+            },
+            {
+              "type": "Theatrical (limited)",
+              "typeId": 2,
+              "date": "2024-11-02",
+              "note": "Godzilla Minus One / Minus Color"
+            },
+            {
+              "type": "Physical",
+              "typeId": 5,
+              "date": "2026-11-04",
+              "note": "Steelbook"
+            }
+          ],
+          "GA": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "GB": [
+            {
+              "type": "Theatrical",
+              "typeId": 3,
+              "date": "2023-12-15"
+            },
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            },
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-08-01",
+              "note": "Netflix (Black and White Version)"
+            },
+            {
+              "type": "Physical",
+              "typeId": 5,
+              "date": "2024-12-02",
+              "note": "4K Ultra HD / Blu-ray / DVD"
+            }
+          ],
+          "GD": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "GE": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "GF": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "GH": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "GI": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "GL": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "GM": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "GN": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "GP": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "GQ": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "GR": [
+            {
+              "type": "Theatrical",
+              "typeId": 3,
+              "date": "2023-12-01"
+            },
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "GS": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "GT": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "GU": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix (original version) / VOD (original and black and white versions)"
+            },
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-08-01",
+              "note": "Netflix (Black and White Version)"
+            }
+          ],
+          "GW": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "GY": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "HK": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            },
+            {
+              "type": "Theatrical",
+              "typeId": 3,
+              "date": "2026-10-17"
+            }
+          ],
+          "HM": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "HN": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "HR": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "HT": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "HU": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "ID": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "IE": [
+            {
+              "type": "Theatrical",
+              "typeId": 3,
+              "date": "2023-12-15"
+            },
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "IL": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "IN": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "IO": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "IQ": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "IR": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "IS": [
+            {
+              "type": "Theatrical",
+              "typeId": 3,
+              "date": "2023-12-08"
+            },
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "IT": [
+            {
+              "type": "Theatrical (limited)",
+              "typeId": 2,
+              "date": "2023-12-01"
+            },
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "JM": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "JO": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "JP": [
+            {
+              "type": "Premiere",
+              "typeId": 1,
+              "date": "2023-11-01",
+              "note": "Tokyo International Film Festival"
+            },
+            {
+              "type": "Theatrical",
+              "typeId": 3,
+              "date": "2023-11-03"
+            },
+            {
+              "type": "Theatrical",
+              "typeId": 3,
+              "date": "2024-01-12",
+              "note": "Black and white version"
+            },
+            {
+              "type": "Physical",
+              "typeId": 5,
+              "date": "2024-05-01"
+            },
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-05-03",
+              "note": "Prime Video"
+            }
+          ],
+          "KE": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "KG": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "KH": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "KI": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "KM": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "KN": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "KR": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "KW": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "KY": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "KZ": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "LA": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "LB": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "LC": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "LI": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "LK": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "LR": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "LS": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "LT": [
+            {
+              "type": "Theatrical (limited)",
+              "typeId": 2,
+              "date": "2023-12-01"
+            },
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "LU": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "LV": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "LY": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "MA": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "MC": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "MD": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "ME": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "MG": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "MH": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "MK": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "ML": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "MM": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "MN": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "MO": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "MP": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix (original version) / VOD (original and black and white versions)"
+            },
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-08-01",
+              "note": "Netflix (Black and White Version)"
+            }
+          ],
+          "MQ": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "MR": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "MS": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "MT": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "MU": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "MV": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "MW": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "MX": [
+            {
+              "type": "Theatrical",
+              "typeId": 3,
+              "date": "2023-12-28"
+            },
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "MY": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "MZ": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "NA": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "NC": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "NE": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "NF": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "NG": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "NI": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "NL": [
+            {
+              "type": "Theatrical",
+              "typeId": 3,
+              "date": "2023-12-01"
+            },
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "NO": [
+            {
+              "type": "Theatrical",
+              "typeId": 3,
+              "date": "2023-12-01"
+            },
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "NP": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "NR": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "NU": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "NZ": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "OM": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "PA": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "PE": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "PF": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "PG": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "PH": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "PK": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "PL": [
+            {
+              "type": "Theatrical (limited)",
+              "typeId": 2,
+              "date": "2023-12-01"
+            },
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            },
+            {
+              "type": "TV",
+              "typeId": 6,
+              "date": "2025-02-28",
+              "note": "TVN"
+            },
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2025-03-01",
+              "note": "Player"
+            }
+          ],
+          "PM": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "PN": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "PR": [
+            {
+              "type": "Theatrical",
+              "typeId": 3,
+              "date": "2023-12-07"
+            },
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix (original version) / VOD (original and black and white versions)"
+            },
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-08-01",
+              "note": "Netflix (black and white version)"
+            },
+            {
+              "type": "Theatrical (limited)",
+              "typeId": 2,
+              "date": "2024-10-31"
+            }
+          ],
+          "PS": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "PT": [
+            {
+              "type": "Theatrical",
+              "typeId": 3,
+              "date": "2023-12-28"
+            },
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "PW": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "PY": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "QA": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "RE": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "RO": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "RS": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "RW": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "SA": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "SB": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "SC": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "SD": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "SE": [
+            {
+              "type": "Theatrical",
+              "typeId": 3,
+              "date": "2023-12-01"
+            },
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "SG": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "SH": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "SI": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "SK": [
+            {
+              "type": "Theatrical",
+              "typeId": 3,
+              "date": "2023-12-01"
+            },
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "SL": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "SM": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "SN": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "SO": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "SR": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "SS": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "ST": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "SV": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "SZ": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "TC": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "TD": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "TG": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "TH": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            },
+            {
+              "type": "Theatrical (limited)",
+              "typeId": 2,
+              "date": "2024-08-30",
+              "note": "Godzilla Film Festival "
+            }
+          ],
+          "TJ": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "TK": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "TL": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "TM": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "TN": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "TO": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "TR": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "TT": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "TV": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "TW": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            },
+            {
+              "type": "Theatrical (limited)",
+              "typeId": 2,
+              "date": "2025-01-29"
+            },
+            {
+              "type": "Theatrical (limited)",
+              "typeId": 2,
+              "date": "2025-02-27",
+              "note": "Black and White Version"
+            }
+          ],
+          "TZ": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "UA": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "UG": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "UM": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "US": [
+            {
+              "type": "Theatrical",
+              "typeId": 3,
+              "date": "2023-12-01"
+            },
+            {
+              "type": "Theatrical",
+              "typeId": 3,
+              "date": "2024-01-26",
+              "note": "Black and white version"
+            },
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix (original version) / VOD (original and black and white versions)"
+            },
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-08-01",
+              "note": "Netflix (black and white version)"
+            },
+            {
+              "type": "Theatrical",
+              "typeId": 3,
+              "date": "2024-11-01"
+            }
+          ],
+          "UY": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "UZ": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "VA": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "VC": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "VE": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "VG": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "VI": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix (original version) / VOD (original and black and white versions)"
+            },
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-08-01",
+              "note": "Netflix (black and white version)"
+            }
+          ],
+          "VN": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            },
+            {
+              "type": "Theatrical",
+              "typeId": 3,
+              "date": "2025-11-07"
+            }
+          ],
+          "VU": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "WF": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "WS": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "YE": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "YT": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "ZA": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "ZM": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ],
+          "ZW": [
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2024-06-01",
+              "note": "Netflix"
+            }
+          ]
+        },
+        "earliestDigital": {
+          "country": "JP",
+          "type": "Physical",
+          "typeId": 5,
+          "date": "2024-05-01"
+        }
+      },
+      "availability": {
+        "AD": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=AD",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "AE": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=AE",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "AG": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=AG",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "AL": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=AL",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "AO": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=AO",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "AR": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=AR",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ],
+          "rent": [
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            }
+          ],
+          "buy": [
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            }
+          ]
+        },
+        "AT": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=AT",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            },
+            {
+              "name": "RTL+",
+              "logo": "/er0P3HwuVruKgnOqF8CoNdAAPPD.png"
+            },
+            {
+              "name": "RTL+ Max Amazon Channel",
+              "logo": "/4a1AfcgwF3QeEmRkgbpFj3QZdJn.png"
+            }
+          ],
+          "rent": [
+            {
+              "name": "Amazon Video",
+              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+            }
+          ],
+          "buy": [
+            {
+              "name": "Amazon Video",
+              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+            }
+          ]
+        },
+        "AU": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=AU",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            },
+            {
+              "name": "Netflix Standard with Ads",
+              "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+            }
+          ],
+          "rent": [
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            },
+            {
+              "name": "Amazon Video",
+              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+            }
+          ],
+          "buy": [
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            },
+            {
+              "name": "Amazon Video",
+              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+            }
+          ]
+        },
+        "AZ": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=AZ",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "BA": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=BA",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "BB": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=BB",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "BE": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=BE",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "BG": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=BG",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "BH": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=BH",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "BM": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=BM",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "BO": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=BO",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ],
+          "rent": [
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            }
+          ],
+          "buy": [
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            }
+          ]
+        },
+        "BR": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=BR",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            },
+            {
+              "name": "Netflix Standard with Ads",
+              "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+            }
+          ],
+          "rent": [
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            }
+          ],
+          "buy": [
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            }
+          ]
+        },
+        "BS": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=BS",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "BY": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=BY",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "BZ": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=BZ",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "CA": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=CA",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            },
+            {
+              "name": "Netflix Standard with Ads",
+              "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+            }
+          ],
+          "rent": [
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            },
+            {
+              "name": "YouTube",
+              "logo": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png"
+            },
+            {
+              "name": "Amazon Video",
+              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+            },
+            {
+              "name": "Plex",
+              "logo": "/blAEhvx3XX8sV0fFVFk88FFjubs.png"
+            }
+          ],
+          "buy": [
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            },
+            {
+              "name": "YouTube",
+              "logo": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png"
+            },
+            {
+              "name": "Amazon Video",
+              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+            }
+          ]
+        },
+        "CH": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=CH",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "CI": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=CI",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "CL": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=CL",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ],
+          "rent": [
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            }
+          ],
+          "buy": [
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            }
+          ]
+        },
+        "CM": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=CM",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "CO": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=CO",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ],
+          "rent": [
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            }
+          ],
+          "buy": [
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            }
+          ]
+        },
+        "CR": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=CR",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ],
+          "rent": [
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            }
+          ],
+          "buy": [
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            }
+          ]
+        },
+        "CU": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=CU",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "CV": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=CV",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "CY": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=CY",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "CZ": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=CZ",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "DE": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=DE",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            },
+            {
+              "name": "RTL+",
+              "logo": "/er0P3HwuVruKgnOqF8CoNdAAPPD.png"
+            },
+            {
+              "name": "RTL+ Max Amazon Channel",
+              "logo": "/4a1AfcgwF3QeEmRkgbpFj3QZdJn.png"
+            },
+            {
+              "name": "Netflix Standard with Ads",
+              "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+            }
+          ],
+          "rent": [
+            {
+              "name": "Amazon Video",
+              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+            }
+          ],
+          "buy": [
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            },
+            {
+              "name": "Amazon Video",
+              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+            }
+          ]
+        },
+        "DK": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=DK",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "DO": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=DO",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "DZ": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=DZ",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "EC": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=EC",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ],
+          "rent": [
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            }
+          ],
+          "buy": [
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            }
+          ]
+        },
+        "EE": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=EE",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "EG": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=EG",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "ES": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=ES",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            },
+            {
+              "name": "Netflix Standard with Ads",
+              "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+            }
+          ],
+          "rent": [
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            }
+          ],
+          "buy": [
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            }
+          ]
+        },
+        "FI": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=FI",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "FJ": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=FJ",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "FR": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=FR",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            },
+            {
+              "name": "Netflix Standard with Ads",
+              "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+            }
+          ],
+          "rent": [
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            }
+          ],
+          "buy": [
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            }
+          ]
+        },
+        "GB": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=GB",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            },
+            {
+              "name": "Netflix Standard with Ads",
+              "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+            }
+          ],
+          "rent": [
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            },
+            {
+              "name": "Amazon Video",
+              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+            },
+            {
+              "name": "YouTube",
+              "logo": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png"
+            }
+          ],
+          "buy": [
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            },
+            {
+              "name": "Amazon Video",
+              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+            },
+            {
+              "name": "YouTube",
+              "logo": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png"
+            }
+          ]
+        },
+        "GF": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=GF",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "GG": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=GG",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ],
+          "rent": [
+            {
+              "name": "Amazon Video",
+              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+            }
+          ],
+          "buy": [
+            {
+              "name": "Amazon Video",
+              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+            }
+          ]
+        },
+        "GH": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=GH",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "GI": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=GI",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "GQ": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=GQ",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "GR": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=GR",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "GT": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=GT",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ],
+          "rent": [
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            }
+          ],
+          "buy": [
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            }
+          ]
+        },
+        "HK": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=HK",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "HN": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=HN",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ],
+          "rent": [
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            }
+          ],
+          "buy": [
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            }
+          ]
+        },
+        "HR": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=HR",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "HU": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=HU",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "ID": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=ID",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "IE": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=IE",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "IL": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=IL",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "IN": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=IN",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "IQ": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=IQ",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "IS": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=IS",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "IT": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=IT",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ],
+          "rent": [
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            }
+          ],
+          "buy": [
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            }
+          ]
+        },
+        "JM": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=JM",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "JO": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=JO",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "JP": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=JP",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            },
+            {
+              "name": "Amazon Prime Video",
+              "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+            },
+            {
+              "name": "Hulu",
+              "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            },
+            {
+              "name": "U-NEXT",
+              "logo": "/3DGpCh83CR9lDzyKbNWlmUBexBF.png"
+            },
+            {
+              "name": "Netflix Standard with Ads",
+              "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+            },
+            {
+              "name": "Amazon Prime Video with Ads",
+              "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+            }
+          ],
+          "rent": [
+            {
+              "name": "Amazon Video",
+              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+            },
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            },
+            {
+              "name": "FOD",
+              "logo": "/m0tkTiV5TN7NWfazDEYc8NoVXSd.png"
+            }
+          ],
+          "buy": [
+            {
+              "name": "Amazon Video",
+              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+            },
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            }
+          ]
+        },
+        "KE": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=KE",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "KR": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=KR",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            },
+            {
+              "name": "Netflix Standard with Ads",
+              "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+            }
+          ]
+        },
+        "KW": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=KW",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "LB": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=LB",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "LC": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=LC",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "LI": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=LI",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "LT": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=LT",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "LU": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=LU",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "LV": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=LV",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "LY": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=LY",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "MA": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=MA",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "MC": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=MC",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "MD": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=MD",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "ME": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=ME",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "MG": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=MG",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "MK": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=MK",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "ML": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=ML",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "MT": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=MT",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "MU": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=MU",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "MX": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=MX",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            },
+            {
+              "name": "Netflix Standard with Ads",
+              "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+            }
+          ],
+          "rent": [
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            }
+          ],
+          "buy": [
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            }
+          ]
+        },
+        "MY": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=MY",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "MZ": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=MZ",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "NE": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=NE",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "NG": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=NG",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "NI": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=NI",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "NL": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=NL",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ],
+          "rent": [
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            }
+          ],
+          "buy": [
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            }
+          ]
+        },
+        "NO": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=NO",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "NZ": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=NZ",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "OM": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=OM",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "PA": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=PA",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "PE": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=PE",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ],
+          "rent": [
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            }
+          ],
+          "buy": [
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            }
+          ]
+        },
+        "PF": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=PF",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "PH": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=PH",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "PK": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=PK",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "PL": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=PL",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ],
+          "rent": [
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            }
+          ],
+          "buy": [
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            }
+          ]
+        },
+        "PS": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=PS",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "PT": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=PT",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "PY": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=PY",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ],
+          "rent": [
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            }
+          ],
+          "buy": [
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            }
+          ]
+        },
+        "QA": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=QA",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "RO": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=RO",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "RS": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=RS",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "SA": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=SA",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "SC": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=SC",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "SE": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=SE",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "SG": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=SG",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "SI": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=SI",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "SK": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=SK",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "SM": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=SM",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "SN": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=SN",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "SV": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=SV",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "TC": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=TC",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "TD": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=TD",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "TH": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=TH",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "TN": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=TN",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "TR": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=TR",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "TT": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=TT",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "TW": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=TW",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "TZ": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=TZ",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "UA": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=UA",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "UG": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=UG",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "US": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=US",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            },
+            {
+              "name": "Netflix Standard with Ads",
+              "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+            }
+          ],
+          "rent": [
+            {
+              "name": "Amazon Video",
+              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+            },
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            },
+            {
+              "name": "Google Play Movies",
+              "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+            },
+            {
+              "name": "YouTube",
+              "logo": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png"
+            },
+            {
+              "name": "Fandango At Home",
+              "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+            },
+            {
+              "name": "Plex",
+              "logo": "/blAEhvx3XX8sV0fFVFk88FFjubs.png"
+            }
+          ],
+          "buy": [
+            {
+              "name": "Amazon Video",
+              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+            },
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            },
+            {
+              "name": "Google Play Movies",
+              "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
+            },
+            {
+              "name": "YouTube",
+              "logo": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png"
+            },
+            {
+              "name": "Fandango At Home",
+              "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+            }
+          ]
+        },
+        "UY": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=UY",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "VE": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=VE",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ],
+          "rent": [
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            }
+          ],
+          "buy": [
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            }
+          ]
+        },
+        "YE": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=YE",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "ZA": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=ZA",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "ZM": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=ZM",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "ZW": {
+          "link": "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=ZW",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        }
+      },
+      "recommendations": [
+        {
+          "tmdb_id": 1381071,
+          "title": "Godzilla Minus Zero",
+          "year": "2026",
+          "poster": "/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg",
+          "genre_ids": [
+            878,
+            27,
+            28
+          ],
+          "vote": 7.6
+        },
+        {
+          "tmdb_id": 315011,
+          "title": "Shin Godzilla",
+          "year": "2016",
+          "poster": "/jPNShaWZMpVF0iQ7j1dvTuZLD20.jpg",
+          "genre_ids": [
+            28,
+            878,
+            27
+          ],
+          "vote": 7.3
+        },
+        {
+          "tmdb_id": 536115,
+          "title": "Godzilla: The Planet Eater",
+          "year": "2018",
+          "poster": "/fOA44BITFth0u4hMSOUgpK0kM6t.jpg",
+          "genre_ids": [
+            16,
+            878,
+            28,
+            12
+          ],
+          "vote": 6.492
+        },
+        {
+          "tmdb_id": 18289,
+          "title": "Godzilla vs. Biollante",
+          "year": "1989",
+          "poster": "/dAr3SzPTfKP23uILP4BBiML8MVG.jpg",
+          "genre_ids": [
+            28,
+            27,
+            878
+          ],
+          "vote": 7.324
+        },
+        {
+          "tmdb_id": 10643,
+          "title": "Godzilla 2000: Millennium",
+          "year": "1999",
+          "poster": "/7BrjFxV0j5VzZRfVYeYbFXMUweB.jpg",
+          "genre_ids": [
+            28,
+            12,
+            878
+          ],
+          "vote": 6.9
+        },
+        {
+          "tmdb_id": 3160,
+          "title": "Frankenstein Conquers the World",
+          "year": "1965",
+          "poster": "/wXzG32nsY6i8mMslXGrsHMOZla9.jpg",
+          "genre_ids": [
+            27,
+            878,
+            28
+          ],
+          "vote": 6.7
+        },
+        {
+          "tmdb_id": 449574,
+          "title": "Godzilla: Planet of the Monsters",
+          "year": "2017",
+          "poster": "/hAuZ7g6TqDLv5fOqXIPgYRguOkm.jpg",
+          "genre_ids": [
+            16,
+            28,
+            878
+          ],
+          "vote": 6.378
+        },
+        {
+          "tmdb_id": 39464,
+          "title": "Godzilla vs. Hedorah",
+          "year": "1971",
+          "poster": "/sy9k4VKud71zhY4a7kaq9flptw.jpg",
+          "genre_ids": [
+            878,
+            28,
+            27
+          ],
+          "vote": 6.821
+        },
+        {
+          "tmdb_id": 60159,
+          "title": "Gamera 3: Revenge of Iris",
+          "year": "1999",
+          "poster": "/yeUzjv04YdWS3Er5m1gPJJS1D10.jpg",
+          "genre_ids": [
+            14,
+            878,
+            27,
+            28
+          ],
+          "vote": 7.4
+        },
+        {
+          "tmdb_id": 443791,
+          "title": "Underwater",
+          "year": "2020",
+          "poster": "/gzlbb3yeVISpQ3REd3Ga1scWGTU.jpg",
+          "genre_ids": [
+            27,
+            878
+          ],
+          "vote": 6.323
+        },
+        {
+          "tmdb_id": 39469,
+          "title": "Godzilla: Tokyo S.O.S.",
+          "year": "2003",
+          "poster": "/iwRJNFY9yvtPdu0DsTXOJ8sAap3.jpg",
+          "genre_ids": [
+            28,
+            14,
+            12,
+            878
+          ],
+          "vote": 7.2
+        },
+        {
+          "tmdb_id": 3107,
+          "title": "Destroy All Monsters",
+          "year": "1968",
+          "poster": "/24r1hsRisfUidwLF67J0iMuWh7p.jpg",
+          "genre_ids": [
+            878,
+            28
+          ],
+          "vote": 6.9
+        }
+      ],
+      "updated": "2026-12-01T14:04:01.642Z"
     }
   ]
 }
