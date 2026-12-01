@@ -1,6 +1,6 @@
 {
   "home_country": "CH",
-  "generated": "2026-12-01T14:04:01.893Z",
+  "generated": "2026-12-01T22:36:21.226Z",
   "movies": [
     {
       "imdb_id": "tt1457767",
@@ -48,8 +48,8 @@
         "James Wan"
       ],
       "writers": [
-        "Chad Hayes",
-        "Carey Hayes"
+        "Carey Hayes",
+        "Chad Hayes"
       ],
       "cast": [
         {
@@ -113,7 +113,7 @@
       "ratings": {
         "tmdb": {
           "value": 7.545,
-          "votes": 13348
+          "votes": 13350
         },
         "imdb": null,
         "metascore": null,
@@ -3644,7 +3644,7 @@
             27,
             53
           ],
-          "vote": 6.711
+          "vote": 6.71
         },
         {
           "tmdb_id": 72571,
@@ -3689,7 +3689,7 @@
             9648,
             53
           ],
-          "vote": 7.32
+          "vote": 7.319
         },
         {
           "tmdb_id": 18781,
@@ -3700,7 +3700,7 @@
             53,
             27
           ],
-          "vote": 6.2
+          "vote": 6.164
         },
         {
           "tmdb_id": 345911,
@@ -3711,7 +3711,7 @@
             27,
             9648
           ],
-          "vote": 6.387
+          "vote": 6.388
         },
         {
           "tmdb_id": 44698,
@@ -3757,7 +3757,7 @@
           "vote": 6
         }
       ],
-      "updated": "2026-12-01T14:03:55.826Z"
+      "updated": "2026-12-01T22:36:14.619Z"
     },
     {
       "imdb_id": "tt0245429",
@@ -3870,7 +3870,7 @@
       "ratings": {
         "tmdb": {
           "value": 8.537,
-          "votes": 19327
+          "votes": 19330
         },
         "imdb": null,
         "metascore": null,
@@ -6804,7 +6804,7 @@
           "vote": 6.884
         }
       ],
-      "updated": "2026-12-01T14:03:56.176Z"
+      "updated": "2026-12-01T22:36:14.985Z"
     },
     {
       "imdb_id": "tt15239678",
@@ -6917,7 +6917,7 @@
       "trailer": "https://www.youtube.com/watch?v=U2Qp5pL3ovA",
       "ratings": {
         "tmdb": {
-          "value": 8.144,
+          "value": 8.1,
           "votes": 9104
         },
         "imdb": null,
@@ -11004,7 +11004,7 @@
             878,
             12
           ],
-          "vote": 7.787
+          "vote": 7.8
         },
         {
           "tmdb_id": 1895,
@@ -11076,7 +11076,7 @@
             12,
             878
           ],
-          "vote": 7.541
+          "vote": 7.54
         },
         {
           "tmdb_id": 80274,
@@ -11088,7 +11088,7 @@
             28,
             12
           ],
-          "vote": 6.593
+          "vote": 6.592
         },
         {
           "tmdb_id": 447365,
@@ -11100,7 +11100,7 @@
             12,
             28
           ],
-          "vote": 7.932
+          "vote": 7.931
         },
         {
           "tmdb_id": 262504,
@@ -11139,7 +11139,7 @@
           "vote": 6.234
         }
       ],
-      "updated": "2026-12-01T14:03:56.518Z"
+      "updated": "2026-12-01T22:36:15.358Z"
     },
     {
       "imdb_id": "tt2056785",
@@ -11255,8 +11255,8 @@
       "trailer": "https://www.youtube.com/watch?v=bJQGtSeLPII",
       "ratings": {
         "tmdb": {
-          "value": 8.5,
-          "votes": 341
+          "value": 8.459,
+          "votes": 342
         },
         "imdb": null,
         "metascore": null,
@@ -11770,7 +11770,7 @@
             12,
             14
           ],
-          "vote": 6.624
+          "vote": 6.6
         },
         {
           "tmdb_id": 116711,
@@ -11889,7 +11889,7 @@
           "vote": 7.216
         }
       ],
-      "updated": "2026-12-01T14:03:56.919Z"
+      "updated": "2026-12-01T22:36:15.771Z"
     },
     {
       "imdb_id": "tt22084616",
@@ -12005,8 +12005,8 @@
       "trailer": "https://www.youtube.com/watch?v=P3uI5sLosKU",
       "ratings": {
         "tmdb": {
-          "value": 8.449,
-          "votes": 7246
+          "value": 8.448,
+          "votes": 7253
         },
         "imdb": null,
         "metascore": null,
@@ -12884,6 +12884,12 @@
               "typeId": 5,
               "date": "2026-12-15",
               "note": "4K Ultra HD / Blu-ray / DVD"
+            },
+            {
+              "type": "Digital",
+              "typeId": 4,
+              "date": "2026-12-29",
+              "note": "Netflix"
             }
           ],
           "UY": [
@@ -13029,10 +13035,6 @@
           ],
           "buy": [
             {
-              "name": "Amazon Video",
-              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-            },
-            {
               "name": "Apple TV Store",
               "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
             },
@@ -13070,10 +13072,6 @@
             {
               "name": "Apple TV Store",
               "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-            },
-            {
-              "name": "Amazon Video",
-              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
             }
           ]
         },
@@ -13125,10 +13123,6 @@
             {
               "name": "Rakuten TV",
               "logo": "/872dfVu1biZISJ8rO143CZZutPR.png"
-            },
-            {
-              "name": "Amazon Video",
-              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
             }
           ]
         },
@@ -13496,10 +13490,6 @@
               "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
             },
             {
-              "name": "Amazon Video",
-              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-            },
-            {
               "name": "MagentaTV",
               "logo": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png"
             },
@@ -13674,10 +13664,6 @@
             {
               "name": "Rakuten TV",
               "logo": "/872dfVu1biZISJ8rO143CZZutPR.png"
-            },
-            {
-              "name": "Amazon Video",
-              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
             }
           ]
         },
@@ -13727,10 +13713,6 @@
             {
               "name": "Viaplay",
               "logo": "/c1J9PGGowXwW5AxAaZaGipeFu7U.png"
-            },
-            {
-              "name": "Amazon Video",
-              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
             }
           ]
         },
@@ -13769,6 +13751,14 @@
             {
               "name": "Pathé Home",
               "logo": "/zbXVTncv6m6ojLjPQJeW7u0SYKp.png"
+            },
+            {
+              "name": "VIVA by videofutur",
+              "logo": "/uzTONLCUH92RRMSzs206OYtWVml.png"
+            },
+            {
+              "name": "Premiere Max",
+              "logo": "/yERf5EH3GjWMB0ZSWPaov1kCKrR.png"
             }
           ]
         },
@@ -13814,12 +13804,6 @@
         "GG": {
           "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=GG",
           "rent": [
-            {
-              "name": "Amazon Video",
-              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-            }
-          ],
-          "buy": [
             {
               "name": "Amazon Video",
               "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
@@ -14060,10 +14044,6 @@
             {
               "name": "Rakuten TV",
               "logo": "/872dfVu1biZISJ8rO143CZZutPR.png"
-            },
-            {
-              "name": "Amazon Video",
-              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
             }
           ]
         },
@@ -14139,10 +14119,6 @@
             {
               "name": "Viaplay",
               "logo": "/c1J9PGGowXwW5AxAaZaGipeFu7U.png"
-            },
-            {
-              "name": "Amazon Video",
-              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
             }
           ]
         },
@@ -14170,10 +14146,6 @@
             {
               "name": "Rakuten TV",
               "logo": "/872dfVu1biZISJ8rO143CZZutPR.png"
-            },
-            {
-              "name": "Amazon Video",
-              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
             }
           ]
         },
@@ -14536,10 +14508,6 @@
               "logo": "/872dfVu1biZISJ8rO143CZZutPR.png"
             },
             {
-              "name": "Amazon Video",
-              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-            },
-            {
               "name": "meJane",
               "logo": "/sLa7ctMpAoKdxIS72mHl7xuhONL.png"
             }
@@ -14599,10 +14567,6 @@
             {
               "name": "TV 2 Play",
               "logo": "/m502wSLGwHL9WUK38NeAbwrBk6P.png"
-            },
-            {
-              "name": "Amazon Video",
-              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
             }
           ]
         },
@@ -14630,10 +14594,6 @@
             {
               "name": "Apple TV Store",
               "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-            },
-            {
-              "name": "Amazon Video",
-              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
             }
           ]
         },
@@ -14751,10 +14711,6 @@
               "logo": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png"
             },
             {
-              "name": "Amazon Video",
-              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-            },
-            {
               "name": "Rakuten TV",
               "logo": "/872dfVu1biZISJ8rO143CZZutPR.png"
             },
@@ -14794,10 +14750,6 @@
             {
               "name": "Rakuten TV",
               "logo": "/872dfVu1biZISJ8rO143CZZutPR.png"
-            },
-            {
-              "name": "Amazon Video",
-              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
             }
           ]
         },
@@ -15236,7 +15188,7 @@
             12,
             878
           ],
-          "vote": 7.945
+          "vote": 7.9
         },
         {
           "tmdb_id": 102382,
@@ -15248,7 +15200,7 @@
             12,
             878
           ],
-          "vote": 6.569
+          "vote": 6.568
         },
         {
           "tmdb_id": 640146,
@@ -15272,7 +15224,7 @@
             28,
             12
           ],
-          "vote": 6.715
+          "vote": 6.714
         },
         {
           "tmdb_id": 271110,
@@ -15284,7 +15236,7 @@
             28,
             878
           ],
-          "vote": 7.456
+          "vote": 7.455
         },
         {
           "tmdb_id": 298618,
@@ -15296,7 +15248,7 @@
             878,
             12
           ],
-          "vote": 6.593
+          "vote": 6.592
         },
         {
           "tmdb_id": 447365,
@@ -15308,7 +15260,7 @@
             12,
             28
           ],
-          "vote": 7.932
+          "vote": 7.931
         },
         {
           "tmdb_id": 100402,
@@ -15320,7 +15272,7 @@
             12,
             878
           ],
-          "vote": 7.652
+          "vote": 7.651
         },
         {
           "tmdb_id": 283995,
@@ -15344,7 +15296,7 @@
             12,
             878
           ],
-          "vote": 6.063
+          "vote": 6.062
         },
         {
           "tmdb_id": 10138,
@@ -15371,7 +15323,7 @@
           "vote": 8.087
         }
       ],
-      "updated": "2026-12-01T14:03:57.249Z"
+      "updated": "2026-12-01T22:36:16.195Z"
     },
     {
       "imdb_id": "tt45368240",
@@ -15479,8 +15431,8 @@
       "trailer": "https://www.youtube.com/watch?v=IEx8D1Wb__U",
       "ratings": {
         "tmdb": {
-          "value": 8.427,
-          "votes": 322
+          "value": 8.4,
+          "votes": 323
         },
         "imdb": null,
         "metascore": null,
@@ -16259,7 +16211,7 @@
           "vote": 7.825
         }
       ],
-      "updated": "2026-12-01T14:03:57.591Z"
+      "updated": "2026-12-01T22:36:16.558Z"
     },
     {
       "imdb_id": "tt21357150",
@@ -16562,7 +16514,7 @@
             {
               "type": "Theatrical",
               "typeId": 3,
-              "date": "2026-12-17"
+              "date": "2026-12-16"
             }
           ],
           "IN": [
@@ -16817,7 +16769,7 @@
             12,
             878
           ],
-          "vote": 6.063
+          "vote": 6.1
         },
         {
           "tmdb_id": 299536,
@@ -16853,7 +16805,7 @@
             12,
             28
           ],
-          "vote": 7.932
+          "vote": 7.931
         },
         {
           "tmdb_id": 320288,
@@ -16940,7 +16892,7 @@
           "vote": 8.087
         }
       ],
-      "updated": "2026-12-01T14:03:57.916Z"
+      "updated": "2026-12-01T22:36:16.923Z"
     },
     {
       "imdb_id": "tt31378509",
@@ -17651,7 +17603,7 @@
             878,
             12
           ],
-          "vote": 8.144
+          "vote": 8.1
         },
         {
           "tmdb_id": 188927,
@@ -17698,7 +17650,7 @@
             878,
             12
           ],
-          "vote": 7.787
+          "vote": 7.8
         },
         {
           "tmdb_id": 181812,
@@ -17734,7 +17686,7 @@
             28,
             12
           ],
-          "vote": 6.593
+          "vote": 6.592
         },
         {
           "tmdb_id": 339964,
@@ -17785,7 +17737,7 @@
           "vote": 5.9
         }
       ],
-      "updated": "2026-12-01T14:03:58.245Z"
+      "updated": "2026-12-01T22:36:17.286Z"
     },
     {
       "imdb_id": "tt16360004",
@@ -17839,8 +17791,8 @@
       ],
       "writers": [
         "Christopher Miller",
-        "Phil Lord",
         "David Callaham",
+        "Phil Lord",
         "Samantha Suyi Lee"
       ],
       "cast": [
@@ -18134,7 +18086,7 @@
             28,
             80
           ],
-          "vote": 7.327
+          "vote": 7.326
         },
         {
           "tmdb_id": 270768,
@@ -18151,7 +18103,7 @@
           "vote": 7.5
         }
       ],
-      "updated": "2026-12-01T14:03:58.588Z"
+      "updated": "2026-12-01T22:36:17.651Z"
     },
     {
       "imdb_id": "tt18270542",
@@ -18269,8 +18221,8 @@
       "trailer": "https://www.youtube.com/watch?v=oAmCTknTA6I",
       "ratings": {
         "tmdb": {
-          "value": 9,
-          "votes": 1
+          "value": 9.5,
+          "votes": 2
         },
         "imdb": null,
         "metascore": null,
@@ -19097,7 +19049,7 @@
           "vote": 7.517
         }
       ],
-      "updated": "2026-12-01T14:03:58.913Z"
+      "updated": "2026-12-01T22:36:18.011Z"
     },
     {
       "imdb_id": "tt16744566",
@@ -19330,7 +19282,7 @@
             10751,
             35
           ],
-          "vote": 7.406
+          "vote": 7.405
         },
         {
           "tmdb_id": 939243,
@@ -19382,7 +19334,7 @@
             10751,
             12
           ],
-          "vote": 6.782
+          "vote": 6.783
         },
         {
           "tmdb_id": 136793,
@@ -19464,7 +19416,7 @@
           "vote": 6.409
         }
       ],
-      "updated": "2026-12-01T14:03:59.248Z"
+      "updated": "2026-12-01T22:36:18.372Z"
     },
     {
       "imdb_id": "tt31450459",
@@ -19583,7 +19535,7 @@
       "trailer": "https://www.youtube.com/watch?v=job8V254NAE",
       "ratings": {
         "tmdb": {
-          "value": 7.501,
+          "value": 7.5,
           "votes": 544
         },
         "imdb": null,
@@ -20284,11 +20236,6 @@
               "type": "Theatrical",
               "typeId": 3,
               "date": "2026-10-02"
-            },
-            {
-              "type": "Digital",
-              "typeId": 4,
-              "date": "2026-12-29"
             }
           ],
           "UY": [
@@ -20314,10 +20261,11 @@
           ]
         },
         "earliestDigital": {
-          "country": "US",
+          "country": "BR",
           "type": "Digital",
           "typeId": 4,
-          "date": "2026-12-29"
+          "date": "2027-01-05",
+          "note": "Prime Video"
         }
       },
       "availability": {},
@@ -20464,7 +20412,7 @@
           "vote": 6.525
         }
       ],
-      "updated": "2026-12-01T14:03:59.605Z"
+      "updated": "2026-12-01T22:36:18.737Z"
     },
     {
       "imdb_id": "tt32820897",
@@ -23856,7 +23804,7 @@
             28,
             14
           ],
-          "vote": 6.131
+          "vote": 6.1
         },
         {
           "tmdb_id": 567006,
@@ -23884,7 +23832,7 @@
           "vote": 7.57
         }
       ],
-      "updated": "2026-12-01T14:03:59.936Z"
+      "updated": "2026-12-01T22:36:19.098Z"
     },
     {
       "imdb_id": "tt34384661",
@@ -23996,8 +23944,8 @@
       "trailer": "https://www.youtube.com/watch?v=Pu0pH5BuCPM",
       "ratings": {
         "tmdb": {
-          "value": 7.6,
-          "votes": 328
+          "value": 7.637,
+          "votes": 329
         },
         "imdb": null,
         "metascore": null,
@@ -24722,7 +24670,7 @@
             28,
             878
           ],
-          "vote": 6.378
+          "vote": 6.374
         },
         {
           "tmdb_id": 60159,
@@ -24750,7 +24698,7 @@
           "vote": 6.106
         }
       ],
-      "updated": "2026-12-01T14:04:00.277Z"
+      "updated": "2026-12-01T22:36:19.464Z"
     },
     {
       "imdb_id": "tt35538033",
@@ -24867,7 +24815,7 @@
       "ratings": {
         "tmdb": {
           "value": 7.528,
-          "votes": 2699
+          "votes": 2705
         },
         "imdb": null,
         "metascore": null,
@@ -25854,10 +25802,6 @@
             {
               "name": "Apple TV Store",
               "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-            },
-            {
-              "name": "Amazon Video",
-              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
             }
           ]
         },
@@ -26052,10 +25996,6 @@
             {
               "name": "Rakuten TV",
               "logo": "/872dfVu1biZISJ8rO143CZZutPR.png"
-            },
-            {
-              "name": "Amazon Video",
-              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
             }
           ]
         },
@@ -26200,10 +26140,6 @@
             {
               "name": "Apple TV Store",
               "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-            },
-            {
-              "name": "Amazon Video",
-              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
             }
           ]
         },
@@ -26220,8 +26156,8 @@
           "link": "https://www.themoviedb.org/movie/1423191-resident-evil/watch?locale=ES",
           "rent": [
             {
-              "name": "Apple TV Store",
-              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+              "name": "Movistar Plus+ Ficción Total ",
+              "logo": "/7OEtlOKTmjTXh40eHUES11Oc1i7.png"
             },
             {
               "name": "Rakuten TV",
@@ -26236,6 +26172,10 @@
             {
               "name": "Rakuten TV",
               "logo": "/872dfVu1biZISJ8rO143CZZutPR.png"
+            },
+            {
+              "name": "Amazon Video",
+              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
             }
           ]
         },
@@ -26356,10 +26296,6 @@
             {
               "name": "Apple TV Store",
               "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-            },
-            {
-              "name": "Amazon Video",
-              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
             }
           ]
         },
@@ -26410,7 +26346,7 @@
         },
         "HR": {
           "link": "https://www.themoviedb.org/movie/1423191-resident-evil/watch?locale=HR",
-          "buy": [
+          "rent": [
             {
               "name": "Amazon Video",
               "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
@@ -26427,6 +26363,10 @@
             {
               "name": "Rakuten TV",
               "logo": "/872dfVu1biZISJ8rO143CZZutPR.png"
+            },
+            {
+              "name": "Amazon Video",
+              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
             }
           ],
           "buy": [
@@ -26437,10 +26377,6 @@
             {
               "name": "Rakuten TV",
               "logo": "/872dfVu1biZISJ8rO143CZZutPR.png"
-            },
-            {
-              "name": "Amazon Video",
-              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
             }
           ]
         },
@@ -26491,10 +26427,6 @@
             {
               "name": "Rakuten TV",
               "logo": "/872dfVu1biZISJ8rO143CZZutPR.png"
-            },
-            {
-              "name": "Amazon Video",
-              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
             }
           ]
         },
@@ -26577,10 +26509,6 @@
             {
               "name": "Rakuten TV",
               "logo": "/872dfVu1biZISJ8rO143CZZutPR.png"
-            },
-            {
-              "name": "Amazon Video",
-              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
             }
           ]
         },
@@ -26604,10 +26532,6 @@
             {
               "name": "Apple TV Store",
               "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-            },
-            {
-              "name": "Amazon Video",
-              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
             }
           ]
         },
@@ -26631,10 +26555,6 @@
             {
               "name": "Apple TV Store",
               "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-            },
-            {
-              "name": "Amazon Video",
-              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
             }
           ]
         },
@@ -26663,6 +26583,21 @@
         },
         "MY": {
           "link": "https://www.themoviedb.org/movie/1423191-resident-evil/watch?locale=MY",
+          "rent": [
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            }
+          ],
+          "buy": [
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            }
+          ]
+        },
+        "MZ": {
+          "link": "https://www.themoviedb.org/movie/1423191-resident-evil/watch?locale=MZ",
           "rent": [
             {
               "name": "Apple TV Store",
@@ -26873,10 +26808,6 @@
               "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
             },
             {
-              "name": "Amazon Video",
-              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-            },
-            {
               "name": "Rakuten TV",
               "logo": "/872dfVu1biZISJ8rO143CZZutPR.png"
             },
@@ -26910,6 +26841,10 @@
             {
               "name": "Rakuten TV",
               "logo": "/872dfVu1biZISJ8rO143CZZutPR.png"
+            },
+            {
+              "name": "Amazon Video",
+              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
             }
           ]
         },
@@ -26944,10 +26879,6 @@
             {
               "name": "Rakuten TV",
               "logo": "/872dfVu1biZISJ8rO143CZZutPR.png"
-            },
-            {
-              "name": "Amazon Video",
-              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
             }
           ]
         },
@@ -27024,14 +26955,16 @@
         },
         "SK": {
           "link": "https://www.themoviedb.org/movie/1423191-resident-evil/watch?locale=SK",
+          "rent": [
+            {
+              "name": "Amazon Video",
+              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+            }
+          ],
           "buy": [
             {
               "name": "Apple TV Store",
               "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-            },
-            {
-              "name": "Amazon Video",
-              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
             }
           ]
         },
@@ -27041,6 +26974,10 @@
             {
               "name": "Apple TV Store",
               "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            },
+            {
+              "name": "Amazon Video",
+              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
             }
           ],
           "buy": [
@@ -27150,7 +27087,7 @@
             53,
             878
           ],
-          "vote": 7.241
+          "vote": 7.24
         },
         {
           "tmdb_id": 294254,
@@ -27174,7 +27111,7 @@
             27,
             878
           ],
-          "vote": 5.9
+          "vote": 5.933
         },
         {
           "tmdb_id": 11683,
@@ -27273,7 +27210,7 @@
           "vote": 6.857
         }
       ],
-      "updated": "2026-12-01T14:04:00.616Z"
+      "updated": "2026-12-01T22:36:19.833Z"
     },
     {
       "imdb_id": "tt34890576",
@@ -27389,8 +27326,8 @@
       "trailer": "https://www.youtube.com/watch?v=f7jlCqdtwdM",
       "ratings": {
         "tmdb": {
-          "value": 7.382,
-          "votes": 517
+          "value": 7.384,
+          "votes": 519
         },
         "imdb": null,
         "metascore": null,
@@ -28346,7 +28283,7 @@
           "vote": 6.905
         }
       ],
-      "updated": "2026-12-01T14:04:00.968Z"
+      "updated": "2026-12-01T22:36:20.196Z"
     },
     {
       "imdb_id": "tt32558705",
@@ -28398,7 +28335,7 @@
       "cast": [
         {
           "name": "Joseph Zada",
-          "character": "Your Favorites is Not an Intern",
+          "character": "Haymitch Abernathy",
           "photo": "/9im3Kn4J41tK2j90E3YhKbjd8qg.jpg"
         },
         {
@@ -28424,7 +28361,7 @@
         {
           "name": "Whitney Peak",
           "character": "Lenore Dove",
-          "photo": "/2TuyybZPFBJzIV4ctUzxo4w3O0X.jpg"
+          "photo": "/AmfuOBQkvTmSvYNdtWDjfflkgmj.jpg"
         },
         {
           "name": "Elle Fanning",
@@ -28457,8 +28394,8 @@
       "trailer": "https://www.youtube.com/watch?v=Dr060OLTodE",
       "ratings": {
         "tmdb": {
-          "value": 7.646,
-          "votes": 501
+          "value": 7.66,
+          "votes": 512
         },
         "imdb": null,
         "metascore": null,
@@ -29016,7 +28953,7 @@
             28,
             12
           ],
-          "vote": 6.9
+          "vote": 6.943
         },
         {
           "tmdb_id": 428078,
@@ -29112,7 +29049,7 @@
             12,
             878
           ],
-          "vote": 6.063
+          "vote": 6.1
         },
         {
           "tmdb_id": 181812,
@@ -29127,7 +29064,7 @@
           "vote": 6.234
         }
       ],
-      "updated": "2026-12-01T14:04:01.305Z"
+      "updated": "2026-12-01T22:36:20.606Z"
     },
     {
       "imdb_id": "tt23289160",
@@ -29242,7 +29179,7 @@
       "ratings": {
         "tmdb": {
           "value": 7.634,
-          "votes": 3782
+          "votes": 3783
         },
         "imdb": null,
         "metascore": null,
@@ -33114,7 +33051,7 @@
             27,
             28
           ],
-          "vote": 7.6
+          "vote": 7.637
         },
         {
           "tmdb_id": 315011,
@@ -33187,7 +33124,7 @@
             28,
             878
           ],
-          "vote": 6.378
+          "vote": 6.374
         },
         {
           "tmdb_id": 39464,
@@ -33250,7 +33187,7 @@
           "vote": 6.9
         }
       ],
-      "updated": "2026-12-01T14:04:01.642Z"
+      "updated": "2026-12-01T22:36:20.975Z"
     }
   ]
 }

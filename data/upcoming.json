@@ -1,6 +1,6 @@
 {
   "home_country": "CH",
-  "generated": "2026-12-01T14:04:14.034Z",
+  "generated": "2026-12-01T22:36:34.763Z",
   "movies": [
     {
       "tmdb_id": 1417668,
@@ -10,7 +10,7 @@
       "tagline": "",
       "overview": "When cynical rogue Kade Auberon is confronted by his mysterious past, he is hurled into a dangerous adventure across the galaxy that puts him on a crash course with destiny.",
       "poster": "/2LJy4MIFK658ix4mWHYwBAS6aKv.jpg",
-      "backdrop": "/oVjiUAsIQ4WZ9W6p7ElnXneoho3.jpg",
+      "backdrop": "/dAz4cGmh7Dk68wx4SgN9eShpnY6.jpg",
       "runtime": null,
       "genres": [
         "Science Fiction",
@@ -29,7 +29,7 @@
         {
           "name": "Ryan Gosling",
           "character": "Kade Auberon",
-          "photo": "/kt35s4no5elQSo4YATI2E2sX8B0.jpg"
+          "photo": "/lyUyVARQKhGxaxy0FbPJCQRpiaW.jpg"
         },
         {
           "name": "Flynn Gray",
@@ -478,6 +478,86 @@
       "reasons": [
         "You like Science Fiction & Adventure",
         "Themes: sequel"
+      ]
+    },
+    {
+      "tmdb_id": 953295,
+      "imdb_id": "tt0472429",
+      "title": "Voltron",
+      "original_title": "Voltron",
+      "tagline": "No one stands alone.",
+      "overview": "A young man from Earth is whisked across the galaxy and discovers he is destined to help save the universe from galactic domination. Joining four guardians to pilot gigantic robotic Lions, he must learn to trust, to lead, and to open his heart-for only when five fight as one can they form VOLTRON, Defender of the Universe.",
+      "poster": "/sqa4vVRMicrWhD1leBNP5QPKvvb.jpg",
+      "backdrop": "/84p75BmrJ1yAxcLgrnxFifkXL7N.jpg",
+      "runtime": 117,
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "category": "general",
+      "directors": [
+        "Rawson Marshall Thurber"
+      ],
+      "writers": [
+        "Rawson Marshall Thurber",
+        "Ellen Shanman"
+      ],
+      "cast": [
+        {
+          "name": "Daniel Quinn-Toye",
+          "character": "Macallan",
+          "photo": "/lMjyqIpTZeLG6z1lpwkCsomJPkb.jpg"
+        },
+        {
+          "name": "Sterling K. Brown",
+          "character": "Zarkon",
+          "photo": "/uq4kBHad6mOA4iXpX8f16PQJBEA.jpg"
+        },
+        {
+          "name": "Alba Baptista",
+          "character": "Ava",
+          "photo": "/gV5LYhN7BRc7xjySFek9gdm5tNA.jpg"
+        },
+        {
+          "name": "Rita Ora",
+          "character": "Haggar",
+          "photo": "/tti3t4tDPt0LgSfY2vBsR5rofn0.jpg"
+        },
+        {
+          "name": "Henry Cavill",
+          "character": "Alrin",
+          "photo": "/kN3A5oLgtKYAxa9lAkpsIGYKYVo.jpg"
+        },
+        {
+          "name": "John Harlan Kim",
+          "character": "Nox",
+          "photo": "/hnGA5MwUfNJzzqk1korHzXTILWN.jpg"
+        },
+        {
+          "name": "Samson Kayo",
+          "character": "Dako",
+          "photo": "/jyGT8cgl6MEANOpRKoHgXaC1yp6.jpg"
+        },
+        {
+          "name": "Tharanya Tharan",
+          "character": "Tiki",
+          "photo": "/rL8wHrJM2cfAfnMpSqhFLy3WVT1.jpg"
+        }
+      ],
+      "countries": [
+        "US"
+      ],
+      "release": {
+        "date": "2027-05-05",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": "https://www.youtube.com/watch?v=4nqSLB4iz8w",
+      "match": 56,
+      "reasons": [
+        "You like Science Fiction & Adventure",
+        "Themes: destiny"
       ]
     },
     {
@@ -952,7 +1032,7 @@
       "tagline": "...and to all a good fight.",
       "overview": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
       "poster": "/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg",
-      "backdrop": "/78dChJs7doULSEhIiOvGUcXQRGU.jpg",
+      "backdrop": "/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
       "runtime": 110,
       "genres": [
         "Action",
@@ -1752,7 +1832,7 @@
       "tagline": "Coming in hot.",
       "overview": "A dinosaur-and-lava-filled madcap adventure takes Manny, Sid, Diego, Ellie, Buck, acorn-obsessed Scrat – this time joined by Baby Scrat and the enormous Jurassic Scrat – and the rest of the herd to visit never before-seen corners of the treacherous Lost World.",
       "poster": "/h90ZGL00jrbCIwRoQJ86xN8Wdov.jpg",
-      "backdrop": "/pJfMliqzzVzTU634zpYDMfYNX6c.jpg",
+      "backdrop": "/nTPXdweuKyYcNyFpyumEY1pCWvX.jpg",
       "runtime": 103,
       "genres": [
         "Adventure",
@@ -1765,9 +1845,9 @@
         "John Donkin"
       ],
       "writers": [
-        "Michael J. Wilson",
         "Michael Berg",
-        "Yoni Brenner"
+        "Mara Soriano",
+        "Ray DeLaurentis"
       ],
       "cast": [
         {
@@ -1993,7 +2073,7 @@
       "original_title": "Artificial",
       "tagline": "Save. Delete.",
       "overview": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later.",
-      "poster": "/tD4JOGcI5SSBKSFo4coObYwRlxE.jpg",
+      "poster": "/2bz0HPE8OFOqnyvl8sCdVDIg1KX.jpg",
       "backdrop": "/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
       "runtime": 141,
       "genres": [
@@ -2149,90 +2229,6 @@
       "reasons": [
         "You like Adventure & Animation",
         "Themes: magic"
-      ]
-    },
-    {
-      "tmdb_id": 1138528,
-      "imdb_id": "tt28018076",
-      "title": "Bad Fairies",
-      "original_title": "Bad Fairies",
-      "tagline": "",
-      "overview": "Hidden beneath the streets of modern London exists a secret magical world powered by an ancient code that fairies have followed for centuries. But when a fearless gang of rule-breaking fairies accidentally transforms an ordinary tween into a fairy, they uncover a far bigger problem: the magic system itself is failing. With their world on the brink of collapse, the group's toughest renegade hero, Jayne Staplegun, must forge an unlikely alliance with the very human they transformed, embarking on a race against time through both London and the hidden magical realm. Together, they'll discover that saving magic may require breaking every rule in the book -proving that sometimes doing a little bad is the only way to do a whole lot of good.",
-      "poster": "/qv5bf7IXmVHpGE0TpYKA8tD2NFi.jpg",
-      "backdrop": "/tlaX8NISwLalsbhlnGHqFWIhQY2.jpg",
-      "runtime": 109,
-      "genres": [
-        "Adventure",
-        "Animation",
-        "Comedy",
-        "Fantasy",
-        "Family"
-      ],
-      "category": "animation",
-      "directors": [
-        "Megan Nicole Dong"
-      ],
-      "writers": [
-        "Deborah Frances-White",
-        "Zoë Tomalin",
-        "Toby Marlow"
-      ],
-      "cast": [
-        {
-          "name": "Cynthia Erivo",
-          "character": "Jayne Staplegun (voice)",
-          "photo": "/eiFzhLYPkKuud8DIUsganj6K9ip.jpg"
-        },
-        {
-          "name": "Kylie Minogue",
-          "character": "Clowder (voice)",
-          "photo": "/sVe6DQ1iFlk4nad0Bd3WVVVj23P.jpg"
-        },
-        {
-          "name": "Ncuti Gatwa",
-          "character": "Butterwort (voice)",
-          "photo": "/vLFh9kdB2G06ugwYmRNpxiXhbN0.jpg"
-        },
-        {
-          "name": "Jonathan Groff",
-          "character": "Robin Goodfellow (voice)",
-          "photo": "/3kmnYKAzSc3Lp7iK5pcj97Hx9Cm.jpg"
-        },
-        {
-          "name": "Catherine Tate",
-          "character": "Fairy Gothmother (voice)",
-          "photo": "/xqaqetDBODzlm4Yky99NOOzLstL.jpg"
-        },
-        {
-          "name": "Serrana Su-Ling Bliss",
-          "character": "Fei Chang (voice)",
-          "photo": "/h3FCGvanMlV6FQjE3p3TQ5llcNU.jpg"
-        },
-        {
-          "name": "James Acaster",
-          "character": "Stickers (voice)",
-          "photo": "/nSmGGHanMbYTFLWePqufd9TRrsp.jpg"
-        },
-        {
-          "name": "Dee Bradley Baker",
-          "character": "Groundbeef (voice)",
-          "photo": "/9oFnToDZWp0I484s7Ua1EzNQQ2m.jpg"
-        }
-      ],
-      "countries": [
-        "GB",
-        "US"
-      ],
-      "release": {
-        "date": "2027-05-20",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": null,
-      "match": 33,
-      "reasons": [
-        "You like Adventure & Animation",
-        "Themes: witch"
       ]
     },
     {
@@ -2541,86 +2537,6 @@
       ]
     },
     {
-      "tmdb_id": 1540936,
-      "imdb_id": "tt38120758",
-      "title": "Anything but Ghosts",
-      "original_title": "Anything but Ghosts",
-      "tagline": "",
-      "overview": "When a group of fame-seeking wannabe \"ghosthunters\" find themselves in over their heads, things spiral wildly and terrifyingly out of control.",
-      "poster": "/xOIlWYYR3lOJWuMTjAU5U1MDlpS.jpg",
-      "backdrop": "/6fgiG1e8zu7FHG7Wckp8I8syDtC.jpg",
-      "runtime": null,
-      "genres": [
-        "Horror",
-        "Comedy"
-      ],
-      "category": "horror",
-      "directors": [
-        "Curry Barker"
-      ],
-      "writers": [
-        "Curry Barker",
-        "Cooper Tomlinson"
-      ],
-      "cast": [
-        {
-          "name": "Curry Barker",
-          "character": "Mouse",
-          "photo": "/A16CxGKlkQYryoxGpxzKj4Wxk83.jpg"
-        },
-        {
-          "name": "Cooper Tomlinson",
-          "character": "Eddy",
-          "photo": "/vBMQbYT1DyWPCUp11dIiqZR9zhd.jpg"
-        },
-        {
-          "name": "Aaron Paul",
-          "character": "",
-          "photo": "/8Ac9uuoYwZoYVAIJfRLzzLsGGJn.jpg"
-        },
-        {
-          "name": "Bryce Dallas Howard",
-          "character": "",
-          "photo": "/6yhDkPXythZavS6Wk57XQ2sg5AW.jpg"
-        },
-        {
-          "name": "Violet McGraw",
-          "character": "",
-          "photo": "/dvErrHU0FVNP5GFkxJxZbNayC1x.jpg"
-        },
-        {
-          "name": "Matthew Lillard",
-          "character": "",
-          "photo": "/mIEKAfe0iC41RDXibbTy48LtNOi.jpg"
-        },
-        {
-          "name": "Chris Reinacher",
-          "character": "",
-          "photo": "/u0Rr9rEI8thUp9GE5OYZH7toagf.jpg"
-        },
-        {
-          "name": "Matty Finochio",
-          "character": "Scoot",
-          "photo": "/7I2iawz7YHZDbH15V4Om0Tdep9c.jpg"
-        }
-      ],
-      "countries": [
-        "US",
-        "AE"
-      ],
-      "release": {
-        "date": "2027-05-05",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": null,
-      "match": 31,
-      "reasons": [
-        "You like Horror & Comedy",
-        "Themes: supernatural, manipulation, demon"
-      ]
-    },
-    {
       "tmdb_id": 1440769,
       "imdb_id": "tt35935357",
       "title": "The Beekeeper 2",
@@ -2871,7 +2787,7 @@
       "tagline": "Naughty, meet nice.",
       "overview": "After Santa’s magic bag is stolen, he turns to his naughty list to find Vance, a thief, to help him get it back. Along with his daughter, Santa, and a group of misfits, Vance will have to pull off the greatest heist of his life to save Christmas.",
       "poster": "/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
-      "backdrop": "/pi8c5iEPamGFaZSnxaMSVSLhMlr.jpg",
+      "backdrop": "/1YB8jAjC1EaYmmvc1aXB2BSYYih.jpg",
       "runtime": 113,
       "genres": [
         "Fantasy",
@@ -3030,7 +2946,7 @@
       "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
       "poster": "/Aq5J3pzesN7WJLIzEkWD2b4FqV9.jpg",
       "backdrop": "/mjiDUz5idO9LrJC40JphKmSqjfF.jpg",
-      "runtime": null,
+      "runtime": 375,
       "genres": [
         "Action",
         "Thriller"
@@ -3178,6 +3094,86 @@
       "reasons": [
         "You like Adventure & Drama",
         "Themes: based on novel or book"
+      ]
+    },
+    {
+      "tmdb_id": 1566920,
+      "imdb_id": "tt39110207",
+      "title": "The Apothecary Diaries: The Late Lady's Treasure",
+      "original_title": "劇場版 薬屋のひとりごと 亡妃の秘宝",
+      "tagline": "A hidden truth, a final wish.",
+      "overview": "The emperor gives Jinshi an order: He must grant the final wish of a concubine who passed away five years ago by returning her to her homeland. In order to return her to her family, Jinshi examines the remains, only to discover that they're in pristine condition. To solve the mystery of the remains, Jinshi drags Maomao along on a journey to Binan-shu, the southern province ruled by the Bi clan. Maomao is excited to see herbs and medicines she has never seen before, but tensions are high in the area, as pirates are viciously trying to find the treasure their late leader hid away. On the day of the concubine's funeral, a huge incident occurs, triggering a chain of events that nobody could see coming.",
+      "poster": "/2EqHHvFwcJLG1cxJTTLwefO3dfT.jpg",
+      "backdrop": "/yOUg48i59CeX4Qd20ItYi8lTAW2.jpg",
+      "runtime": null,
+      "genres": [
+        "Animation",
+        "Drama",
+        "Mystery"
+      ],
+      "category": "animation",
+      "directors": [
+        "Norihiro Naganuma"
+      ],
+      "writers": [
+        "Natsu Hyūga",
+        "Yuko Kakihara"
+      ],
+      "cast": [
+        {
+          "name": "Aoi Yuki",
+          "character": "Maomao (voice)",
+          "photo": "/a5Mkd66GV1l3c9bZZtnvjUf33T2.jpg"
+        },
+        {
+          "name": "Takeo Otsuka",
+          "character": "Jinshi (voice)",
+          "photo": "/wqeAMR0HOGUPBXz0TCNxDR51cQy.jpg"
+        },
+        {
+          "name": "Katsuyuki Konishi",
+          "character": "Gaoshun (voice)",
+          "photo": "/nYM5cH6U7cp4x9dIzW0enmEKmeV.jpg"
+        },
+        {
+          "name": "Mariya Ise",
+          "character": "Mu Qing (voice)",
+          "photo": "/uMHWTKGolzzjXCiv20F0n8h2Pqu.jpg"
+        },
+        {
+          "name": "Nobuo Tobita",
+          "character": "Birō (voice)",
+          "photo": "/8p47dHvcEvr7CPYIHpxlQcpZmtm.jpg"
+        },
+        {
+          "name": "Kumiko Watanabe",
+          "character": "Shūu (voice)",
+          "photo": "/4Os8XPmWoF65Y6tUrIyffpQJyqL.jpg"
+        },
+        {
+          "name": "Hirofumi Nojima",
+          "character": "Bisen (voice)",
+          "photo": "/sKj8nGVxv4hci3xuZgiFYPZvaX5.jpg"
+        },
+        {
+          "name": "Kensho Ono",
+          "character": "Suija (voice)",
+          "photo": "/wUYJ3HIeygHfh4rAqupE4RPoG3W.jpg"
+        }
+      ],
+      "countries": [
+        "JP"
+      ],
+      "release": {
+        "date": "2026-12-11",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": null,
+      "match": 24,
+      "reasons": [
+        "You like Animation & Drama",
+        "Themes: detective, anime"
       ]
     }
   ]
