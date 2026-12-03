@@ -1,6 +1,19 @@
 {
   "alerts": [
     {
+      "kind": "home",
+      "text": "🇨🇭 \"Dune: Part Two\" new in CH: Amazon Video (buy)",
+      "link": "https://www.themoviedb.org/movie/693134-dune-part-two/watch?locale=CH",
+      "imdb_id": "tt15239678",
+      "date": "2026-12-03T03:47:37.623Z"
+    },
+    {
+      "kind": "first-anywhere",
+      "text": "🎬 \"Digger\" is now legally available in 1 country (US)",
+      "imdb_id": "tt31450459",
+      "date": "2026-12-03T03:47:41.486Z"
+    },
+    {
       "kind": "netflix",
       "text": "🔴 On Netflix! \"Spider-Man: Brand New Day\" new in CH: Netflix (stream)",
       "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=CH",

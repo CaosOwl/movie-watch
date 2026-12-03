@@ -1,6 +1,6 @@
 {
   "home_country": "CH",
-  "generated": "2026-12-01T22:36:34.763Z",
+  "generated": "2026-12-03T03:47:59.245Z",
   "movies": [
     {
       "tmdb_id": 1417668,
@@ -9,8 +9,8 @@
       "original_title": "Star Wars: Starfighter",
       "tagline": "",
       "overview": "When cynical rogue Kade Auberon is confronted by his mysterious past, he is hurled into a dangerous adventure across the galaxy that puts him on a crash course with destiny.",
-      "poster": "/2LJy4MIFK658ix4mWHYwBAS6aKv.jpg",
-      "backdrop": "/dAz4cGmh7Dk68wx4SgN9eShpnY6.jpg",
+      "poster": "/rUK3Q0MvGoUHmqh2ARsmyEWJGZZ.jpg",
+      "backdrop": "/oVjiUAsIQ4WZ9W6p7ElnXneoho3.jpg",
       "runtime": null,
       "genres": [
         "Science Fiction",
@@ -29,11 +29,11 @@
         {
           "name": "Ryan Gosling",
           "character": "Kade Auberon",
-          "photo": "/lyUyVARQKhGxaxy0FbPJCQRpiaW.jpg"
+          "photo": "/k50021gkK92Lx6m99pBy6FUOvNf.jpg"
         },
         {
           "name": "Flynn Gray",
-          "character": "",
+          "character": "Rone Acroline",
           "photo": "/nRz8kp8QqfXtyRjFPILNo9wSQAV.jpg"
         },
         {
@@ -76,7 +76,7 @@
         "where": "World"
       },
       "trailer": "https://www.youtube.com/watch?v=-2--8j4JRcI",
-      "match": 70,
+      "match": 71,
       "reasons": [
         "You like Science Fiction & Adventure",
         "Themes: space, battle, space adventure"
@@ -186,8 +186,8 @@
         "Conrad Vernon"
       ],
       "writers": [
-        "Michael McCullers",
         "William Steig",
+        "Michael McCullers",
         "Chris Meledandri"
       ],
       "cast": [
@@ -353,9 +353,9 @@
         "Idris Elba"
       ],
       "writers": [
-        "Vicki Sargent",
         "Elizabeth Morris",
-        "Matt Mitchell"
+        "Matt Mitchell",
+        "Vicki Sargent"
       ],
       "cast": [
         {
@@ -409,7 +409,7 @@
       "tagline": "",
       "overview": "Godzilla and Kong are back, bigger than ever. When a mysterious cosmic threat crashes on Earth, nature is turned on itself and catastrophic Titan activity breaks out all over the world. Kong is infected and turned into a foe, while Godzilla is faced with his deadliest opponent to date. Now people and the Titans must join forces to prevent a global disaster.",
       "poster": "/gEGDDG6QMDFZ1sV32CGxvzaVPnv.jpg",
-      "backdrop": "/gLjZC1YGcujC82DF5subtEXWg7F.jpg",
+      "backdrop": "/yc0IUyuhCpEe7tNYAJ83Ay096Lz.jpg",
       "runtime": null,
       "genres": [
         "Science Fiction",
@@ -478,86 +478,6 @@
       "reasons": [
         "You like Science Fiction & Adventure",
         "Themes: sequel"
-      ]
-    },
-    {
-      "tmdb_id": 953295,
-      "imdb_id": "tt0472429",
-      "title": "Voltron",
-      "original_title": "Voltron",
-      "tagline": "No one stands alone.",
-      "overview": "A young man from Earth is whisked across the galaxy and discovers he is destined to help save the universe from galactic domination. Joining four guardians to pilot gigantic robotic Lions, he must learn to trust, to lead, and to open his heart-for only when five fight as one can they form VOLTRON, Defender of the Universe.",
-      "poster": "/sqa4vVRMicrWhD1leBNP5QPKvvb.jpg",
-      "backdrop": "/84p75BmrJ1yAxcLgrnxFifkXL7N.jpg",
-      "runtime": 117,
-      "genres": [
-        "Science Fiction",
-        "Action",
-        "Adventure"
-      ],
-      "category": "general",
-      "directors": [
-        "Rawson Marshall Thurber"
-      ],
-      "writers": [
-        "Rawson Marshall Thurber",
-        "Ellen Shanman"
-      ],
-      "cast": [
-        {
-          "name": "Daniel Quinn-Toye",
-          "character": "Macallan",
-          "photo": "/lMjyqIpTZeLG6z1lpwkCsomJPkb.jpg"
-        },
-        {
-          "name": "Sterling K. Brown",
-          "character": "Zarkon",
-          "photo": "/uq4kBHad6mOA4iXpX8f16PQJBEA.jpg"
-        },
-        {
-          "name": "Alba Baptista",
-          "character": "Ava",
-          "photo": "/gV5LYhN7BRc7xjySFek9gdm5tNA.jpg"
-        },
-        {
-          "name": "Rita Ora",
-          "character": "Haggar",
-          "photo": "/tti3t4tDPt0LgSfY2vBsR5rofn0.jpg"
-        },
-        {
-          "name": "Henry Cavill",
-          "character": "Alrin",
-          "photo": "/kN3A5oLgtKYAxa9lAkpsIGYKYVo.jpg"
-        },
-        {
-          "name": "John Harlan Kim",
-          "character": "Nox",
-          "photo": "/hnGA5MwUfNJzzqk1korHzXTILWN.jpg"
-        },
-        {
-          "name": "Samson Kayo",
-          "character": "Dako",
-          "photo": "/jyGT8cgl6MEANOpRKoHgXaC1yp6.jpg"
-        },
-        {
-          "name": "Tharanya Tharan",
-          "character": "Tiki",
-          "photo": "/rL8wHrJM2cfAfnMpSqhFLy3WVT1.jpg"
-        }
-      ],
-      "countries": [
-        "US"
-      ],
-      "release": {
-        "date": "2027-05-05",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": "https://www.youtube.com/watch?v=4nqSLB4iz8w",
-      "match": 56,
-      "reasons": [
-        "You like Science Fiction & Adventure",
-        "Themes: destiny"
       ]
     },
     {
@@ -743,8 +663,8 @@
       ],
       "writers": [
         "Benji Samit",
-        "Dan Hernandez",
-        "Josh Gad"
+        "Josh Gad",
+        "Dan Hernandez"
       ],
       "cast": [
         {
@@ -959,6 +879,86 @@
       ]
     },
     {
+      "tmdb_id": 953295,
+      "imdb_id": "tt0472429",
+      "title": "Voltron",
+      "original_title": "Voltron",
+      "tagline": "No one stands alone.",
+      "overview": "A young man from Earth is whisked across the galaxy and discovers he is destined to help save the universe from galactic domination. Joining four guardians to pilot gigantic robotic Lions, he must learn to trust, to lead, and to open his heart-for only when five fight as one can they form VOLTRON, Defender of the Universe.",
+      "poster": "/sqa4vVRMicrWhD1leBNP5QPKvvb.jpg",
+      "backdrop": "/pWpmvDKqNbc98U3sb1dGwekwb6G.jpg",
+      "runtime": 117,
+      "genres": [
+        "Fantasy",
+        "Action",
+        "Science Fiction"
+      ],
+      "category": "general",
+      "directors": [
+        "Rawson Marshall Thurber"
+      ],
+      "writers": [
+        "Rawson Marshall Thurber",
+        "Ellen Shanman"
+      ],
+      "cast": [
+        {
+          "name": "Daniel Quinn-Toye",
+          "character": "Macallan",
+          "photo": "/lMjyqIpTZeLG6z1lpwkCsomJPkb.jpg"
+        },
+        {
+          "name": "Sterling K. Brown",
+          "character": "Zarkon",
+          "photo": "/uq4kBHad6mOA4iXpX8f16PQJBEA.jpg"
+        },
+        {
+          "name": "Alba Baptista",
+          "character": "Ava",
+          "photo": "/gV5LYhN7BRc7xjySFek9gdm5tNA.jpg"
+        },
+        {
+          "name": "Rita Ora",
+          "character": "Haggar",
+          "photo": "/tti3t4tDPt0LgSfY2vBsR5rofn0.jpg"
+        },
+        {
+          "name": "Henry Cavill",
+          "character": "Alrin",
+          "photo": "/kN3A5oLgtKYAxa9lAkpsIGYKYVo.jpg"
+        },
+        {
+          "name": "John Harlan Kim",
+          "character": "Nox",
+          "photo": "/hnGA5MwUfNJzzqk1korHzXTILWN.jpg"
+        },
+        {
+          "name": "Samson Kayo",
+          "character": "Dako",
+          "photo": "/jyGT8cgl6MEANOpRKoHgXaC1yp6.jpg"
+        },
+        {
+          "name": "Tharanya Tharan",
+          "character": "Tiki",
+          "photo": "/rL8wHrJM2cfAfnMpSqhFLy3WVT1.jpg"
+        }
+      ],
+      "countries": [
+        "US"
+      ],
+      "release": {
+        "date": "2027-05-05",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": "https://www.youtube.com/watch?v=4nqSLB4iz8w",
+      "match": 49,
+      "reasons": [
+        "You like Science Fiction & Action",
+        "Themes: destiny"
+      ]
+    },
+    {
       "tmdb_id": 1389765,
       "imdb_id": "tt38807532",
       "title": "Batman: Knightfall Part 2: Knightquest",
@@ -1031,7 +1031,7 @@
       "original_title": "Violent Night 2",
       "tagline": "...and to all a good fight.",
       "overview": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
-      "poster": "/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg",
+      "poster": "/3yG1gcbTUFueYZh5NE0ReLRAe6U.jpg",
       "backdrop": "/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
       "runtime": 110,
       "genres": [
@@ -1074,7 +1074,7 @@
         },
         {
           "name": "Maxwell Jacob Friedman",
-          "character": "",
+          "character": "Denny",
           "photo": "/aeSCM8zH8ga8Wu7lPNTxur6FEZw.jpg"
         },
         {
@@ -1102,72 +1102,6 @@
         "You like Action & Comedy",
         "Starring Kristen Bell (Sonic the Hedgehog 4)",
         "Themes: dark comedy, sequel"
-      ]
-    },
-    {
-      "tmdb_id": 920708,
-      "imdb_id": "tt21438726",
-      "title": "Vāranāsi",
-      "original_title": "వారణాసి",
-      "tagline": "",
-      "overview": "Follows Rudhra's perilous adventures as ancient Varanasi stands on the brink of catastrophe from a looming asteroid in 2027 CE, unfolding across multiple timelines and distant continents.",
-      "poster": "/9XHgX5XEQt95nwZIlp2yiMaw65D.jpg",
-      "backdrop": "/aCzuLjuc0AmmzzFD3wSgZUZK2EN.jpg",
-      "runtime": null,
-      "genres": [
-        "Adventure",
-        "Action",
-        "Fantasy"
-      ],
-      "category": "general",
-      "directors": [
-        "S. S. Rajamouli"
-      ],
-      "writers": [
-        "Vijayendra Prasad",
-        "Chaitanya Prasad",
-        "Deva Katta"
-      ],
-      "cast": [
-        {
-          "name": "Mahesh Babu",
-          "character": "Rudhra / Rama",
-          "photo": "/fcxgYi1h6vywacUg8asM6S0IIhf.jpg"
-        },
-        {
-          "name": "Priyanka Chopra Jonas",
-          "character": "Mandakini",
-          "photo": "/hh48u9scic0nITGtzi9b6rJeAtT.jpg"
-        },
-        {
-          "name": "Prithviraj Sukumaran",
-          "character": "Kumbha",
-          "photo": "/1xhG42QU8tMQRTDdP1Ed3y9GRvm.jpg"
-        },
-        {
-          "name": "Prakash Raj",
-          "character": "",
-          "photo": "/dJvFZOXmZdkYCOUcKTXQAhBcAoH.jpg"
-        },
-        {
-          "name": "Raja Chembolu",
-          "character": "",
-          "photo": "/hWYmCpzj6MeuCUVxBCoK2Gbd6ge.jpg"
-        }
-      ],
-      "countries": [
-        "IN"
-      ],
-      "release": {
-        "date": "2027-04-07",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": "https://www.youtube.com/watch?v=odDvRxuP2wQ",
-      "match": 45,
-      "reasons": [
-        "You like Adventure & Action",
-        "Themes: hero, time travel"
       ]
     },
     {
@@ -1251,10 +1185,76 @@
         "where": "World"
       },
       "trailer": "https://www.youtube.com/watch?v=FjYzudbOzlY",
-      "match": 45,
+      "match": 46,
       "reasons": [
         "You like Adventure & Animation",
         "Themes: sequel, family, based on video game"
+      ]
+    },
+    {
+      "tmdb_id": 920708,
+      "imdb_id": "tt21438726",
+      "title": "Vāranāsi",
+      "original_title": "వారణాసి",
+      "tagline": "",
+      "overview": "Follows Rudhra's perilous adventures as ancient Varanasi stands on the brink of catastrophe from a looming asteroid in 2027 CE, unfolding across multiple timelines and distant continents.",
+      "poster": "/9XHgX5XEQt95nwZIlp2yiMaw65D.jpg",
+      "backdrop": "/aCzuLjuc0AmmzzFD3wSgZUZK2EN.jpg",
+      "runtime": null,
+      "genres": [
+        "Adventure",
+        "Action",
+        "Fantasy"
+      ],
+      "category": "general",
+      "directors": [
+        "S. S. Rajamouli"
+      ],
+      "writers": [
+        "Vijayendra Prasad",
+        "Chaitanya Prasad",
+        "Deva Katta"
+      ],
+      "cast": [
+        {
+          "name": "Mahesh Babu",
+          "character": "Rudhra / Rama",
+          "photo": "/fcxgYi1h6vywacUg8asM6S0IIhf.jpg"
+        },
+        {
+          "name": "Priyanka Chopra Jonas",
+          "character": "Mandakini",
+          "photo": "/hh48u9scic0nITGtzi9b6rJeAtT.jpg"
+        },
+        {
+          "name": "Prithviraj Sukumaran",
+          "character": "Kumbha",
+          "photo": "/1xhG42QU8tMQRTDdP1Ed3y9GRvm.jpg"
+        },
+        {
+          "name": "Prakash Raj",
+          "character": "",
+          "photo": "/dJvFZOXmZdkYCOUcKTXQAhBcAoH.jpg"
+        },
+        {
+          "name": "Raja Chembolu",
+          "character": "",
+          "photo": "/hWYmCpzj6MeuCUVxBCoK2Gbd6ge.jpg"
+        }
+      ],
+      "countries": [
+        "IN"
+      ],
+      "release": {
+        "date": "2027-04-07",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": "https://www.youtube.com/watch?v=odDvRxuP2wQ",
+      "match": 45,
+      "reasons": [
+        "You like Adventure & Action",
+        "Themes: hero, time travel"
       ]
     },
     {
@@ -1419,6 +1419,90 @@
       ]
     },
     {
+      "tmdb_id": 1195803,
+      "imdb_id": "tt29611136",
+      "title": "Wicker",
+      "original_title": "Wicker",
+      "tagline": "Marriage material.",
+      "overview": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
+      "poster": "/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
+      "backdrop": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
+      "runtime": 105,
+      "genres": [
+        "Romance",
+        "Fantasy",
+        "Comedy"
+      ],
+      "category": "general",
+      "directors": [
+        "Eleanor Wilson",
+        "Alex Huston Fischer"
+      ],
+      "writers": [
+        "Ursula Wills-Jones",
+        "Alex Huston Fischer",
+        "Eleanor Wilson"
+      ],
+      "cast": [
+        {
+          "name": "Olivia Colman",
+          "character": "The Fisherwoman",
+          "photo": "/lawJUdbLb1YW0niaYjiVGR9IBG8.jpg"
+        },
+        {
+          "name": "Alexander Skarsgård",
+          "character": "The Wicker Husband",
+          "photo": "/6VNNddrSrIVgdzhXr4Zg89gmOzY.jpg"
+        },
+        {
+          "name": "Peter Dinklage",
+          "character": "The Basketmaker",
+          "photo": "/9CAd7wr8QZyIN0E7nm8v1B6WkGn.jpg"
+        },
+        {
+          "name": "Elizabeth Debicki",
+          "character": "The Tailor's Wife",
+          "photo": "/sJxj44aKdY0pjSIgnxBgMWLrQmw.jpg"
+        },
+        {
+          "name": "Marli Siu",
+          "character": "The Bottlewasher's Wife",
+          "photo": "/pNi3TfnnJuDz25m93Nr2AKIYV4R.jpg"
+        },
+        {
+          "name": "Nabhaan Rizwan",
+          "character": "The Tailor",
+          "photo": "/ljDpNmRnx9Mxe6DZbOMVZlGVXAN.jpg"
+        },
+        {
+          "name": "Richard E. Grant",
+          "character": "The Doctor",
+          "photo": "/92oaBntIXhndCxUXaGywUyILIIE.jpg"
+        },
+        {
+          "name": "Phil Daniels",
+          "character": "The Butcher",
+          "photo": "/6yNFNjo3cWEcuAUrl0CNQnAnQ5M.jpg"
+        }
+      ],
+      "countries": [
+        "GB",
+        "US"
+      ],
+      "release": {
+        "date": "2027-02-11",
+        "type": "Cinema",
+        "where": "CH"
+      },
+      "trailer": "https://www.youtube.com/watch?v=kA9NfV4pM_Q",
+      "match": 42,
+      "reasons": [
+        "You like Fantasy & Comedy",
+        "Starring Richard E. Grant (Wildwood)",
+        "Themes: based on novel or book, satirical, cautionary"
+      ]
+    },
+    {
       "tmdb_id": 1324923,
       "imdb_id": "tt36495786",
       "title": "A Quiet Place Part III",
@@ -1503,10 +1587,10 @@
       "title": "Jumanji: Open World",
       "original_title": "Jumanji: Open World",
       "tagline": "Two worlds collide. One final game.",
-      "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time the game comes to us—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+      "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
       "poster": "/ntjF2gemedf3ZcWzARGt6cuZlnJ.jpg",
       "backdrop": "/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
-      "runtime": null,
+      "runtime": 126,
       "genres": [
         "Adventure",
         "Comedy",
@@ -1741,90 +1825,6 @@
       ]
     },
     {
-      "tmdb_id": 1195803,
-      "imdb_id": "tt29611136",
-      "title": "Wicker",
-      "original_title": "Wicker",
-      "tagline": "Marriage material.",
-      "overview": "When the ostracized Fisherwoman commissions a wicker husband from the local Basketmaker, her unexpected romance with the creation sparks jealousy and threatens the village's social order.",
-      "poster": "/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
-      "backdrop": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
-      "runtime": 105,
-      "genres": [
-        "Romance",
-        "Fantasy",
-        "Comedy"
-      ],
-      "category": "general",
-      "directors": [
-        "Alex Huston Fischer",
-        "Eleanor Wilson"
-      ],
-      "writers": [
-        "Ursula Wills-Jones",
-        "Alex Huston Fischer",
-        "Eleanor Wilson"
-      ],
-      "cast": [
-        {
-          "name": "Olivia Colman",
-          "character": "The Fisherwoman",
-          "photo": "/lawJUdbLb1YW0niaYjiVGR9IBG8.jpg"
-        },
-        {
-          "name": "Alexander Skarsgård",
-          "character": "The Wicker Husband",
-          "photo": "/6VNNddrSrIVgdzhXr4Zg89gmOzY.jpg"
-        },
-        {
-          "name": "Peter Dinklage",
-          "character": "The Basketmaker",
-          "photo": "/9CAd7wr8QZyIN0E7nm8v1B6WkGn.jpg"
-        },
-        {
-          "name": "Elizabeth Debicki",
-          "character": "The Tailor's Wife",
-          "photo": "/sJxj44aKdY0pjSIgnxBgMWLrQmw.jpg"
-        },
-        {
-          "name": "Marli Siu",
-          "character": "The Bottlewasher's Wife",
-          "photo": "/pNi3TfnnJuDz25m93Nr2AKIYV4R.jpg"
-        },
-        {
-          "name": "Nabhaan Rizwan",
-          "character": "The Tailor",
-          "photo": "/ljDpNmRnx9Mxe6DZbOMVZlGVXAN.jpg"
-        },
-        {
-          "name": "Richard E. Grant",
-          "character": "The Doctor",
-          "photo": "/92oaBntIXhndCxUXaGywUyILIIE.jpg"
-        },
-        {
-          "name": "Phil Daniels",
-          "character": "The Butcher",
-          "photo": "/6yNFNjo3cWEcuAUrl0CNQnAnQ5M.jpg"
-        }
-      ],
-      "countries": [
-        "GB",
-        "US"
-      ],
-      "release": {
-        "date": "2027-02-11",
-        "type": "Cinema",
-        "where": "CH"
-      },
-      "trailer": "https://www.youtube.com/watch?v=kA9NfV4pM_Q",
-      "match": 37,
-      "reasons": [
-        "You like Fantasy & Comedy",
-        "Starring Richard E. Grant (Wildwood)",
-        "Themes: based on novel or book, satirical"
-      ]
-    },
-    {
       "tmdb_id": 1384758,
       "imdb_id": "tt34512981",
       "title": "Ice Age: Boiling Point",
@@ -1863,7 +1863,7 @@
         {
           "name": "Denis Leary",
           "character": "Diego (voice)",
-          "photo": "/tAOziVWQBnrW9eR442M6g9SQkmA.jpg"
+          "photo": "/ph4hP11V1GpiOegnSklflqdo62G.jpg"
         },
         {
           "name": "Simon Pegg",
@@ -1873,7 +1873,7 @@
         {
           "name": "Queen Latifah",
           "character": "Ellie (voice)",
-          "photo": "/zKJ0fZ7ne57fTWWd3WP1OVvoLS6.jpg"
+          "photo": "/AeNoPcSWTsl1mOxiyXAKjVnzrwl.jpg"
         },
         {
           "name": "Ashley Park",
@@ -1913,9 +1913,9 @@
       "original_title": "Werwulf",
       "tagline": "Every nightmare has a beginning.",
       "overview": "A harrowing tale of devotion, damnation and the devil within.",
-      "poster": "/jRG1yzGvN0OC0Umon2mzLrFRVll.jpg",
+      "poster": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
       "backdrop": "/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
-      "runtime": 120,
+      "runtime": 121,
       "genres": [
         "Horror",
         "Fantasy"
@@ -2073,7 +2073,7 @@
       "original_title": "Artificial",
       "tagline": "Save. Delete.",
       "overview": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later.",
-      "poster": "/2bz0HPE8OFOqnyvl8sCdVDIg1KX.jpg",
+      "poster": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
       "backdrop": "/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
       "runtime": 141,
       "genres": [
@@ -2232,6 +2232,84 @@
       ]
     },
     {
+      "tmdb_id": 1515392,
+      "imdb_id": "tt37593192",
+      "title": "Bad Day",
+      "original_title": "Bad Day",
+      "tagline": "",
+      "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
+      "poster": "/sWtEGYtjxdWnStGDObst0QQK7Ij.jpg",
+      "backdrop": "/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
+      "runtime": 100,
+      "genres": [
+        "Comedy",
+        "Action"
+      ],
+      "category": "general",
+      "directors": [
+        "Jake Szymanski"
+      ],
+      "writers": [
+        "Laura Solon"
+      ],
+      "cast": [
+        {
+          "name": "Cameron Diaz",
+          "character": "Joy",
+          "photo": "/tIWUyvmJayu8gtbrzCWC0L3H8kH.jpg"
+        },
+        {
+          "name": "Danielle Brooks",
+          "character": "Jackson",
+          "photo": "/hwrMFbcALcqrV7S2pRP9C5BXrU0.jpg"
+        },
+        {
+          "name": "Ed O'Neill",
+          "character": "Henry",
+          "photo": "/4RrxSno3UEtGWuMm4yJoaFzckpL.jpg"
+        },
+        {
+          "name": "Rhenzy Feliz",
+          "character": "",
+          "photo": "/b2Ba7MLybozIRdvZquimRGOHE0V.jpg"
+        },
+        {
+          "name": "John Higgins",
+          "character": "",
+          "photo": "/nr8XrAlXP9yaQyFJaZ7E8VdnFE5.jpg"
+        },
+        {
+          "name": "Mark Duplass",
+          "character": "",
+          "photo": "/lRDf99rAfcdqt8Cqk4LsIT7XSD2.jpg"
+        },
+        {
+          "name": "Jessica Belkin",
+          "character": "",
+          "photo": "/wEDiFMGe8JdtFdHwp4149pnBl5d.jpg"
+        },
+        {
+          "name": "Rob Corddry",
+          "character": "",
+          "photo": "/AjCLr5ZjP6iiP8D6SHQVCZ720nA.jpg"
+        }
+      ],
+      "countries": [
+        "US"
+      ],
+      "release": {
+        "date": "2026-12-11",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": "https://www.youtube.com/watch?v=zHSYXDLH4io",
+      "match": 33,
+      "reasons": [
+        "You like Action & Comedy",
+        "Starring Ben Schwartz (Sonic the Hedgehog 4)"
+      ]
+    },
+    {
       "tmdb_id": 920167,
       "imdb_id": "tt31970593",
       "title": "Witch on the Holy Night",
@@ -2299,84 +2377,6 @@
       "reasons": [
         "You like Animation & Fantasy",
         "Themes: witch, magic, supernatural"
-      ]
-    },
-    {
-      "tmdb_id": 1515392,
-      "imdb_id": "tt37593192",
-      "title": "Bad Day",
-      "original_title": "Bad Day",
-      "tagline": "",
-      "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
-      "poster": "/sWtEGYtjxdWnStGDObst0QQK7Ij.jpg",
-      "backdrop": "/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
-      "runtime": 100,
-      "genres": [
-        "Comedy",
-        "Action"
-      ],
-      "category": "general",
-      "directors": [
-        "Jake Szymanski"
-      ],
-      "writers": [
-        "Laura Solon"
-      ],
-      "cast": [
-        {
-          "name": "Cameron Diaz",
-          "character": "Joy",
-          "photo": "/tIWUyvmJayu8gtbrzCWC0L3H8kH.jpg"
-        },
-        {
-          "name": "Ed O'Neill",
-          "character": "",
-          "photo": "/4RrxSno3UEtGWuMm4yJoaFzckpL.jpg"
-        },
-        {
-          "name": "Danielle Brooks",
-          "character": "",
-          "photo": "/hwrMFbcALcqrV7S2pRP9C5BXrU0.jpg"
-        },
-        {
-          "name": "Rhenzy Feliz",
-          "character": "",
-          "photo": "/b2Ba7MLybozIRdvZquimRGOHE0V.jpg"
-        },
-        {
-          "name": "John Higgins",
-          "character": "",
-          "photo": "/nr8XrAlXP9yaQyFJaZ7E8VdnFE5.jpg"
-        },
-        {
-          "name": "Mark Duplass",
-          "character": "",
-          "photo": "/lRDf99rAfcdqt8Cqk4LsIT7XSD2.jpg"
-        },
-        {
-          "name": "Jessica Belkin",
-          "character": "",
-          "photo": "/wEDiFMGe8JdtFdHwp4149pnBl5d.jpg"
-        },
-        {
-          "name": "Rob Corddry",
-          "character": "",
-          "photo": "/AjCLr5ZjP6iiP8D6SHQVCZ720nA.jpg"
-        }
-      ],
-      "countries": [
-        "US"
-      ],
-      "release": {
-        "date": "2026-12-11",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": "https://www.youtube.com/watch?v=zHSYXDLH4io",
-      "match": 32,
-      "reasons": [
-        "You like Action & Comedy",
-        "Starring Ben Schwartz (Sonic the Hedgehog 4)"
       ]
     },
     {
@@ -2534,6 +2534,86 @@
       "reasons": [
         "You like Horror & Thriller",
         "Themes: survival, family, survival horror"
+      ]
+    },
+    {
+      "tmdb_id": 1540936,
+      "imdb_id": "tt38120758",
+      "title": "Anything but Ghosts",
+      "original_title": "Anything but Ghosts",
+      "tagline": "",
+      "overview": "When a group of fame-seeking wannabe \"ghosthunters\" find themselves in over their heads, things spiral wildly and terrifyingly out of control.",
+      "poster": "/xOIlWYYR3lOJWuMTjAU5U1MDlpS.jpg",
+      "backdrop": "/6fgiG1e8zu7FHG7Wckp8I8syDtC.jpg",
+      "runtime": null,
+      "genres": [
+        "Horror",
+        "Comedy"
+      ],
+      "category": "horror",
+      "directors": [
+        "Curry Barker"
+      ],
+      "writers": [
+        "Curry Barker",
+        "Cooper Tomlinson"
+      ],
+      "cast": [
+        {
+          "name": "Curry Barker",
+          "character": "Mouse",
+          "photo": "/A16CxGKlkQYryoxGpxzKj4Wxk83.jpg"
+        },
+        {
+          "name": "Cooper Tomlinson",
+          "character": "Eddy",
+          "photo": "/vBMQbYT1DyWPCUp11dIiqZR9zhd.jpg"
+        },
+        {
+          "name": "Aaron Paul",
+          "character": "",
+          "photo": "/8Ac9uuoYwZoYVAIJfRLzzLsGGJn.jpg"
+        },
+        {
+          "name": "Bryce Dallas Howard",
+          "character": "",
+          "photo": "/6yhDkPXythZavS6Wk57XQ2sg5AW.jpg"
+        },
+        {
+          "name": "Violet McGraw",
+          "character": "",
+          "photo": "/dvErrHU0FVNP5GFkxJxZbNayC1x.jpg"
+        },
+        {
+          "name": "Matthew Lillard",
+          "character": "",
+          "photo": "/mIEKAfe0iC41RDXibbTy48LtNOi.jpg"
+        },
+        {
+          "name": "Chris Reinacher",
+          "character": "",
+          "photo": "/u0Rr9rEI8thUp9GE5OYZH7toagf.jpg"
+        },
+        {
+          "name": "Matty Finochio",
+          "character": "Scoot",
+          "photo": "/7I2iawz7YHZDbH15V4Om0Tdep9c.jpg"
+        }
+      ],
+      "countries": [
+        "US",
+        "AE"
+      ],
+      "release": {
+        "date": "2027-05-05",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": null,
+      "match": 31,
+      "reasons": [
+        "You like Horror & Comedy",
+        "Themes: supernatural, manipulation, demon"
       ]
     },
     {
@@ -2780,164 +2860,6 @@
       ]
     },
     {
-      "tmdb_id": 1137888,
-      "imdb_id": "tt16995302",
-      "title": "The Man with the Bag",
-      "original_title": "The Man with the Bag",
-      "tagline": "Naughty, meet nice.",
-      "overview": "After Santa’s magic bag is stolen, he turns to his naughty list to find Vance, a thief, to help him get it back. Along with his daughter, Santa, and a group of misfits, Vance will have to pull off the greatest heist of his life to save Christmas.",
-      "poster": "/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
-      "backdrop": "/1YB8jAjC1EaYmmvc1aXB2BSYYih.jpg",
-      "runtime": 113,
-      "genres": [
-        "Fantasy",
-        "Comedy",
-        "Family",
-        "Action"
-      ],
-      "category": "general",
-      "directors": [
-        "Adam Shankman"
-      ],
-      "writers": [
-        "Allan Rice"
-      ],
-      "cast": [
-        {
-          "name": "Arnold Schwarzenegger",
-          "character": "Santa",
-          "photo": "/4jM3vsHIEQVeNFifiTAUDVAmiUo.jpg"
-        },
-        {
-          "name": "Alan Ritchson",
-          "character": "Vance",
-          "photo": "/92YNEEpCyugkTzPprJwZpvVtvuK.jpg"
-        },
-        {
-          "name": "Awkwafina",
-          "character": "Nadia Nyce",
-          "photo": "/l5AKkg3H1QhMuXmTTmq1EyjyiRb.jpg"
-        },
-        {
-          "name": "Michael Cyril Creighton",
-          "character": "",
-          "photo": "/nQ5CDkwEpLoscUNKq2xbu0u1UvD.jpg"
-        },
-        {
-          "name": "Liza Koshy",
-          "character": "",
-          "photo": "/1Xs1DqpZTUCPyhHdjFhyFQaajg1.jpg"
-        },
-        {
-          "name": "Kyle Mooney",
-          "character": "",
-          "photo": "/xywmFOt1OkUGa2Ex2YnmjI6gyd7.jpg"
-        },
-        {
-          "name": "Ken Jeong",
-          "character": "",
-          "photo": "/dfuDZ2m2A8nBb0TdyeqmlPOobJA.jpg"
-        },
-        {
-          "name": "Jesmille Darbouze",
-          "character": "",
-          "photo": "/aGcliJHApiHwYkAH2pDTrwYldqE.jpg"
-        }
-      ],
-      "countries": [
-        "US"
-      ],
-      "release": {
-        "date": "2026-12-02",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": "https://www.youtube.com/watch?v=PEVkJHLq4rQ",
-      "match": 27,
-      "reasons": [
-        "You like Action & Fantasy"
-      ]
-    },
-    {
-      "tmdb_id": 1588626,
-      "imdb_id": "tt34691287",
-      "title": "In a Holidaze",
-      "original_title": "In a Holidaze",
-      "tagline": "It's the most wonderful time loop of the year.",
-      "overview": "After making a romantic mistake of epic proportions, an aimless twentysomething finds herself trapped in a holiday time-loop, forced to relive the same Christmas at her family’s cabin until she discovers what truly makes her happy.",
-      "poster": "/7B4pJ0sZNJgIdFn4q5SiRnOIflZ.jpg",
-      "backdrop": "/1fUaEYlsk9ep0ukHrDpiRLePfip.jpg",
-      "runtime": 107,
-      "genres": [
-        "Science Fiction",
-        "Romance",
-        "Comedy"
-      ],
-      "category": "general",
-      "directors": [
-        "Tiffany Paulsen"
-      ],
-      "writers": [
-        "Tiffany Paulsen",
-        "Christina Lauren"
-      ],
-      "cast": [
-        {
-          "name": "Maddie Ziegler",
-          "character": "",
-          "photo": "/uYMtRyQS78el5XRLLnGBfMhVhif.jpg"
-        },
-        {
-          "name": "Rob Lowe",
-          "character": "Benny",
-          "photo": "/uY0u865QqHqT0YBtwdBXFfVI6Hr.jpg"
-        },
-        {
-          "name": "Graham Phillips",
-          "character": "",
-          "photo": "/tDQQamh95HT4XcYJXyHzvT7QFE7.jpg"
-        },
-        {
-          "name": "Elias Kacavas",
-          "character": "",
-          "photo": "/4KzuVpFgp1MOzRBdOAfyIYS4blE.jpg"
-        },
-        {
-          "name": "Patton Oswalt",
-          "character": "",
-          "photo": "/ljQvjbPmcIAl205Lb2Mu4CW8WO7.jpg"
-        },
-        {
-          "name": "Jackie Sandler",
-          "character": "",
-          "photo": "/7oLSJ2Ewlzg75m9dm2N9GqDQXvk.jpg"
-        },
-        {
-          "name": "Gil Bellows",
-          "character": "",
-          "photo": "/eCOIv2nSGnWTHdn88NoMyNOKWyR.jpg"
-        },
-        {
-          "name": "Andrea Anders",
-          "character": "",
-          "photo": "/qFIuWcEunEnFsS82wkEP2aVrj9B.jpg"
-        }
-      ],
-      "countries": [
-        "US"
-      ],
-      "release": {
-        "date": "2026-12-02",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": "https://www.youtube.com/watch?v=5f1H5Rk9l4o",
-      "match": 27,
-      "reasons": [
-        "You like Science Fiction & Comedy"
-      ]
-    },
-    {
       "tmdb_id": 1145110,
       "imdb_id": "tt28228084",
       "title": "King",
@@ -3174,6 +3096,83 @@
       "reasons": [
         "You like Animation & Drama",
         "Themes: detective, anime"
+      ]
+    },
+    {
+      "tmdb_id": 1340208,
+      "imdb_id": "tt33295857",
+      "title": "Karōshi",
+      "original_title": "Karōshi",
+      "tagline": "The new world runs on old sins.",
+      "overview": "In a near-future Manhattan corporate loyalty and cultural tradition have reshaped everyday life. When a mysterious outsider infiltrates a powerful company after a worker's death, he exposes the violent system hidden beneath its polished surface.",
+      "poster": "/xOwetUoCyca3yYlqZ5rlElgXiTV.jpg",
+      "backdrop": "/9BV0sX13uzERMgamOFslyFD5Dqk.jpg",
+      "runtime": null,
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "category": "general",
+      "directors": [
+        "Takashi Doscher"
+      ],
+      "writers": [
+        "Takashi Doscher"
+      ],
+      "cast": [
+        {
+          "name": "Teo Yoo",
+          "character": "Hiro",
+          "photo": "/vuzKCKo2kIskjbDEcl2EMLv6uhO.jpg"
+        },
+        {
+          "name": "Isabel May",
+          "character": "",
+          "photo": "/RJ4djIbfvUHXCCgniiAi0ebhED.jpg"
+        },
+        {
+          "name": "Cynthia Erivo",
+          "character": "",
+          "photo": "/eiFzhLYPkKuud8DIUsganj6K9ip.jpg"
+        },
+        {
+          "name": "Takehiro Hira",
+          "character": "",
+          "photo": "/f8UK7xqwkfpIZiECcDgc0AErkj6.jpg"
+        },
+        {
+          "name": "Giancarlo Esposito",
+          "character": "",
+          "photo": "/MJOo4QZgMAb3y8QzOUDVFQusQZ.jpg"
+        },
+        {
+          "name": "Bill Camp",
+          "character": "",
+          "photo": "/wxYyJSltCHwU0MTg838SllOlvNT.jpg"
+        },
+        {
+          "name": "Show Kasamatsu",
+          "character": "",
+          "photo": "/tDASDMyIZQFooUQimqrVCd4rN5I.jpg"
+        },
+        {
+          "name": "Agung Bagus",
+          "character": "Guard",
+          "photo": "/iVD3sXOTrpvH8EbajI3gPTtEAJt.jpg"
+        }
+      ],
+      "countries": [
+        "US"
+      ],
+      "release": {
+        "date": "2027-01-28",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": "https://www.youtube.com/watch?v=jQHoAsDcjVU",
+      "match": 23,
+      "reasons": [
+        "You like Action & Thriller"
       ]
     }
   ]
