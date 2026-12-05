@@ -1,6 +1,6 @@
 {
   "home_country": "CH",
-  "generated": "2026-12-04T05:12:33.821Z",
+  "generated": "2026-12-05T13:18:58.633Z",
   "movies": [
     {
       "tmdb_id": 1417668,
@@ -9,7 +9,7 @@
       "original_title": "Star Wars: Starfighter",
       "tagline": "",
       "overview": "When cynical rogue Kade Auberon is confronted by his mysterious past, he is hurled into a dangerous adventure across the galaxy that puts him on a crash course with destiny.",
-      "poster": "/rUK3Q0MvGoUHmqh2ARsmyEWJGZZ.jpg",
+      "poster": "/2LJy4MIFK658ix4mWHYwBAS6aKv.jpg",
       "backdrop": "/oVjiUAsIQ4WZ9W6p7ElnXneoho3.jpg",
       "runtime": null,
       "genres": [
@@ -29,7 +29,7 @@
         {
           "name": "Ryan Gosling",
           "character": "Kade Auberon",
-          "photo": "/k50021gkK92Lx6m99pBy6FUOvNf.jpg"
+          "photo": "/lyUyVARQKhGxaxy0FbPJCQRpiaW.jpg"
         },
         {
           "name": "Flynn Gray",
@@ -76,7 +76,7 @@
         "where": "World"
       },
       "trailer": "https://www.youtube.com/watch?v=-2--8j4JRcI",
-      "match": 71,
+      "match": 70,
       "reasons": [
         "You like Science Fiction & Adventure",
         "Themes: space, battle, space opera"
@@ -405,7 +405,7 @@
         "where": "World"
       },
       "trailer": null,
-      "match": 57,
+      "match": 58,
       "reasons": [
         "You like Science Fiction & Adventure",
         "Themes: sequel"
@@ -567,7 +567,7 @@
         "where": "World"
       },
       "trailer": null,
-      "match": 55,
+      "match": 56,
       "reasons": [
         "You like Science Fiction & Adventure",
         "Themes: based on novel or book"
@@ -662,7 +662,7 @@
       "original_title": "Children of Blood and Bone",
       "tagline": "To defeat an empire, rise as one.",
       "overview": "In the world of Orïsha, a young woman goes on a quest to reclaim the magic that was violently stolen from her people. She and her brother ally with the daughter and son of the king to fight back against his brutal rule.",
-      "poster": "/qxUPu92DF5Bo6jcCDhnMTHFPEEc.jpg",
+      "poster": "/wDKSMq8eHIA0Jox8qH5qPCq1e1j.jpg",
       "backdrop": "/iJHHwaFZumvMLx96apZPNhhIb1A.jpg",
       "runtime": 146,
       "genres": [
@@ -728,7 +728,7 @@
         "where": "World"
       },
       "trailer": "https://www.youtube.com/watch?v=a20LtkPALYM",
-      "match": 52,
+      "match": 53,
       "reasons": [
         "You like Adventure & Fantasy",
         "Starring Idris Elba (Sonic the Hedgehog 4)",
@@ -755,9 +755,9 @@
         "Josh Greenbaum"
       ],
       "writers": [
-        "Dan Hernandez",
+        "Benji Samit",
         "Josh Gad",
-        "Benji Samit"
+        "Dan Hernandez"
       ],
       "cast": [
         {
@@ -810,10 +810,157 @@
         "where": "World"
       },
       "trailer": null,
-      "match": 51,
+      "match": 52,
       "reasons": [
         "You like Science Fiction & Adventure",
         "Themes: satire, sequel"
+      ]
+    },
+    {
+      "tmdb_id": 1177369,
+      "imdb_id": "tt29873948",
+      "title": "The Legend of Zelda",
+      "original_title": "The Legend of Zelda",
+      "tagline": "",
+      "overview": "A live-action adaptation of Nintendo's Legend of Zelda video game series.",
+      "poster": "/4XuaHHQ5eR9czPZPHcaaUjekx5w.jpg",
+      "backdrop": "/7iHZruybsGB7g9vrm9eeypzmpV1.jpg",
+      "runtime": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "category": "general",
+      "directors": [
+        "Wes Ball"
+      ],
+      "writers": [
+        "T.S. Nowlin",
+        "Derek Connolly"
+      ],
+      "cast": [
+        {
+          "name": "Benjamin Evan Ainsworth",
+          "character": "Link",
+          "photo": "/y3AxpGZ2RkBIZmguo3DUH9jh64i.jpg"
+        },
+        {
+          "name": "Bo Bragason",
+          "character": "Princess Zelda",
+          "photo": "/rokw2EUwUfQWuDbVGwIeQZBIQQc.jpg"
+        },
+        {
+          "name": "Uli Latukefu",
+          "character": "Ganondorf",
+          "photo": "/m0wqEqbNrWkZ5vh6EZKliu86wgY.jpg"
+        },
+        {
+          "name": "Dichen Lachman",
+          "character": "Impa",
+          "photo": "/ySRHqthzU1gcEhV5rt7awZCzcwd.jpg"
+        },
+        {
+          "name": "Sam Neill",
+          "character": "",
+          "photo": "/iIfuxalf37xUayuGyK0zG7z6WEZ.jpg"
+        },
+        {
+          "name": "Yvonne Strahovski",
+          "character": "",
+          "photo": "/giUmbTd2Kw5BSWHHSFLgVjJqIGl.jpg"
+        },
+        {
+          "name": "Lydia Peckham",
+          "character": "",
+          "photo": "/tcBJklZSsP2JuQIYataJHW3pJXE.jpg"
+        },
+        {
+          "name": "Samara Weaving",
+          "character": "",
+          "photo": "/ngVKl0sxrut5PPMAIDsfXrVjA1R.jpg"
+        }
+      ],
+      "countries": [
+        "JP",
+        "US"
+      ],
+      "release": {
+        "date": "2027-04-28",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": null,
+      "match": 52,
+      "reasons": [
+        "You like Adventure & Action",
+        "Themes: hero, magic, villain"
+      ]
+    },
+    {
+      "tmdb_id": 1389765,
+      "imdb_id": "tt38807532",
+      "title": "Batman: Knightfall Part 2: Knightquest",
+      "original_title": "Batman: Knightfall Part 2: Knightquest",
+      "tagline": "",
+      "overview": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
+      "poster": "/9jGwTCEYaOg3xxnKFaL5ukVexLp.jpg",
+      "backdrop": "/2Jcw1LQCReeSLB1TRodHqs2a0Cv.jpg",
+      "runtime": 76,
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "category": "animation",
+      "directors": [
+        "Jeff Wamester"
+      ],
+      "writers": [
+        "Jeremy Adams",
+        "Bill Finger",
+        "Bob Kane"
+      ],
+      "cast": [
+        {
+          "name": "Anson Mount",
+          "character": "Batman / Bruce Wayne (voice)",
+          "photo": "/A4YBdwnzJKRcZXfodjT4UalHOK9.jpg"
+        },
+        {
+          "name": "Michael Mando",
+          "character": "Bane (voice)",
+          "photo": "/gvM2wG66bjEpiirdeQdyG9EzUfv.jpg"
+        },
+        {
+          "name": "Pablo Schreiber",
+          "character": "Jean-Paul Valley / Azrael (voice)",
+          "photo": "/trKW3kwhwx4UeCNZg43A1x1h4Uv.jpg"
+        },
+        {
+          "name": "Jack Griffo",
+          "character": "Robin / Tim Drake (voice)",
+          "photo": "/tPXgQ7FRoN2SOxkDncLOjwSiPdH.jpg"
+        },
+        {
+          "name": "Simon Templeman",
+          "character": "Alfred Pennyworth (voice)",
+          "photo": "/g0c8inA8Kboiqr6uGRq4gcesrK5.jpg"
+        }
+      ],
+      "countries": [
+        "US"
+      ],
+      "release": {
+        "date": "2026-12-15",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": "https://www.youtube.com/watch?v=zG8TU7GTaoo",
+      "match": 50,
+      "reasons": [
+        "You like Adventure & Action",
+        "Themes: based on comic, sequel"
       ]
     },
     {
@@ -891,153 +1038,6 @@
       ]
     },
     {
-      "tmdb_id": 1177369,
-      "imdb_id": "tt29873948",
-      "title": "The Legend of Zelda",
-      "original_title": "The Legend of Zelda",
-      "tagline": "",
-      "overview": "A live-action adaptation of Nintendo's Legend of Zelda video game series.",
-      "poster": "/4XuaHHQ5eR9czPZPHcaaUjekx5w.jpg",
-      "backdrop": "/7iHZruybsGB7g9vrm9eeypzmpV1.jpg",
-      "runtime": null,
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy"
-      ],
-      "category": "general",
-      "directors": [
-        "Wes Ball"
-      ],
-      "writers": [
-        "T.S. Nowlin",
-        "Derek Connolly"
-      ],
-      "cast": [
-        {
-          "name": "Benjamin Evan Ainsworth",
-          "character": "Link",
-          "photo": "/y3AxpGZ2RkBIZmguo3DUH9jh64i.jpg"
-        },
-        {
-          "name": "Bo Bragason",
-          "character": "Princess Zelda",
-          "photo": "/rokw2EUwUfQWuDbVGwIeQZBIQQc.jpg"
-        },
-        {
-          "name": "Uli Latukefu",
-          "character": "Ganondorf",
-          "photo": "/m0wqEqbNrWkZ5vh6EZKliu86wgY.jpg"
-        },
-        {
-          "name": "Dichen Lachman",
-          "character": "Impa",
-          "photo": "/ySRHqthzU1gcEhV5rt7awZCzcwd.jpg"
-        },
-        {
-          "name": "Sam Neill",
-          "character": "",
-          "photo": "/iIfuxalf37xUayuGyK0zG7z6WEZ.jpg"
-        },
-        {
-          "name": "Yvonne Strahovski",
-          "character": "",
-          "photo": "/2IQEjn5T8urx6ikXM87QGs5MrWg.jpg"
-        },
-        {
-          "name": "Lydia Peckham",
-          "character": "",
-          "photo": "/tcBJklZSsP2JuQIYataJHW3pJXE.jpg"
-        },
-        {
-          "name": "Samara Weaving",
-          "character": "",
-          "photo": "/ngVKl0sxrut5PPMAIDsfXrVjA1R.jpg"
-        }
-      ],
-      "countries": [
-        "JP",
-        "US"
-      ],
-      "release": {
-        "date": "2027-04-28",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": null,
-      "match": 50,
-      "reasons": [
-        "You like Adventure & Action",
-        "Themes: hero, magic, villain"
-      ]
-    },
-    {
-      "tmdb_id": 1389765,
-      "imdb_id": "tt38807532",
-      "title": "Batman: Knightfall Part 2: Knightquest",
-      "original_title": "Batman: Knightfall Part 2: Knightquest",
-      "tagline": "",
-      "overview": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
-      "poster": "/9jGwTCEYaOg3xxnKFaL5ukVexLp.jpg",
-      "backdrop": "/2Jcw1LQCReeSLB1TRodHqs2a0Cv.jpg",
-      "runtime": 76,
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure"
-      ],
-      "category": "animation",
-      "directors": [
-        "Jeff Wamester"
-      ],
-      "writers": [
-        "Jeremy Adams",
-        "Bill Finger",
-        "Bob Kane"
-      ],
-      "cast": [
-        {
-          "name": "Anson Mount",
-          "character": "Batman / Bruce Wayne (voice)",
-          "photo": "/A4YBdwnzJKRcZXfodjT4UalHOK9.jpg"
-        },
-        {
-          "name": "Michael Mando",
-          "character": "Bane (voice)",
-          "photo": "/gvM2wG66bjEpiirdeQdyG9EzUfv.jpg"
-        },
-        {
-          "name": "Pablo Schreiber",
-          "character": "Jean-Paul Valley / Azrael (voice)",
-          "photo": "/trKW3kwhwx4UeCNZg43A1x1h4Uv.jpg"
-        },
-        {
-          "name": "Jack Griffo",
-          "character": "Robin / Tim Drake (voice)",
-          "photo": "/tPXgQ7FRoN2SOxkDncLOjwSiPdH.jpg"
-        },
-        {
-          "name": "Simon Templeman",
-          "character": "Alfred Pennyworth (voice)",
-          "photo": "/g0c8inA8Kboiqr6uGRq4gcesrK5.jpg"
-        }
-      ],
-      "countries": [
-        "US"
-      ],
-      "release": {
-        "date": "2026-12-15",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": "https://www.youtube.com/watch?v=zG8TU7GTaoo",
-      "match": 48,
-      "reasons": [
-        "You like Adventure & Action",
-        "Themes: based on comic, sequel"
-      ]
-    },
-    {
       "tmdb_id": 1300926,
       "imdb_id": "tt32557122",
       "title": "The Angry Birds Movie 3",
@@ -1100,7 +1100,7 @@
         },
         {
           "name": "James Austin Johnson",
-          "character": "Fuzzy (voice)",
+          "character": "Fuzzy / Leonard (voice)",
           "photo": "/g9y0aABiKtB1FOIKmklDlgRpDof.jpg"
         }
       ],
@@ -1118,7 +1118,7 @@
         "where": "World"
       },
       "trailer": "https://www.youtube.com/watch?v=FjYzudbOzlY",
-      "match": 46,
+      "match": 47,
       "reasons": [
         "You like Adventure & Animation",
         "Themes: sequel, family, based on video game"
@@ -1188,6 +1188,88 @@
       "reasons": [
         "You like Adventure & Action",
         "Themes: hero, time travel"
+      ]
+    },
+    {
+      "tmdb_id": 1147572,
+      "imdb_id": "tt9077514",
+      "title": "Narnia: The Magician's Nephew",
+      "original_title": "Narnia: The Magician's Nephew",
+      "tagline": "A universe begins.",
+      "overview": "Two children discover a wood full of pools leading to other worlds. One takes them to a dead city beneath a dying sun, where they wake a queen who exterminated its population and accidentally bring her back to London.",
+      "poster": "/yrqR0qquy4JOfqZCsFJV7vJoOSh.jpg",
+      "backdrop": "/gQvnOr5S9isMrrV97RtxXZlresC.jpg",
+      "runtime": null,
+      "genres": [
+        "Fantasy",
+        "Adventure",
+        "Family"
+      ],
+      "category": "general",
+      "directors": [
+        "Greta Gerwig"
+      ],
+      "writers": [
+        "C. S. Lewis",
+        "Greta Gerwig"
+      ],
+      "cast": [
+        {
+          "name": "David McKenna",
+          "character": "Digory Kirke",
+          "photo": "/m3iSEe5F8oAQkE0kRN3LTqMTpG.jpg"
+        },
+        {
+          "name": "Beatrice Campbell",
+          "character": "Polly Plummer",
+          "photo": "/nzUTSc7KSPwnOo7tfRNDiFMWMgN.jpg"
+        },
+        {
+          "name": "Daniel Craig",
+          "character": "Andrew Ketterley",
+          "photo": "/iFerDZUmC5Fu26i4qI8xnUVEHc7.jpg"
+        },
+        {
+          "name": "Carey Mulligan",
+          "character": "Mabel Kirke",
+          "photo": "/iwVHhqoz5b62FR0SDpZ7wfsuTBI.jpg"
+        },
+        {
+          "name": "Emma Mackey",
+          "character": "Jadis / The White Witch",
+          "photo": "/l4JOGnGOAeZr3BQvAerFyvakrU0.jpg"
+        },
+        {
+          "name": "Meryl Streep",
+          "character": "Aslan (voice)",
+          "photo": "/g5cVxQBAQ3AXt3LhdBXtbbN47Uc.jpg"
+        },
+        {
+          "name": "Ciarán Hinds",
+          "character": "",
+          "photo": "/lyaKf0FipuiYWsVEQ5Nt0v5KwYx.jpg"
+        },
+        {
+          "name": "Kobna Holdbrook-Smith",
+          "character": "Frank",
+          "photo": "/6KNQjNWVdosnKAehV7FHpxQV2dD.jpg"
+        }
+      ],
+      "countries": [
+        "US",
+        "GB"
+      ],
+      "release": {
+        "date": "2027-02-10",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": "https://www.youtube.com/watch?v=gDJ-ini7fF0",
+      "match": 43,
+      "reasons": [
+        "You like Adventure & Fantasy",
+        "Starring Carey Mulligan (Wildwood)",
+        "Themes: based on novel or book"
       ]
     },
     {
@@ -1270,88 +1352,6 @@
       ]
     },
     {
-      "tmdb_id": 1147572,
-      "imdb_id": "tt9077514",
-      "title": "Narnia: The Magician's Nephew",
-      "original_title": "Narnia: The Magician's Nephew",
-      "tagline": "A universe begins.",
-      "overview": "Two children discover a wood full of pools leading to other worlds. One takes them to a dead city beneath a dying sun, where they wake a queen who exterminated its population and accidentally bring her back to London.",
-      "poster": "/yrqR0qquy4JOfqZCsFJV7vJoOSh.jpg",
-      "backdrop": "/gQvnOr5S9isMrrV97RtxXZlresC.jpg",
-      "runtime": null,
-      "genres": [
-        "Fantasy",
-        "Adventure",
-        "Family"
-      ],
-      "category": "general",
-      "directors": [
-        "Greta Gerwig"
-      ],
-      "writers": [
-        "C. S. Lewis",
-        "Greta Gerwig"
-      ],
-      "cast": [
-        {
-          "name": "David McKenna",
-          "character": "Digory Kirke",
-          "photo": "/m3iSEe5F8oAQkE0kRN3LTqMTpG.jpg"
-        },
-        {
-          "name": "Beatrice Campbell",
-          "character": "Polly Plummer",
-          "photo": "/nzUTSc7KSPwnOo7tfRNDiFMWMgN.jpg"
-        },
-        {
-          "name": "Daniel Craig",
-          "character": "Andrew Ketterley",
-          "photo": "/iFerDZUmC5Fu26i4qI8xnUVEHc7.jpg"
-        },
-        {
-          "name": "Carey Mulligan",
-          "character": "Mabel Kirke",
-          "photo": "/iwVHhqoz5b62FR0SDpZ7wfsuTBI.jpg"
-        },
-        {
-          "name": "Emma Mackey",
-          "character": "Jadis / The White Witch",
-          "photo": "/l4JOGnGOAeZr3BQvAerFyvakrU0.jpg"
-        },
-        {
-          "name": "Meryl Streep",
-          "character": "Aslan (voice)",
-          "photo": "/g5cVxQBAQ3AXt3LhdBXtbbN47Uc.jpg"
-        },
-        {
-          "name": "Ciarán Hinds",
-          "character": "",
-          "photo": "/lyaKf0FipuiYWsVEQ5Nt0v5KwYx.jpg"
-        },
-        {
-          "name": "Kobna Holdbrook-Smith",
-          "character": "Frank",
-          "photo": "/6KNQjNWVdosnKAehV7FHpxQV2dD.jpg"
-        }
-      ],
-      "countries": [
-        "US",
-        "GB"
-      ],
-      "release": {
-        "date": "2027-02-10",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": "https://www.youtube.com/watch?v=gDJ-ini7fF0",
-      "match": 42,
-      "reasons": [
-        "You like Adventure & Fantasy",
-        "Starring Carey Mulligan (Wildwood)",
-        "Themes: based on novel or book"
-      ]
-    },
-    {
       "tmdb_id": 1195803,
       "imdb_id": "tt29611136",
       "title": "Wicker",
@@ -1368,8 +1368,8 @@
       ],
       "category": "general",
       "directors": [
-        "Eleanor Wilson",
-        "Alex Huston Fischer"
+        "Alex Huston Fischer",
+        "Eleanor Wilson"
       ],
       "writers": [
         "Ursula Wills-Jones",
@@ -1428,11 +1428,90 @@
         "where": "CH"
       },
       "trailer": "https://www.youtube.com/watch?v=kA9NfV4pM_Q",
-      "match": 42,
+      "match": 41,
       "reasons": [
         "You like Fantasy & Comedy",
         "Starring Richard E. Grant (Wildwood)",
         "Themes: based on novel or book, satirical, cautionary"
+      ]
+    },
+    {
+      "tmdb_id": 1419019,
+      "imdb_id": "tt43032933",
+      "title": "Dawn of Soengsang",
+      "original_title": "สมิงที่เสิงสาง",
+      "tagline": "The ultimate squad assembles!",
+      "overview": "In the era when the communists ruled the city, the red zone of the struggle for power, hid the evil legend of the forest, roaring and fanging, occupying the haunted land for hundreds of years.",
+      "poster": "/sOOxDsgDG8quEHXXf7iyFiA66YJ.jpg",
+      "backdrop": "/fSloCoc1aZBhEi8Q1ehSkX0WPsq.jpg",
+      "runtime": 115,
+      "genres": [
+        "Action",
+        "Horror",
+        "Adventure"
+      ],
+      "category": "horror",
+      "directors": [
+        "Taweewat Wantha"
+      ],
+      "writers": [
+        "Nakarin Gakhan",
+        "Taweewat Wantha"
+      ],
+      "cast": [
+        {
+          "name": "Mario Maurer",
+          "character": "Santi",
+          "photo": "/wbBpsHWCgey3VsWw0GAAWrsYxc0.jpg"
+        },
+        {
+          "name": "Natsha Taechamongkalapiwat",
+          "character": "Chomchay",
+          "photo": "/f5XbXeqIJ8vrpvTkgPZvBzypzhp.jpg"
+        },
+        {
+          "name": "Ongart Cheamcharoenpornkul",
+          "character": "Thawin",
+          "photo": "/i3e4IuDngcByoViRZ8HMwNMNdRw.jpg"
+        },
+        {
+          "name": "Prakasit Bosuwan",
+          "character": "Chakhat",
+          "photo": "/iBo6x5jGTldCdYZiIuTfJVZwdiG.jpg"
+        },
+        {
+          "name": "Gun Pakdeevijit",
+          "character": "Thap",
+          "photo": null
+        },
+        {
+          "name": "Naraphat Ngodngam",
+          "character": "Kiang",
+          "photo": "/gnOoIGhQMuBGtF6Y380OVk5bjXm.jpg"
+        },
+        {
+          "name": "Chris Chaafe",
+          "character": "Rang",
+          "photo": null
+        },
+        {
+          "name": "Somjai Chanmoontree",
+          "character": "",
+          "photo": null
+        }
+      ],
+      "countries": [
+        "TH"
+      ],
+      "release": {
+        "date": "2026-12-31",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": "https://www.youtube.com/watch?v=JIhs4ubu4LM",
+      "match": 40,
+      "reasons": [
+        "You like Adventure & Action"
       ]
     },
     {
@@ -1515,87 +1594,6 @@
       ]
     },
     {
-      "tmdb_id": 1260649,
-      "imdb_id": "tt26735127",
-      "title": "Jumanji: Open World",
-      "original_title": "Jumanji: Open World",
-      "tagline": "Two worlds collide. One final game.",
-      "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
-      "poster": "/ntjF2gemedf3ZcWzARGt6cuZlnJ.jpg",
-      "backdrop": "/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
-      "runtime": 126,
-      "genres": [
-        "Adventure",
-        "Comedy",
-        "Fantasy"
-      ],
-      "category": "general",
-      "directors": [
-        "Jake Kasdan"
-      ],
-      "writers": [
-        "Chris Van Allsburg",
-        "Jeff Pinkner",
-        "Scott Rosenberg"
-      ],
-      "cast": [
-        {
-          "name": "Dwayne Johnson",
-          "character": "Dr. Smolder Bravestone",
-          "photo": "/5QApZVV8FUFlVxQpIK3Ew6cqotq.jpg"
-        },
-        {
-          "name": "Kevin Hart",
-          "character": "Franklin 'Mouse' Finbar",
-          "photo": "/byiNydUlM6oP8diA7WMvYbNM7a1.jpg"
-        },
-        {
-          "name": "Jack Black",
-          "character": "Professor Sheldon 'Shelly' Oberon",
-          "photo": "/rtCx0fiYxJVhzXXdwZE2XRTfIKE.jpg"
-        },
-        {
-          "name": "Karen Gillan",
-          "character": "Ruby Roundhouse",
-          "photo": "/rWx8u4F4aYIqmjJDeMK78ysPsu0.jpg"
-        },
-        {
-          "name": "Alex Wolff",
-          "character": "Spencer Gilpin",
-          "photo": "/7PMu5zFOEH7PqFDzrKThgKD4Ndf.jpg"
-        },
-        {
-          "name": "Morgan Turner",
-          "character": "Martha Kaply",
-          "photo": "/oIpJr6lOOwixCGfpcTT42n7VKsO.jpg"
-        },
-        {
-          "name": "Madison Iseman",
-          "character": "Bethany",
-          "photo": "/AfFSYlXXbcXnRj6k8Mheffw7HiF.jpg"
-        },
-        {
-          "name": "Ser'Darius Blain",
-          "character": "Anthony 'Fridge' Johnson",
-          "photo": "/4INvD4RYdjGCznboNgdyfWA6dpG.jpg"
-        }
-      ],
-      "countries": [
-        "US"
-      ],
-      "release": {
-        "date": "2026-12-23",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": "https://www.youtube.com/watch?v=nIw1O3zvOfE",
-      "match": 39,
-      "reasons": [
-        "You like Adventure & Fantasy",
-        "Themes: based on novel or book, sequel"
-      ]
-    },
-    {
       "tmdb_id": 1458319,
       "imdb_id": "tt36416299",
       "title": "How to Train Your Dragon 2",
@@ -1670,10 +1668,91 @@
         "where": "World"
       },
       "trailer": null,
-      "match": 38,
+      "match": 39,
       "reasons": [
         "You like Adventure & Action",
         "Themes: sequel"
+      ]
+    },
+    {
+      "tmdb_id": 1260649,
+      "imdb_id": "tt26735127",
+      "title": "Jumanji: Open World",
+      "original_title": "Jumanji: Open World",
+      "tagline": "Two worlds collide. One final game.",
+      "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+      "poster": "/ntjF2gemedf3ZcWzARGt6cuZlnJ.jpg",
+      "backdrop": "/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
+      "runtime": 121,
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "category": "general",
+      "directors": [
+        "Jake Kasdan"
+      ],
+      "writers": [
+        "Chris Van Allsburg",
+        "Jeff Pinkner",
+        "Scott Rosenberg"
+      ],
+      "cast": [
+        {
+          "name": "Dwayne Johnson",
+          "character": "Dr. Smolder Bravestone",
+          "photo": "/5QApZVV8FUFlVxQpIK3Ew6cqotq.jpg"
+        },
+        {
+          "name": "Kevin Hart",
+          "character": "Franklin 'Mouse' Finbar",
+          "photo": "/byiNydUlM6oP8diA7WMvYbNM7a1.jpg"
+        },
+        {
+          "name": "Jack Black",
+          "character": "Professor Sheldon 'Shelly' Oberon",
+          "photo": "/rtCx0fiYxJVhzXXdwZE2XRTfIKE.jpg"
+        },
+        {
+          "name": "Karen Gillan",
+          "character": "Ruby Roundhouse",
+          "photo": "/rWx8u4F4aYIqmjJDeMK78ysPsu0.jpg"
+        },
+        {
+          "name": "Alex Wolff",
+          "character": "Spencer Gilpin",
+          "photo": "/7PMu5zFOEH7PqFDzrKThgKD4Ndf.jpg"
+        },
+        {
+          "name": "Morgan Turner",
+          "character": "Martha Kaply",
+          "photo": "/oIpJr6lOOwixCGfpcTT42n7VKsO.jpg"
+        },
+        {
+          "name": "Madison Iseman",
+          "character": "Bethany",
+          "photo": "/AfFSYlXXbcXnRj6k8Mheffw7HiF.jpg"
+        },
+        {
+          "name": "Ser'Darius Blain",
+          "character": "Anthony 'Fridge' Johnson",
+          "photo": "/4INvD4RYdjGCznboNgdyfWA6dpG.jpg"
+        }
+      ],
+      "countries": [
+        "US"
+      ],
+      "release": {
+        "date": "2026-12-23",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": "https://www.youtube.com/watch?v=nIw1O3zvOfE",
+      "match": 39,
+      "reasons": [
+        "You like Adventure & Fantasy",
+        "Themes: based on novel or book, sequel"
       ]
     },
     {
@@ -1751,92 +1830,94 @@
         "where": "World"
       },
       "trailer": null,
-      "match": 38,
+      "match": 39,
       "reasons": [
         "You like Adventure & Animation",
         "Starring Jason Momoa (Dune: Part Three)"
       ]
     },
     {
-      "tmdb_id": 1384758,
-      "imdb_id": "tt34512981",
-      "title": "Ice Age: Boiling Point",
-      "original_title": "Ice Age: Boiling Point",
-      "tagline": "Coming in hot.",
-      "overview": "A dinosaur-and-lava-filled madcap adventure takes Manny, Sid, Diego, Ellie, Buck, acorn-obsessed Scrat – this time joined by Baby Scrat and the enormous Jurassic Scrat – and the rest of the herd to visit never before-seen corners of the treacherous Lost World.",
-      "poster": "/h90ZGL00jrbCIwRoQJ86xN8Wdov.jpg",
-      "backdrop": "/nTPXdweuKyYcNyFpyumEY1pCWvX.jpg",
-      "runtime": 103,
+      "tmdb_id": 1627840,
+      "imdb_id": "tt39555302",
+      "title": "Red Zone: Dead City",
+      "original_title": "Zona Merah",
+      "tagline": "",
+      "overview": "Two weeks after a devastating zombie outbreak destroys their home, a resilient young woman and her band of refugees flee to a neighboring safe zone, only to be hunted by paranoid locals convinced the outsiders are harboring the lethal virus.",
+      "poster": "/6ZIikq2rjT4ucX7EXhmPuojWtxC.jpg",
+      "backdrop": "/Aau0VL8zDd4VjEND42gJRrcQvui.jpg",
+      "runtime": null,
       "genres": [
-        "Adventure",
-        "Animation",
-        "Family",
-        "Comedy"
+        "Action",
+        "Fantasy",
+        "Horror",
+        "Thriller"
       ],
-      "category": "animation",
+      "category": "horror",
       "directors": [
-        "John Donkin"
+        "Sidharta Tata",
+        "Fajar Martha Santosa"
       ],
       "writers": [
-        "Michael Berg",
-        "Mara Soriano",
-        "Ray DeLaurentis"
+        "Dinda Putri Anjani",
+        "Sidharta Tata"
       ],
       "cast": [
         {
-          "name": "Ray Romano",
-          "character": "Manny (voice)",
-          "photo": "/zWT03QvuVYySlrjmHCojKrNYjoC.jpg"
+          "name": "Aghniny Haque",
+          "character": "Maya",
+          "photo": "/5pFyssmQGxxCu5geM4WgCBJGrcU.jpg"
         },
         {
-          "name": "John Leguizamo",
-          "character": "Sid (voice)",
-          "photo": "/kwYCdxTlDh9zauUCg4mp2XTCQTw.jpg"
+          "name": "Andri Mashadi",
+          "character": "Risang",
+          "photo": "/A4pylDeQctiJ98lNYOJel0hs7ad.jpg"
         },
         {
-          "name": "Denis Leary",
-          "character": "Diego (voice)",
-          "photo": "/ph4hP11V1GpiOegnSklflqdo62G.jpg"
+          "name": "Devano",
+          "character": "Adi",
+          "photo": "/5g1qxAJyukHCTdouAyGoHWNgQ6c.jpg"
         },
         {
-          "name": "Simon Pegg",
-          "character": "Buck (voice)",
-          "photo": "/jw8bEEoTOithyNf0qxu4Zt1yaKp.jpg"
+          "name": "Maria Theodore",
+          "character": "Ella",
+          "photo": "/si3yxyn7FotKcQMmR4WylSe2fK9.jpg"
         },
         {
-          "name": "Queen Latifah",
-          "character": "Ellie (voice)",
-          "photo": "/AeNoPcSWTsl1mOxiyXAKjVnzrwl.jpg"
+          "name": "Myesha Lin",
+          "character": "Olivia",
+          "photo": "/5pmOPFMGO1KCkyJHpDL8gfFjocF.jpg"
         },
         {
-          "name": "Ashley Park",
-          "character": "Zee (voice)",
-          "photo": "/vfTM1VUdVEuB81WR9LEWYjPxDzo.jpg"
+          "name": "Bryan Domani",
+          "character": "Omar",
+          "photo": "/pxERf75X0lJhmphLz5O6hQDMOEl.jpg"
         },
         {
-          "name": "Josh Peck",
-          "character": "Eddie (voice)",
-          "photo": "/qoapD8slSdb550o1JEoepv1SvT0.jpg"
+          "name": "Shindy Huang",
+          "character": "Hana",
+          "photo": "/gqYZctGtXbGFoKSiD97d82C9jg2.jpg"
         },
         {
-          "name": "Vincent Tong",
-          "character": "Crash (voice)",
-          "photo": "/594ku7Ilei1EI1FtxgnrEzG2Nr0.jpg"
+          "name": "Luna Maya",
+          "character": "Jenny",
+          "photo": "/ethJoMXX2J3xjcxPOkAcIxCvbLO.jpg"
         }
       ],
       "countries": [
-        "US"
+        "ID",
+        "KR",
+        "MY"
       ],
       "release": {
-        "date": "2027-01-28",
+        "date": "2027-01-14",
         "type": "Release",
         "where": "World"
       },
-      "trailer": "https://www.youtube.com/watch?v=uYtay82EPfk",
-      "match": 36,
+      "trailer": "https://www.youtube.com/watch?v=uxG7j7yqO2s",
+      "match": 37,
       "reasons": [
-        "You like Adventure & Animation",
-        "Themes: sequel"
+        "You like Action & Horror",
+        "Themes: zombie, zombie apocalypse"
       ]
     },
     {
@@ -1913,10 +1994,92 @@
         "where": "World"
       },
       "trailer": "https://www.youtube.com/watch?v=CL1EFACsWag",
-      "match": 36,
+      "match": 37,
       "reasons": [
         "You like Horror & Fantasy",
         "Themes: monster, creature, body horror"
+      ]
+    },
+    {
+      "tmdb_id": 1384758,
+      "imdb_id": "tt34512981",
+      "title": "Ice Age: Boiling Point",
+      "original_title": "Ice Age: Boiling Point",
+      "tagline": "Coming in hot.",
+      "overview": "A dinosaur-and-lava-filled madcap adventure takes Manny, Sid, Diego, Ellie, Buck, acorn-obsessed Scrat – this time joined by Baby Scrat and the enormous Jurassic Scrat – and the rest of the herd to visit never before-seen corners of the treacherous Lost World.",
+      "poster": "/h90ZGL00jrbCIwRoQJ86xN8Wdov.jpg",
+      "backdrop": "/hCWnrLwmws76h6DvZfaBr897hrj.jpg",
+      "runtime": 103,
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Family",
+        "Comedy"
+      ],
+      "category": "animation",
+      "directors": [
+        "John Donkin"
+      ],
+      "writers": [
+        "Michael Berg",
+        "Mara Soriano",
+        "Ray DeLaurentis"
+      ],
+      "cast": [
+        {
+          "name": "Ray Romano",
+          "character": "Manny (voice)",
+          "photo": "/zWT03QvuVYySlrjmHCojKrNYjoC.jpg"
+        },
+        {
+          "name": "John Leguizamo",
+          "character": "Sid (voice)",
+          "photo": "/kwYCdxTlDh9zauUCg4mp2XTCQTw.jpg"
+        },
+        {
+          "name": "Denis Leary",
+          "character": "Diego (voice)",
+          "photo": "/ph4hP11V1GpiOegnSklflqdo62G.jpg"
+        },
+        {
+          "name": "Simon Pegg",
+          "character": "Buck (voice)",
+          "photo": "/jw8bEEoTOithyNf0qxu4Zt1yaKp.jpg"
+        },
+        {
+          "name": "Queen Latifah",
+          "character": "Ellie (voice)",
+          "photo": "/AeNoPcSWTsl1mOxiyXAKjVnzrwl.jpg"
+        },
+        {
+          "name": "Ashley Park",
+          "character": "Zee (voice)",
+          "photo": "/4svlSinyW4IAapax4uk9oEdvPZR.jpg"
+        },
+        {
+          "name": "Josh Peck",
+          "character": "Eddie (voice)",
+          "photo": "/qoapD8slSdb550o1JEoepv1SvT0.jpg"
+        },
+        {
+          "name": "Vincent Tong",
+          "character": "Crash (voice)",
+          "photo": "/594ku7Ilei1EI1FtxgnrEzG2Nr0.jpg"
+        }
+      ],
+      "countries": [
+        "US"
+      ],
+      "release": {
+        "date": "2027-01-28",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": "https://www.youtube.com/watch?v=uYtay82EPfk",
+      "match": 36,
+      "reasons": [
+        "You like Adventure & Animation",
+        "Themes: sequel"
       ]
     },
     {
@@ -1993,7 +2156,7 @@
         "where": "World"
       },
       "trailer": null,
-      "match": 35,
+      "match": 36,
       "reasons": [
         "You like Action & Horror",
         "Themes: detective, halloween"
@@ -2074,7 +2237,7 @@
         "where": "World"
       },
       "trailer": "https://www.youtube.com/watch?v=kHU6xA3l_Fw",
-      "match": 35,
+      "match": 36,
       "reasons": [
         "You like Comedy & Drama",
         "Starring Jason Schwartzman (Spider-Man: Beyond the Spider-Verse)",
@@ -2236,10 +2399,88 @@
         "where": "World"
       },
       "trailer": "https://www.youtube.com/watch?v=zHSYXDLH4io",
-      "match": 33,
+      "match": 34,
       "reasons": [
         "You like Action & Comedy",
         "Starring Ben Schwartz (Sonic the Hedgehog 4)"
+      ]
+    },
+    {
+      "tmdb_id": 1520592,
+      "imdb_id": "tt33085567",
+      "title": "River",
+      "original_title": "River",
+      "tagline": "Fear runs deep.",
+      "overview": "After the death of their father, three siblings take a boat trip to spread their dad's ashes. However, they discover they have inadvertently stumbled onto the hunting grounds of a strange pair of masked killers, and must fight for their lives on a busted motorboat.",
+      "poster": "/xe9V5utoUjyb92g5eBWbro1MSKd.jpg",
+      "backdrop": "/oQyaR5wnm2SpCniS5owtA9YLayq.jpg",
+      "runtime": 92,
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "category": "horror",
+      "directors": [
+        "Joshua Giuliano"
+      ],
+      "writers": [
+        "Joshua Giuliano"
+      ],
+      "cast": [
+        {
+          "name": "Jane Levy",
+          "character": "Lucy",
+          "photo": "/iYyWPOOpZgAqZK6IddSaD4R9QW3.jpg"
+        },
+        {
+          "name": "Jessica Rothe",
+          "character": "Carla",
+          "photo": "/oItPXy56W0Y5taqIMZilRtnPDMn.jpg"
+        },
+        {
+          "name": "Max Mattern",
+          "character": "Drew",
+          "photo": "/fugNAhgsqKIrJkQUB9jEr56LzDk.jpg"
+        },
+        {
+          "name": "Dane DiLiegro",
+          "character": "The Man",
+          "photo": "/dBaJs1QNTpYL3RIdBz8VN01mmDf.jpg"
+        },
+        {
+          "name": "Mickey Dolan",
+          "character": "Charlie",
+          "photo": "/mIZBvVJcsbbd41tayryiwhKfAqe.jpg"
+        },
+        {
+          "name": "Addison Smith",
+          "character": "Young Carla",
+          "photo": null
+        },
+        {
+          "name": "Aubree Liscotti",
+          "character": "Young Lucy",
+          "photo": null
+        },
+        {
+          "name": "Westley Bator",
+          "character": "River",
+          "photo": "/f0E1cEdq4bDBO0SczOHK3F9rsoG.jpg"
+        }
+      ],
+      "countries": [
+        "US"
+      ],
+      "release": {
+        "date": "2027-01-14",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": "https://www.youtube.com/watch?v=KsIH4VIRoB4",
+      "match": 34,
+      "reasons": [
+        "You like Horror & Thriller",
+        "Themes: survival, family, survival horror"
       ]
     },
     {
@@ -2313,92 +2554,14 @@
       ]
     },
     {
-      "tmdb_id": 1520592,
-      "imdb_id": "tt33085567",
-      "title": "River",
-      "original_title": "River",
-      "tagline": "Fear runs deep.",
-      "overview": "After the death of their father, three siblings take a boat trip to spread their dad's ashes. However, they discover they have inadvertently stumbled onto the hunting grounds of a strange pair of masked killers, and must fight for their lives on a busted motorboat.",
-      "poster": "/xe9V5utoUjyb92g5eBWbro1MSKd.jpg",
-      "backdrop": "/gDpRamKdIUrlea0KyzaPnS9NM8K.jpg",
-      "runtime": 92,
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "category": "horror",
-      "directors": [
-        "Joshua Giuliano"
-      ],
-      "writers": [
-        "Joshua Giuliano"
-      ],
-      "cast": [
-        {
-          "name": "Jane Levy",
-          "character": "Lucy",
-          "photo": "/iYyWPOOpZgAqZK6IddSaD4R9QW3.jpg"
-        },
-        {
-          "name": "Jessica Rothe",
-          "character": "Carla",
-          "photo": "/oItPXy56W0Y5taqIMZilRtnPDMn.jpg"
-        },
-        {
-          "name": "Max Mattern",
-          "character": "Drew",
-          "photo": "/fugNAhgsqKIrJkQUB9jEr56LzDk.jpg"
-        },
-        {
-          "name": "Dane DiLiegro",
-          "character": "The Man",
-          "photo": "/dBaJs1QNTpYL3RIdBz8VN01mmDf.jpg"
-        },
-        {
-          "name": "Mickey Dolan",
-          "character": "Charlie",
-          "photo": "/mIZBvVJcsbbd41tayryiwhKfAqe.jpg"
-        },
-        {
-          "name": "Addison Smith",
-          "character": "Young Carla",
-          "photo": null
-        },
-        {
-          "name": "Aubree Liscotti",
-          "character": "Young Lucy",
-          "photo": null
-        },
-        {
-          "name": "Westley Bator",
-          "character": "River",
-          "photo": "/f0E1cEdq4bDBO0SczOHK3F9rsoG.jpg"
-        }
-      ],
-      "countries": [
-        "US"
-      ],
-      "release": {
-        "date": "2027-01-14",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": "https://www.youtube.com/watch?v=KsIH4VIRoB4",
-      "match": 32,
-      "reasons": [
-        "You like Horror & Thriller",
-        "Themes: survival, family, survival horror"
-      ]
-    },
-    {
       "tmdb_id": 1268053,
       "imdb_id": "tt31945129",
       "title": "Winnie-the-Pooh: Blood and Honey - The Lost Years",
       "original_title": "Winnie-the-Pooh: Blood and Honey - The Lost Years",
       "tagline": "Pooh and Friends are out for blood and honey",
       "overview": "Fifteen years after Pooh, Tigger, and Rabbit are captured and turned into attractions for the sinister Woozles Circus, orphaned teenager Momo Milne begins searching for her missing mother. Following a clue linking her mother’s disappearance to the circus, Momo and her best friend Billie take jobs inside the bizarre traveling show to uncover the truth.  Behind the bright lights and carnival magic, they discover a nightmare: the circus hides monstrous half-human creatures, violent secrets, and a trail of missing victims. As Pooh and the others struggle under cruel captivity, their bloodthirsty instincts begin to resurface, turning the carnival into a slaughterhouse.  Trapped inside a deadly world of twisted fairy tales and brutal horrors, Momo must unravel the connection between her mother and the circus before she and Billie become the next victims of the Woozles’ terrifying show.",
-      "poster": "/lLoL2xtH0STFTIBvmN0PGaQILyg.jpg",
-      "backdrop": "/yrNKsGYEcV9asLjtUcllSXvVzAJ.jpg",
+      "poster": "/zzOMQ3edNGVWdvcm1vu5NmZyn9K.jpg",
+      "backdrop": "/htMaNPQfNvtbOJf1VY0pliSHMqu.jpg",
       "runtime": 85,
       "genres": [
         "Horror"
@@ -2470,71 +2633,83 @@
       ]
     },
     {
-      "tmdb_id": 1280095,
-      "imdb_id": "tt41825665",
-      "title": "Satan's Slaves: Origin",
-      "original_title": "Pengabdi Setan 3: Origin",
-      "tagline": "Some evils are older than fear",
-      "overview": "A prequel tracing a demonic pact to its origins, beginning with an outbreak of mass hysteria in 16th-century Strasbourg, Holy Roman Empire, then moving to a haunted lighthouse on Java's southern coast in the 17th century.",
-      "poster": "/38hSaLR0TjkXyDYB2pviaFQDLDJ.jpg",
-      "backdrop": "/r36aB50qjJePw0SPns0mk7zKQCq.jpg",
+      "tmdb_id": 1540936,
+      "imdb_id": "tt38120758",
+      "title": "Anything but Ghosts",
+      "original_title": "Anything but Ghosts",
+      "tagline": "",
+      "overview": "When a group of fame-seeking wannabe \"ghosthunters\" find themselves in over their heads, things spiral wildly and terrifyingly out of control.",
+      "poster": "/xOIlWYYR3lOJWuMTjAU5U1MDlpS.jpg",
+      "backdrop": "/6fgiG1e8zu7FHG7Wckp8I8syDtC.jpg",
       "runtime": null,
       "genres": [
         "Horror",
-        "Mystery"
+        "Comedy"
       ],
       "category": "horror",
       "directors": [
-        "Joko Anwar"
+        "Curry Barker"
       ],
       "writers": [
-        "Joko Anwar"
+        "Curry Barker",
+        "Cooper Tomlinson"
       ],
       "cast": [
         {
-          "name": "Asmara Abigail",
-          "character": "Darminah",
-          "photo": "/9u2CWFZ7mcmrXS1tn44NiQOg2cX.jpg"
+          "name": "Curry Barker",
+          "character": "Mouse",
+          "photo": "/A16CxGKlkQYryoxGpxzKj4Wxk83.jpg"
         },
         {
-          "name": "Fachry Albar",
-          "character": "Batara",
-          "photo": "/dUoNiWs6xxRJUCFa3Szq8MdPIMX.jpg"
+          "name": "Cooper Tomlinson",
+          "character": "Eddy",
+          "photo": "/vBMQbYT1DyWPCUp11dIiqZR9zhd.jpg"
         },
         {
-          "name": "Valentine Payen-Wicaksono",
-          "character": "Elsbeth",
-          "photo": "/kEWOdfvZP8TMvSNk8x1btKiGKo1.jpg"
-        },
-        {
-          "name": "Ayu Laksmi",
-          "character": "Mother Mawarni Suwono",
-          "photo": "/6Ij0ul9puMjFwioSYkvbmJbFUid.jpg"
-        },
-        {
-          "name": "Endy Arfian",
-          "character": "Toni Suwono",
-          "photo": "/v9yWVWqD5SeDuU8l8rb71BYmlvI.jpg"
-        },
-        {
-          "name": "Philippe Ohrel",
+          "name": "Aaron Paul",
           "character": "",
-          "photo": "/bgLP7xpG504gIYdwa3keCkLtjWx.jpg"
+          "photo": "/8Ac9uuoYwZoYVAIJfRLzzLsGGJn.jpg"
+        },
+        {
+          "name": "Bryce Dallas Howard",
+          "character": "",
+          "photo": "/6yhDkPXythZavS6Wk57XQ2sg5AW.jpg"
+        },
+        {
+          "name": "Violet McGraw",
+          "character": "",
+          "photo": "/dvErrHU0FVNP5GFkxJxZbNayC1x.jpg"
+        },
+        {
+          "name": "Matthew Lillard",
+          "character": "",
+          "photo": "/mIEKAfe0iC41RDXibbTy48LtNOi.jpg"
+        },
+        {
+          "name": "Chris Reinacher",
+          "character": "",
+          "photo": "/u0Rr9rEI8thUp9GE5OYZH7toagf.jpg"
+        },
+        {
+          "name": "Matty Finochio",
+          "character": "Scoot",
+          "photo": "/7I2iawz7YHZDbH15V4Om0Tdep9c.jpg"
         }
       ],
       "countries": [
-        "ID"
+        "US",
+        "AE"
       ],
       "release": {
-        "date": "2027-03-05",
+        "date": "2027-05-05",
         "type": "Release",
         "where": "World"
       },
       "trailer": null,
-      "match": 29,
+      "match": 31,
       "reasons": [
-        "You like Horror & Mystery",
-        "Themes: supernatural, sequel, prequel"
+        "You like Horror & Comedy",
+        "Themes: supernatural, manipulation, demon"
       ]
     },
     {
@@ -2613,90 +2788,78 @@
         "where": "World"
       },
       "trailer": "https://www.youtube.com/watch?v=fq7Q-dtIZeM",
-      "match": 28,
+      "match": 29,
       "reasons": [
         "You like Animation & Comedy",
         "Themes: friendship, 3d animation"
       ]
     },
     {
-      "tmdb_id": 1519780,
-      "imdb_id": "tt48503221",
-      "title": "Diary of a Wimpy Kid Christmas: The Getaway",
-      "original_title": "Diary of a Wimpy Kid Christmas: The Getaway",
-      "tagline": "Get ready for a holiday vacay the wimpy way.",
-      "overview": "With the stress of the holidays fast approaching, the Heffley family—to Greg's dismay—makes a last-minute decision to escape to an all-inclusive island resort for some much-needed rest and relaxation. As hilarious hijinks ensue, the Heffleys soon discover that paradise may not be everything it's cracked up to be.",
-      "poster": "/aHHIMSaXLnHZlWW15cZx9bBc0kq.jpg",
-      "backdrop": "/11duoXZ23yJPBSUdfyhK7FtZKlD.jpg",
+      "tmdb_id": 1280095,
+      "imdb_id": "tt41825665",
+      "title": "Satan's Slaves: Origin",
+      "original_title": "Pengabdi Setan 3: Origin",
+      "tagline": "Some evils are older than fear",
+      "overview": "A prequel tracing a demonic pact to its origins, beginning with an outbreak of mass hysteria in 16th-century Strasbourg, Holy Roman Empire, then moving to a haunted lighthouse on Java's southern coast in the 17th century.",
+      "poster": "/38hSaLR0TjkXyDYB2pviaFQDLDJ.jpg",
+      "backdrop": "/r36aB50qjJePw0SPns0mk7zKQCq.jpg",
       "runtime": null,
       "genres": [
-        "Animation",
-        "Comedy",
-        "Family"
+        "Horror",
+        "Mystery"
       ],
-      "category": "animation",
+      "category": "horror",
       "directors": [
-        "Matt Danner"
+        "Joko Anwar"
       ],
       "writers": [
-        "Jeff Kinney"
+        "Joko Anwar"
       ],
       "cast": [
         {
-          "name": "Jacob Isaac Peterson",
-          "character": "Greg (voice)",
-          "photo": "/bGiyAORidCDzt8Yr7VA9t4hQMC8.jpg"
+          "name": "Asmara Abigail",
+          "character": "Darminah",
+          "photo": "/9u2CWFZ7mcmrXS1tn44NiQOg2cX.jpg"
         },
         {
-          "name": "Chris Diamantopoulos",
-          "character": "Frank (voice)",
-          "photo": "/oenBtpk0RTId4wacQKYU4cPcq8Z.jpg"
+          "name": "Fachry Albar",
+          "character": "Batara",
+          "photo": "/dUoNiWs6xxRJUCFa3Szq8MdPIMX.jpg"
         },
         {
-          "name": "Erica Cerra",
-          "character": "Susan (voice)",
-          "photo": "/crbst9frQuWVRxILtvbsLL9ZAEv.jpg"
+          "name": "Valentine Payen-Wicaksono",
+          "character": "Elsbeth",
+          "photo": "/kEWOdfvZP8TMvSNk8x1btKiGKo1.jpg"
         },
         {
-          "name": "Hunter Dillon",
-          "character": "Rodrick (voice)",
-          "photo": "/oyS0TEPIm0dN489rFc2epzZmRxA.jpg"
+          "name": "Ayu Laksmi",
+          "character": "Mother Mawarni Suwono",
+          "photo": "/6Ij0ul9puMjFwioSYkvbmJbFUid.jpg"
         },
         {
-          "name": "Jude Zarzaur",
-          "character": "Rowley (voice)",
-          "photo": "/woZWdFfPQC4Z0l9Yg8TaoS40FTo.jpg"
+          "name": "Endy Arfian",
+          "character": "Toni Suwono",
+          "photo": "/v9yWVWqD5SeDuU8l8rb71BYmlvI.jpg"
         },
         {
-          "name": "Ellis Myers",
-          "character": "Fregley (voice)",
-          "photo": "/liubq9DuqPy3bUKGSTbjtMKLizR.jpg"
-        },
-        {
-          "name": "Gracen Newton",
-          "character": "Manny (voice)",
-          "photo": "/4qkeWu62o0BxrYsRh147eIcQfZ5.jpg"
-        },
-        {
-          "name": "Fred Armisen",
-          "character": "Director of Fun (voice)",
-          "photo": "/rhPN8Zx6nrtNiQN2JwPkJ3ZFJ9z.jpg"
+          "name": "Philippe Ohrel",
+          "character": "",
+          "photo": "/bgLP7xpG504gIYdwa3keCkLtjWx.jpg"
         }
       ],
       "countries": [
-        "US",
-        "CA"
+        "ID"
       ],
       "release": {
-        "date": "2026-12-04",
+        "date": "2027-03-05",
         "type": "Release",
         "where": "World"
       },
-      "trailer": "https://www.youtube.com/watch?v=O8JuMijNEAU",
-      "match": 28,
+      "trailer": null,
+      "match": 29,
       "reasons": [
-        "You like Animation & Comedy",
-        "Themes: based on novel or book, sequel"
+        "You like Horror & Mystery",
+        "Themes: supernatural, sequel, prequel"
       ]
     },
     {
@@ -2708,7 +2871,7 @@
       "overview": "Pulled back into the fight when the Beekeeper organization goes rogue and sets its sights on controlling the government, Clay must take on the very group that made him.",
       "poster": "/xlutnD8qZkrZmaDVyzIRCJlrUPp.jpg",
       "backdrop": "/wkyJuKCmJwApsZbBfPG0K7sIyTz.jpg",
-      "runtime": null,
+      "runtime": 116,
       "genres": [
         "Action",
         "Crime",
@@ -2774,10 +2937,91 @@
         "where": "World"
       },
       "trailer": "https://www.youtube.com/watch?v=5HK3wimDxBI",
-      "match": 27,
+      "match": 28,
       "reasons": [
         "You like Action & Thriller",
         "Themes: sequel"
+      ]
+    },
+    {
+      "tmdb_id": 1828176,
+      "imdb_id": null,
+      "title": "Detective Conan: The Two Great Detectives",
+      "original_title": "名探偵コナン ふたりの名探偵",
+      "tagline": "",
+      "overview": "The 30th installment in the Detective Conan film series. Plot TBA.",
+      "poster": "/ny5VyHOKKSQtATAbywhIMhps3Lg.jpg",
+      "backdrop": null,
+      "runtime": null,
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Crime",
+        "Romance"
+      ],
+      "category": "animation",
+      "directors": [
+        "Yuzuru Tachikawa"
+      ],
+      "writers": [
+        "Yuzuru Tachikawa",
+        "Gosho Aoyama"
+      ],
+      "cast": [
+        {
+          "name": "Minami Takayama",
+          "character": "Conan Edogawa (voice)",
+          "photo": "/4Gunxt2UWnAX74ZoXKtqK2rI0e.jpg"
+        },
+        {
+          "name": "Kappei Yamaguchi",
+          "character": "Shinichi Kudo (voice)",
+          "photo": "/mJyxKRZxLv9D7LH5KcNSkjSKYOB.jpg"
+        },
+        {
+          "name": "Akemi Okamura",
+          "character": "Ran Mouri (voice)",
+          "photo": "/qEwVfsrA23SCzRZMSlghw2sHctQ.jpg"
+        },
+        {
+          "name": "Rikiya Koyama",
+          "character": "Kogoro Mouri (voice)",
+          "photo": "/hsZm87BORLpzhaycBaWOD5xpjVC.jpg"
+        },
+        {
+          "name": "Megumi Hayashibara",
+          "character": "Ai Haibara (voice)",
+          "photo": "/3Alm4pmBIxpeeh0Sdippxdbkpne.jpg"
+        },
+        {
+          "name": "Ikue Otani",
+          "character": "Mitsuhiko Tsuburaya (voice)",
+          "photo": "/my8LBLQ4MsK4hRz1PAATIqtieaI.jpg"
+        },
+        {
+          "name": "Wataru Takagi",
+          "character": "Wataru Takagi / Genta Kojima (voice)",
+          "photo": "/amccLvyTl5JP7T9F05BojgQedNw.jpg"
+        },
+        {
+          "name": "Naoko Matsui",
+          "character": "Sonoko Suzuki (voice)",
+          "photo": "/xtBpoWzP90fY2od1Y90D83mMZ2G.jpg"
+        }
+      ],
+      "countries": [
+        "JP"
+      ],
+      "release": {
+        "date": "2027-04-16",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": null,
+      "match": 27,
+      "reasons": [
+        "You like Animation & Mystery",
+        "Themes: detective, based on manga, anime"
       ]
     },
     {
@@ -2789,7 +3033,7 @@
       "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
       "poster": "/Aq5J3pzesN7WJLIzEkWD2b4FqV9.jpg",
       "backdrop": "/mjiDUz5idO9LrJC40JphKmSqjfF.jpg",
-      "runtime": null,
+      "runtime": 375,
       "genres": [
         "Action",
         "Thriller"
@@ -2937,243 +3181,6 @@
       "reasons": [
         "You like Animation & Drama",
         "Themes: detective, anime"
-      ]
-    },
-    {
-      "tmdb_id": 1473784,
-      "imdb_id": "tt36770512",
-      "title": "Bunker",
-      "original_title": "Bunker",
-      "tagline": "",
-      "overview": "When an architect accepts a morally ambiguous project — building a survivalist bunker for a tech billionaire — his wife of 17 years begins to question their relationship.",
-      "poster": "/fF2R0jc9h73cgd59KRWzWQnBN8J.jpg",
-      "backdrop": "/6wGVsj5R33KSSCiZpQy6akylJ0y.jpg",
-      "runtime": 118,
-      "genres": [
-        "Drama",
-        "Thriller"
-      ],
-      "category": "general",
-      "directors": [
-        "Florian Zeller"
-      ],
-      "writers": [
-        "Florian Zeller"
-      ],
-      "cast": [
-        {
-          "name": "Javier Bardem",
-          "character": "Miguel",
-          "photo": "/zfRID0jx8DKBluPGU9xtk9sZWUt.jpg"
-        },
-        {
-          "name": "Penélope Cruz",
-          "character": "Sofia",
-          "photo": "/n5SFgmvJSENQt8poE4qYacUnKOi.jpg"
-        },
-        {
-          "name": "Stephen Graham",
-          "character": "Toby",
-          "photo": "/yguEO9zFvuccq87kOJpFLsmUgvs.jpg"
-        },
-        {
-          "name": "Paul Dano",
-          "character": "Andrew",
-          "photo": "/hGWZBC5dNrQJkcJ0JuhGp07eG6n.jpg"
-        },
-        {
-          "name": "Patrick Schwarzenegger",
-          "character": "Jeremy",
-          "photo": "/jKbI0OpFMMz4SPCU1VoMHXIbA3Y.jpg"
-        },
-        {
-          "name": "Chloe Conh",
-          "character": "Lucia",
-          "photo": null
-        },
-        {
-          "name": "Leah Conh",
-          "character": "Rosa",
-          "photo": null
-        },
-        {
-          "name": "Mark Gatiss",
-          "character": "Simon",
-          "photo": "/rkZKKDRbnGqqg2fjd5iPYDS4syy.jpg"
-        }
-      ],
-      "countries": [
-        "FR",
-        "ES",
-        "US"
-      ],
-      "release": {
-        "date": "2026-12-11",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": "https://www.youtube.com/watch?v=6Z-78xNh2KI",
-      "match": 24,
-      "reasons": [
-        "You like Thriller & Drama",
-        "Starring Javier Bardem (Dune: Part Two)",
-        "Themes: husband wife relationship"
-      ]
-    },
-    {
-      "tmdb_id": 1340208,
-      "imdb_id": "tt33295857",
-      "title": "Karōshi",
-      "original_title": "Karōshi",
-      "tagline": "The new world runs on old sins.",
-      "overview": "In a near-future Manhattan, corporate loyalty and cultural tradition have reshaped everyday life. When a mysterious outsider infiltrates a powerful company after a worker's death, he exposes the violent system hidden beneath its polished surface.",
-      "poster": "/xOwetUoCyca3yYlqZ5rlElgXiTV.jpg",
-      "backdrop": "/9BV0sX13uzERMgamOFslyFD5Dqk.jpg",
-      "runtime": null,
-      "genres": [
-        "Action",
-        "Thriller"
-      ],
-      "category": "general",
-      "directors": [
-        "Takashi Doscher"
-      ],
-      "writers": [
-        "Takashi Doscher"
-      ],
-      "cast": [
-        {
-          "name": "Teo Yoo",
-          "character": "Hiro",
-          "photo": "/vuzKCKo2kIskjbDEcl2EMLv6uhO.jpg"
-        },
-        {
-          "name": "Isabel May",
-          "character": "",
-          "photo": "/RJ4djIbfvUHXCCgniiAi0ebhED.jpg"
-        },
-        {
-          "name": "Cynthia Erivo",
-          "character": "",
-          "photo": "/eiFzhLYPkKuud8DIUsganj6K9ip.jpg"
-        },
-        {
-          "name": "Takehiro Hira",
-          "character": "",
-          "photo": "/f8UK7xqwkfpIZiECcDgc0AErkj6.jpg"
-        },
-        {
-          "name": "Giancarlo Esposito",
-          "character": "",
-          "photo": "/MJOo4QZgMAb3y8QzOUDVFQusQZ.jpg"
-        },
-        {
-          "name": "Bill Camp",
-          "character": "",
-          "photo": "/wxYyJSltCHwU0MTg838SllOlvNT.jpg"
-        },
-        {
-          "name": "Show Kasamatsu",
-          "character": "",
-          "photo": "/tDASDMyIZQFooUQimqrVCd4rN5I.jpg"
-        },
-        {
-          "name": "Agung Bagus",
-          "character": "Guard",
-          "photo": "/iVD3sXOTrpvH8EbajI3gPTtEAJt.jpg"
-        }
-      ],
-      "countries": [
-        "US"
-      ],
-      "release": {
-        "date": "2027-01-28",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": "https://www.youtube.com/watch?v=jQHoAsDcjVU",
-      "match": 22,
-      "reasons": [
-        "You like Action & Thriller"
-      ]
-    },
-    {
-      "tmdb_id": 1266643,
-      "imdb_id": "tt18795088",
-      "title": "Day Drinker",
-      "original_title": "Day Drinker",
-      "tagline": "Step into the dark.",
-      "overview": "A private-yacht bartender encounters a mysterious, onboard guest. They soon find themselves entangled with a criminal figure and connected in ways no one saw coming.",
-      "poster": "/5n1ObdUbJH8Irlm48IpPmt1tdVb.jpg",
-      "backdrop": "/o57I2Z3OSYDGElMmyAxR3dH75eE.jpg",
-      "runtime": null,
-      "genres": [
-        "Action",
-        "Thriller"
-      ],
-      "category": "general",
-      "directors": [
-        "Marc Webb"
-      ],
-      "writers": [
-        "Zach Dean"
-      ],
-      "cast": [
-        {
-          "name": "Johnny Depp",
-          "character": "Mr. Kelly",
-          "photo": "/k2xt6EUxQDwYRKIyI4IBdZxfs8n.jpg"
-        },
-        {
-          "name": "Penélope Cruz",
-          "character": "Cara Lazaro",
-          "photo": "/n5SFgmvJSENQt8poE4qYacUnKOi.jpg"
-        },
-        {
-          "name": "Madelyn Cline",
-          "character": "",
-          "photo": "/6bFItWARGJFRrkhBaZtvLJf6VRQ.jpg"
-        },
-        {
-          "name": "Manu Ríos",
-          "character": "",
-          "photo": "/jl8Ezri774ZtvJmtoi4dLrgInpQ.jpg"
-        },
-        {
-          "name": "Arón Piper",
-          "character": "",
-          "photo": "/v4zaydubluolMYxKlzyQBfXCoP5.jpg"
-        },
-        {
-          "name": "Juan Diego Botto",
-          "character": "",
-          "photo": "/6iu1uNMl511ZmEn0y828ZeLiuox.jpg"
-        },
-        {
-          "name": "Anika Boyle",
-          "character": "",
-          "photo": "/cLHIxxGKWSTjOQB4CTjgnXMp0da.jpg"
-        },
-        {
-          "name": "Jean-Marc Barr",
-          "character": "Father Lyon",
-          "photo": "/65aLM2ZvBjJu2JWGSrTGHqXyc8w.jpg"
-        }
-      ],
-      "countries": [
-        "US",
-        "ES",
-        "GB"
-      ],
-      "release": {
-        "date": "2027-03-25",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": null,
-      "match": 22,
-      "reasons": [
-        "You like Action & Thriller"
       ]
     }
   ]
