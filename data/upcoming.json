@@ -1,6 +1,6 @@
 {
   "home_country": "CH",
-  "generated": "2026-12-07T13:44:20.311Z",
+  "generated": "2026-12-07T15:16:16.192Z",
   "movies": [
     {
       "tmdb_id": 1417668,
@@ -383,16 +383,6 @@
           "name": "Jennifer Coolidge",
           "character": "Vice Principal Marlene",
           "photo": "/hcpbV0dY4ZJxmZi1WcAWe8euqV2.jpg"
-        },
-        {
-          "name": "Emma Myers",
-          "character": "Natalie",
-          "photo": "/v1Y8RP39135ZOary9M4MbkrCAdn.jpg"
-        },
-        {
-          "name": "Sebastian Eugene Hansen",
-          "character": "Henry",
-          "photo": "/40HNkoB3RKPMPgLhTyKQU6kG0sc.jpg"
         }
       ],
       "countries": [
@@ -960,7 +950,7 @@
         "US"
       ],
       "release": {
-        "date": "2026-12-15",
+        "date": "2026-12-14",
         "type": "Release",
         "where": "World"
       },
