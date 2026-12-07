@@ -134,6 +134,15 @@
       "added": "2026-12-07",
       "watched": false,
       "pending_title": "Spirit Circle"
+    },
+    {
+      "imdb_id": "tt43613803",
+      "category": "series",
+      "type": "tv",
+      "tmdb_id": 326247,
+      "added": "2026-12-07",
+      "watched": false,
+      "pending_title": "Fool Night"
     }
   ]
 }
