@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T13:42:55.314Z",
+  "generated": "2026-12-07T13:44:07.370Z",
   "horror": [
     {
       "tmdb_id": 60159,
@@ -1015,6 +1015,24 @@
       ]
     },
     {
+      "tmdb_id": 105248,
+      "title": "Cyberpunk: Edgerunners",
+      "year": "2022",
+      "poster": "/v3JuB15WybKmxDeT1hWdK3j6eSJ.jpg",
+      "genre_ids": [
+        16,
+        10759,
+        10765,
+        80
+      ],
+      "vote": 8.499,
+      "media": "tv",
+      "score": 1.8499,
+      "because": [
+        "Fool Night"
+      ]
+    },
+    {
       "tmdb_id": 24835,
       "title": "Clannad",
       "year": "2007",
@@ -1067,6 +1085,41 @@
       ]
     },
     {
+      "tmdb_id": 218843,
+      "title": "The Seven Deadly Sins: Four Knights of the Apocalypse",
+      "year": "2023",
+      "poster": "/6SWVJvCIC9B16u6wASZ8FEaNssz.jpg",
+      "genre_ids": [
+        16,
+        10759,
+        10765
+      ],
+      "vote": 8.055,
+      "media": "tv",
+      "score": 1.8054999999999999,
+      "because": [
+        "Fool Night"
+      ]
+    },
+    {
+      "tmdb_id": 91997,
+      "title": "PLUTO",
+      "year": "2023",
+      "poster": "/agf5sETjlO35s3EDA7wwGliZ5UW.jpg",
+      "genre_ids": [
+        16,
+        10765,
+        9648,
+        80
+      ],
+      "vote": 7.842,
+      "media": "tv",
+      "score": 1.7842,
+      "because": [
+        "Fool Night"
+      ]
+    },
+    {
       "tmdb_id": 31718,
       "title": "Darker than Black",
       "year": "2007",
@@ -1103,6 +1156,41 @@
       ]
     },
     {
+      "tmdb_id": 120968,
+      "title": "D_Cide Traumerei the Animation",
+      "year": "2021",
+      "poster": "/qLRVeEZrjd966Vxh7W7mXwgXp5u.jpg",
+      "genre_ids": [
+        16,
+        9648,
+        10765,
+        10759
+      ],
+      "vote": 7.3,
+      "media": "tv",
+      "score": 1.73,
+      "because": [
+        "Fool Night"
+      ]
+    },
+    {
+      "tmdb_id": 42716,
+      "title": "My-Otome",
+      "year": "2005",
+      "poster": "/uSAZrDrR8sySebreeK4FPfjyL0i.jpg",
+      "genre_ids": [
+        16,
+        18,
+        10765
+      ],
+      "vote": 7.2,
+      "media": "tv",
+      "score": 1.72,
+      "because": [
+        "Fool Night"
+      ]
+    },
+    {
       "tmdb_id": 205743,
       "title": "No Longer Allowed in Another World",
       "year": "2024",
@@ -1118,6 +1206,24 @@
       "score": 1.7186,
       "because": [
         "Spirit Circle"
+      ]
+    },
+    {
+      "tmdb_id": 100988,
+      "title": "Higurashi: When They Cry - NEW",
+      "year": "2020",
+      "poster": "/rZocpkrc1qrntJXR2gbVPLWPAlk.jpg",
+      "genre_ids": [
+        16,
+        9648,
+        10765,
+        18
+      ],
+      "vote": 7.119,
+      "media": "tv",
+      "score": 1.7119,
+      "because": [
+        "Fool Night"
       ]
     },
     {
@@ -1156,6 +1262,77 @@
       ]
     },
     {
+      "tmdb_id": 8838,
+      "title": "Texhnolyze",
+      "year": "2003",
+      "poster": "/9SMf3BS3cpz8qFXyLtgNZCSOD7i.jpg",
+      "genre_ids": [
+        16,
+        18,
+        10765
+      ],
+      "vote": 6.994,
+      "media": "tv",
+      "score": 1.6994,
+      "because": [
+        "Fool Night"
+      ]
+    },
+    {
+      "tmdb_id": 12634,
+      "title": "Blue Seed",
+      "year": "1994",
+      "poster": "/xYigwpjKqbhEHDs8c1mlygs7vxQ.jpg",
+      "genre_ids": [
+        16,
+        10759,
+        10765
+      ],
+      "vote": 6.95,
+      "media": "tv",
+      "score": 1.695,
+      "because": [
+        "Fool Night"
+      ]
+    },
+    {
+      "tmdb_id": 25499,
+      "title": "Umineko: When They Cry",
+      "year": "2009",
+      "poster": "/jSXaOtStb2vyNoGQSSXLT5EG0g7.jpg",
+      "genre_ids": [
+        16,
+        10765,
+        18,
+        9648,
+        80
+      ],
+      "vote": 6.9,
+      "media": "tv",
+      "score": 1.69,
+      "because": [
+        "Fool Night"
+      ]
+    },
+    {
+      "tmdb_id": 65712,
+      "title": "Dimension W",
+      "year": "2016",
+      "poster": "/oS5tiW8fpwnBW9pwVvFSQ7pQtAg.jpg",
+      "genre_ids": [
+        16,
+        18,
+        10765,
+        80
+      ],
+      "vote": 6.8,
+      "media": "tv",
+      "score": 1.68,
+      "because": [
+        "Fool Night"
+      ]
+    },
+    {
       "tmdb_id": 214540,
       "title": "Dead Mount Death Play",
       "year": "2023",
@@ -1168,41 +1345,6 @@
       "vote": 6.747,
       "media": "tv",
       "score": 1.6747,
-      "because": [
-        "Spirit Circle"
-      ]
-    },
-    {
-      "tmdb_id": 231357,
-      "title": "The Foolish Angel Dances with the Devil",
-      "year": "2024",
-      "poster": "/tyay9L58bSNIxVUXIGNxkjKMRuD.jpg",
-      "genre_ids": [
-        16,
-        35,
-        10765
-      ],
-      "vote": 6.5,
-      "media": "tv",
-      "score": 1.65,
-      "because": [
-        "Spirit Circle"
-      ]
-    },
-    {
-      "tmdb_id": 199920,
-      "title": "KamiKatsu: Working for God in a Godless World",
-      "year": "2023",
-      "poster": "/d82CH1EMSoC2VvYSTxCZHPboJYq.jpg",
-      "genre_ids": [
-        16,
-        35,
-        9648,
-        10765
-      ],
-      "vote": 6.392,
-      "media": "tv",
-      "score": 1.6392,
       "because": [
         "Spirit Circle"
       ]

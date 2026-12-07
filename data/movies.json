@@ -1,6 +1,6 @@
 {
   "home_country": "CH",
-  "generated": "2026-12-07T13:42:55.304Z",
+  "generated": "2026-12-07T13:44:07.361Z",
   "movies": [
     {
       "imdb_id": "tt1457767",
@@ -3771,7 +3771,7 @@
           "vote": 7.601
         }
       ],
-      "updated": "2026-12-07T13:42:49.849Z"
+      "updated": "2026-12-07T13:44:00.168Z"
     },
     {
       "imdb_id": "tt0245429",
@@ -6839,7 +6839,7 @@
           "vote": 6.751
         }
       ],
-      "updated": "2026-12-07T13:42:50.144Z"
+      "updated": "2026-12-07T13:44:00.532Z"
     },
     {
       "imdb_id": "tt15239678",
@@ -11335,7 +11335,7 @@
           "vote": 6.095
         }
       ],
-      "updated": "2026-12-07T13:42:50.433Z"
+      "updated": "2026-12-07T13:44:00.896Z"
     },
     {
       "imdb_id": "tt2056785",
@@ -12085,7 +12085,7 @@
           "vote": 7.223
         }
       ],
-      "updated": "2026-12-07T13:42:50.724Z"
+      "updated": "2026-12-07T13:44:01.251Z"
     },
     {
       "imdb_id": "tt22084616",
@@ -15610,7 +15610,7 @@
           "vote": 8.087
         }
       ],
-      "updated": "2026-12-07T13:42:51.013Z"
+      "updated": "2026-12-07T13:44:01.619Z"
     },
     {
       "imdb_id": "tt45368240",
@@ -16519,7 +16519,7 @@
           "vote": 7.822
         }
       ],
-      "updated": "2026-12-07T13:42:51.293Z"
+      "updated": "2026-12-07T13:44:01.976Z"
     },
     {
       "imdb_id": "tt21357150",
@@ -17226,7 +17226,7 @@
           "vote": 8.087
         }
       ],
-      "updated": "2026-12-07T13:42:51.586Z"
+      "updated": "2026-12-07T13:44:02.435Z"
     },
     {
       "imdb_id": "tt31378509",
@@ -18046,7 +18046,7 @@
           "vote": 7.322
         }
       ],
-      "updated": "2026-12-07T13:42:51.880Z"
+      "updated": "2026-12-07T13:44:02.794Z"
     },
     {
       "imdb_id": "tt16360004",
@@ -18420,7 +18420,7 @@
           "vote": 7.212
         }
       ],
-      "updated": "2026-12-07T13:42:52.159Z"
+      "updated": "2026-12-07T13:44:03.150Z"
     },
     {
       "imdb_id": "tt18270542",
@@ -19386,7 +19386,7 @@
           "vote": 8.373
         }
       ],
-      "updated": "2026-12-07T13:42:52.446Z"
+      "updated": "2026-12-07T13:44:03.543Z"
     },
     {
       "imdb_id": "tt16744566",
@@ -19759,7 +19759,7 @@
           "vote": 6.415
         }
       ],
-      "updated": "2026-12-07T13:42:52.724Z"
+      "updated": "2026-12-07T13:44:03.949Z"
     },
     {
       "imdb_id": "tt31450459",
@@ -20769,7 +20769,7 @@
           "vote": 6.506
         }
       ],
-      "updated": "2026-12-07T13:42:53.007Z"
+      "updated": "2026-12-07T13:44:04.311Z"
     },
     {
       "imdb_id": "tt32820897",
@@ -24194,7 +24194,7 @@
           "vote": 7.695
         }
       ],
-      "updated": "2026-12-07T13:42:53.302Z"
+      "updated": "2026-12-07T13:44:04.676Z"
     },
     {
       "imdb_id": "tt34384661",
@@ -25078,7 +25078,7 @@
           "vote": 6.5
         }
       ],
-      "updated": "2026-12-07T13:42:53.581Z"
+      "updated": "2026-12-07T13:44:05.042Z"
     },
     {
       "imdb_id": "tt35538033",
@@ -27744,7 +27744,7 @@
           "vote": 6.438
         }
       ],
-      "updated": "2026-12-07T13:42:53.857Z"
+      "updated": "2026-12-07T13:44:05.400Z"
     },
     {
       "imdb_id": "tt34890576",
@@ -29226,7 +29226,7 @@
           "vote": 5.848
         }
       ],
-      "updated": "2026-12-07T13:42:54.170Z"
+      "updated": "2026-12-07T13:44:05.759Z"
     },
     {
       "imdb_id": "tt32558705",
@@ -29998,7 +29998,7 @@
           "vote": 5.832
         }
       ],
-      "updated": "2026-12-07T13:42:54.460Z"
+      "updated": "2026-12-07T13:44:06.132Z"
     },
     {
       "imdb_id": "tt23289160",
@@ -34122,7 +34122,7 @@
           "vote": 6.9
         }
       ],
-      "updated": "2026-12-07T13:42:54.785Z"
+      "updated": "2026-12-07T13:44:06.494Z"
     },
     {
       "imdb_id": "tt50591156",
@@ -34382,7 +34382,1517 @@
           "media": "tv"
         }
       ],
-      "updated": "2026-12-07T13:42:55.053Z"
+      "updated": "2026-12-07T13:44:06.800Z"
+    },
+    {
+      "imdb_id": "tt43613803",
+      "category": "series",
+      "type": "tv",
+      "tmdb_id": 326247,
+      "added": "2026-12-07",
+      "watched": false,
+      "pending_title": "Fool Night",
+      "media": "tv",
+      "title": "Fool Night",
+      "original_title": "フールナイト",
+      "year": "2026",
+      "year_end": "2026",
+      "first_air_date": "2026-11-26",
+      "status": "Ended",
+      "in_production": false,
+      "seasons": 1,
+      "episodes": 12,
+      "season_list": [
+        {
+          "n": 1,
+          "episodes": 12,
+          "date": "2026-11-26"
+        }
+      ],
+      "next_episode": null,
+      "last_episode": {
+        "season": 1,
+        "episode": 12,
+        "name": "Passion Flower",
+        "date": "2026-11-26"
+      },
+      "runtime": 25,
+      "tagline": "Living... there isn't a single thing fun about it.",
+      "overview": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation — and unearths a deep-rooted conspiracy.",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Sci-Fi & Fantasy",
+        "Mystery"
+      ],
+      "genre_ids": [
+        16,
+        18,
+        10765,
+        9648
+      ],
+      "keywords": [
+        "oxygen",
+        "plant",
+        "dystopia",
+        "conspiracy",
+        "choice",
+        "cyberpunk",
+        "poverty",
+        "based on manga",
+        "mental health",
+        "dark fantasy",
+        "humanity",
+        "anime",
+        "sick mother",
+        "new technology",
+        "mother son estrangement"
+      ],
+      "poster": "/qZb0FSpnL1vJSNl742oupBOIE3Z.jpg",
+      "backdrop": "/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
+      "creators": [],
+      "directors": [],
+      "networks": [
+        "Netflix"
+      ],
+      "cast": [
+        {
+          "name": "Koki Uchiyama",
+          "character": "Toshiro Kamiya (voice)",
+          "photo": "/sllSm3iZZWVLTBrDZQRtWrZUfEj.jpg"
+        },
+        {
+          "name": "Minako Kotobuki",
+          "character": "Yomiko Horai (voice)",
+          "photo": "/puocmMfvql6X1AvhFTolaV6Vh2r.jpg"
+        },
+        {
+          "name": "Junya Enoki",
+          "character": "Akira Yatsuka (voice)",
+          "photo": "/vBnNL3Jqy0zkS3ZgsXZmvDM9Dfz.jpg"
+        },
+        {
+          "name": "Aya Endo",
+          "character": "Saeko Kanaeno (voice)",
+          "photo": "/s59Lip4dPC7rI3cz1pHs9vSmuvf.jpg"
+        },
+        {
+          "name": "Kiyomitsu Mizuuchi",
+          "character": "Jin Hiragishi (voice)",
+          "photo": "/f1h0nw9CX7g5gZK42YdEsE12YSq.jpg"
+        }
+      ],
+      "countries": [
+        "JP",
+        "US"
+      ],
+      "languages": [
+        "Japanese"
+      ],
+      "trailer": "https://www.youtube.com/watch?v=2Qg_AfPF2sM",
+      "ratings": {
+        "tmdb": {
+          "value": 8.385,
+          "votes": 39
+        },
+        "imdb": null,
+        "metascore": null,
+        "others": []
+      },
+      "rated": "16",
+      "imdb_url": "https://www.imdb.com/title/tt43613803/",
+      "releases": null,
+      "availability": {
+        "AD": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=AD",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "AE": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=AE",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "AG": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=AG",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "AL": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=AL",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "AO": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=AO",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "AR": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=AR",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "AT": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=AT",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "AU": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=AU",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            },
+            {
+              "name": "Netflix Standard with Ads",
+              "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+            }
+          ]
+        },
+        "AZ": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=AZ",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "BA": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=BA",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "BB": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=BB",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "BE": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=BE",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "BG": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=BG",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "BH": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=BH",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "BM": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=BM",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "BO": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=BO",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "BR": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=BR",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            },
+            {
+              "name": "Netflix Standard with Ads",
+              "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+            }
+          ]
+        },
+        "BS": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=BS",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "BY": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=BY",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "BZ": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=BZ",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "CA": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=CA",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            },
+            {
+              "name": "Netflix Standard with Ads",
+              "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+            }
+          ]
+        },
+        "CH": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=CH",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "CI": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=CI",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "CL": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=CL",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "CM": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=CM",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "CO": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=CO",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "CR": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=CR",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "CU": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=CU",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "CV": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=CV",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "CY": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=CY",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "CZ": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=CZ",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "DE": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=DE",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            },
+            {
+              "name": "Netflix Standard with Ads",
+              "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+            }
+          ]
+        },
+        "DK": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=DK",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "DO": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=DO",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "DZ": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=DZ",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "EC": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=EC",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "EE": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=EE",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "EG": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=EG",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "ES": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=ES",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            },
+            {
+              "name": "Netflix Standard with Ads",
+              "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+            }
+          ]
+        },
+        "FI": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=FI",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "FJ": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=FJ",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "FR": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=FR",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            },
+            {
+              "name": "Netflix Standard with Ads",
+              "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+            }
+          ]
+        },
+        "GB": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=GB",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            },
+            {
+              "name": "Netflix Standard with Ads",
+              "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+            }
+          ]
+        },
+        "GF": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=GF",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "GG": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=GG",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "GH": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=GH",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "GI": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=GI",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "GQ": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=GQ",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "GR": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=GR",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "GT": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=GT",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "HK": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=HK",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "HN": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=HN",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "HR": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=HR",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "HU": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=HU",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "ID": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=ID",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "IE": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=IE",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "IL": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=IL",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "IN": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=IN",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "IQ": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=IQ",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "IS": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=IS",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "IT": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=IT",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "JM": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=JM",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "JO": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=JO",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "JP": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=JP",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            },
+            {
+              "name": "Netflix Standard with Ads",
+              "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+            }
+          ]
+        },
+        "KE": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=KE",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "KR": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=KR",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            },
+            {
+              "name": "Netflix Standard with Ads",
+              "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+            }
+          ]
+        },
+        "KW": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=KW",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "LB": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=LB",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "LC": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=LC",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "LI": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=LI",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "LT": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=LT",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "LU": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=LU",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "LV": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=LV",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "LY": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=LY",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "MA": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=MA",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "MC": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=MC",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "MD": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=MD",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "ME": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=ME",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "MG": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=MG",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "MK": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=MK",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "ML": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=ML",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "MT": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=MT",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "MU": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=MU",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "MX": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=MX",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            },
+            {
+              "name": "Netflix Standard with Ads",
+              "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+            }
+          ]
+        },
+        "MY": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=MY",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "MZ": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=MZ",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "NE": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=NE",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "NG": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=NG",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "NI": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=NI",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "NL": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=NL",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "NO": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=NO",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "NZ": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=NZ",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "OM": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=OM",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "PA": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=PA",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "PE": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=PE",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "PF": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=PF",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "PH": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=PH",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "PK": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=PK",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "PL": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=PL",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "PS": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=PS",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "PT": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=PT",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "PY": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=PY",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "QA": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=QA",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "RO": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=RO",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "RS": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=RS",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "SA": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=SA",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "SC": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=SC",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "SE": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=SE",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "SG": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=SG",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "SI": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=SI",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "SK": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=SK",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "SM": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=SM",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "SN": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=SN",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "SV": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=SV",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "TC": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=TC",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "TD": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=TD",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "TH": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=TH",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "TN": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=TN",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "TR": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=TR",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "TT": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=TT",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "TW": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=TW",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "TZ": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=TZ",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "UA": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=UA",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "UG": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=UG",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "US": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=US",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            },
+            {
+              "name": "Netflix Standard with Ads",
+              "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+            }
+          ]
+        },
+        "UY": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=UY",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "VE": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=VE",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "YE": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=YE",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "ZA": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=ZA",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "ZM": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=ZM",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "ZW": {
+          "link": "https://www.themoviedb.org/tv/326247-furunaito/watch?locale=ZW",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        }
+      },
+      "recommendations": [
+        {
+          "tmdb_id": 42716,
+          "title": "My-Otome",
+          "year": "2005",
+          "poster": "/uSAZrDrR8sySebreeK4FPfjyL0i.jpg",
+          "genre_ids": [
+            16,
+            18,
+            10765
+          ],
+          "vote": 7.2,
+          "media": "tv"
+        },
+        {
+          "tmdb_id": 131992,
+          "title": "The Changeling",
+          "year": "2023",
+          "poster": "/cLUeNjCHs8q4crMTyywflohSD8w.jpg",
+          "genre_ids": [
+            9648,
+            18,
+            10765
+          ],
+          "vote": 6.303,
+          "media": "tv"
+        },
+        {
+          "tmdb_id": 91997,
+          "title": "PLUTO",
+          "year": "2023",
+          "poster": "/agf5sETjlO35s3EDA7wwGliZ5UW.jpg",
+          "genre_ids": [
+            16,
+            10765,
+            9648,
+            80
+          ],
+          "vote": 7.842,
+          "media": "tv"
+        },
+        {
+          "tmdb_id": 65712,
+          "title": "Dimension W",
+          "year": "2016",
+          "poster": "/oS5tiW8fpwnBW9pwVvFSQ7pQtAg.jpg",
+          "genre_ids": [
+            16,
+            18,
+            10765,
+            80
+          ],
+          "vote": 6.8,
+          "media": "tv"
+        },
+        {
+          "tmdb_id": 100988,
+          "title": "Higurashi: When They Cry - NEW",
+          "year": "2020",
+          "poster": "/rZocpkrc1qrntJXR2gbVPLWPAlk.jpg",
+          "genre_ids": [
+            16,
+            9648,
+            10765,
+            18
+          ],
+          "vote": 7.119,
+          "media": "tv"
+        },
+        {
+          "tmdb_id": 105248,
+          "title": "Cyberpunk: Edgerunners",
+          "year": "2022",
+          "poster": "/v3JuB15WybKmxDeT1hWdK3j6eSJ.jpg",
+          "genre_ids": [
+            16,
+            10759,
+            10765,
+            80
+          ],
+          "vote": 8.499,
+          "media": "tv"
+        },
+        {
+          "tmdb_id": 34765,
+          "title": "Bokurano",
+          "year": "2007",
+          "poster": "/nxsG82r30eKyybItqVJjOCPbpwD.jpg",
+          "genre_ids": [
+            16,
+            18,
+            10765
+          ],
+          "vote": 6.5,
+          "media": "tv"
+        },
+        {
+          "tmdb_id": 218843,
+          "title": "The Seven Deadly Sins: Four Knights of the Apocalypse",
+          "year": "2023",
+          "poster": "/6SWVJvCIC9B16u6wASZ8FEaNssz.jpg",
+          "genre_ids": [
+            16,
+            10759,
+            10765
+          ],
+          "vote": 8.055,
+          "media": "tv"
+        },
+        {
+          "tmdb_id": 12634,
+          "title": "Blue Seed",
+          "year": "1994",
+          "poster": "/xYigwpjKqbhEHDs8c1mlygs7vxQ.jpg",
+          "genre_ids": [
+            16,
+            10759,
+            10765
+          ],
+          "vote": 6.95,
+          "media": "tv"
+        },
+        {
+          "tmdb_id": 120968,
+          "title": "D_Cide Traumerei the Animation",
+          "year": "2021",
+          "poster": "/qLRVeEZrjd966Vxh7W7mXwgXp5u.jpg",
+          "genre_ids": [
+            16,
+            9648,
+            10765,
+            10759
+          ],
+          "vote": 7.3,
+          "media": "tv"
+        },
+        {
+          "tmdb_id": 8838,
+          "title": "Texhnolyze",
+          "year": "2003",
+          "poster": "/9SMf3BS3cpz8qFXyLtgNZCSOD7i.jpg",
+          "genre_ids": [
+            16,
+            18,
+            10765
+          ],
+          "vote": 6.994,
+          "media": "tv"
+        },
+        {
+          "tmdb_id": 25499,
+          "title": "Umineko: When They Cry",
+          "year": "2009",
+          "poster": "/jSXaOtStb2vyNoGQSSXLT5EG0g7.jpg",
+          "genre_ids": [
+            16,
+            10765,
+            18,
+            9648,
+            80
+          ],
+          "vote": 6.9,
+          "media": "tv"
+        }
+      ],
+      "updated": "2026-12-07T13:44:07.110Z"
     }
   ]
 }
