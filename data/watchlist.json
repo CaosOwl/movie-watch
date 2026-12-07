@@ -125,6 +125,15 @@
       "added": "2026-12-01",
       "watched": false,
       "pending_title": "Godzilla Minus One"
+    },
+    {
+      "imdb_id": "tt50591156",
+      "category": "series",
+      "type": "tv",
+      "tmdb_id": 341099,
+      "added": "2026-12-07",
+      "watched": false,
+      "pending_title": "Spirit Circle"
     }
   ]
 }
