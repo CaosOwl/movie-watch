@@ -2,6 +2,13 @@
   "alerts": [
     {
       "kind": "home",
+      "text": "🇨🇭 \"Clayface\" new in CH: Amazon Video (rent)",
+      "link": "https://www.themoviedb.org/movie/1400940-clayface/watch?locale=CH",
+      "imdb_id": "tt34890576",
+      "date": "2026-12-07T13:42:54.170Z"
+    },
+    {
+      "kind": "home",
       "text": "🇨🇭 \"Dune: Part Two\" new in CH: Amazon Video (buy)",
       "link": "https://www.themoviedb.org/movie/693134-dune-part-two/watch?locale=CH",
       "imdb_id": "tt15239678",
