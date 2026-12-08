@@ -1,6 +1,19 @@
 {
   "alerts": [
     {
+      "kind": "first-anywhere",
+      "text": "🎬 \"Wildwood\" is now legally available in 3 countries (GB, GG, IE)",
+      "imdb_id": "tt2056785",
+      "date": "2026-12-08T15:28:44.521Z"
+    },
+    {
+      "kind": "home",
+      "text": "🇨🇭 \"Clayface\" new in CH: blue TV (rent), Rakuten TV (rent), blue TV (buy), Apple TV Store (buy), Rakuten TV (buy), Amazon Video (buy)",
+      "link": "https://www.themoviedb.org/movie/1400940-clayface/watch?locale=CH",
+      "imdb_id": "tt34890576",
+      "date": "2026-12-08T15:28:49.484Z"
+    },
+    {
       "kind": "home",
       "text": "🇨🇭 \"Clayface\" new in CH: Amazon Video (rent)",
       "link": "https://www.themoviedb.org/movie/1400940-clayface/watch?locale=CH",
