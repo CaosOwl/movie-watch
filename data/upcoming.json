@@ -1,6 +1,6 @@
 {
   "home_country": "CH",
-  "generated": "2026-12-08T15:29:06.184Z",
+  "generated": "2026-12-09T17:54:42.723Z",
   "movies": [
     {
       "tmdb_id": 1417668,
@@ -9,7 +9,7 @@
       "original_title": "Star Wars: Starfighter",
       "tagline": "",
       "overview": "When cynical rogue Kade Auberon is confronted by his mysterious past, he is hurled into a dangerous adventure across the galaxy that puts him on a crash course with destiny.",
-      "poster": "/2LJy4MIFK658ix4mWHYwBAS6aKv.jpg",
+      "poster": "/5g0M0C4NNEp91KYadXEaMpot8nR.jpg",
       "backdrop": "/oVjiUAsIQ4WZ9W6p7ElnXneoho3.jpg",
       "runtime": null,
       "genres": [
@@ -89,7 +89,7 @@
       "original_title": "Man of Tomorrow",
       "tagline": "",
       "overview": "Superman and Lex Luthor find themselves forced to work together—to a certain degree—against a much, much bigger threat when Brainiac sets his sights on Earth.",
-      "poster": "/tYLgfKk3cEk7LskgxWyW37Nty01.jpg",
+      "poster": "/YUy9hmpzUbXABAvag8zR9y5dSL.jpg",
       "backdrop": "/lX2TpAZxdIus6cnMCDBOrs96NBY.jpg",
       "runtime": null,
       "genres": [
@@ -170,7 +170,7 @@
       "original_title": "Children of Blood and Bone",
       "tagline": "To defeat an empire, rise as one.",
       "overview": "In the world of Orïsha, a young woman goes on a quest to reclaim the magic that was violently stolen from her people. She and her brother ally with the daughter and son of the king to fight back against his brutal rule.",
-      "poster": "/wDKSMq8eHIA0Jox8qH5qPCq1e1j.jpg",
+      "poster": "/2Sh2uCJNwlaMxYqBO0Yu8Yd5DeE.jpg",
       "backdrop": "/iJHHwaFZumvMLx96apZPNhhIb1A.jpg",
       "runtime": 146,
       "genres": [
@@ -251,7 +251,7 @@
       "original_title": "Shrek 5",
       "tagline": "The All-Star returns.",
       "overview": "Shrek, Donkey and Fiona team up for another whirlwind, big-city adventure—this time, along with their sons Fergus and Farkle, they travel to the magical city of Further, Further Away to rescue Felicia, who has left the swamp to learn magic.",
-      "poster": "/zVGvsXptUWd1PgptipLNoIQYytW.jpg",
+      "poster": "/8XwmMjwiQ91Rm0eU4AcxyFA3XUZ.jpg",
       "backdrop": "/wHbZr627WHFPMpfskRwX6NBgjxv.jpg",
       "runtime": null,
       "genres": [
@@ -408,10 +408,10 @@
       "imdb_id": "tt32561550",
       "title": "Godzilla x Kong: Supernova",
       "original_title": "Godzilla x Kong: Supernova",
-      "tagline": "",
-      "overview": "Godzilla and Kong are back, bigger than ever. When a mysterious cosmic threat crashes on Earth, nature is turned on itself and catastrophic Titan activity breaks out all over the world. Kong is infected and turned into a foe, while Godzilla is faced with his deadliest opponent to date. Now people and the Titans must join forces to prevent a global disaster.",
-      "poster": "/gEGDDG6QMDFZ1sV32CGxvzaVPnv.jpg",
-      "backdrop": "/sUUqhpEzNw0JgupawhxWeV0Iwx0.jpg",
+      "tagline": "All reigns must end.",
+      "overview": "When crystalline meteors crash to Earth, rookie Monarch employee Jesse discovers they are the first sign of a far more dangerous cosmic threat. Alliances both human and Titan are tested as she convinces her superiors, including Titan veterinarian Trapper, to join forces with Godzilla and Kong against an impending global cataclysm. But when Kong is infected by an enemy hellbent on destroying Godzilla, Earth stands on the brink of annihilation.",
+      "poster": "/7joh6rMXkO3R1JylkOKBw263d5y.jpg",
+      "backdrop": "/tX8Gsxo27CenSqrbFiIBp9UyI64.jpg",
       "runtime": null,
       "genres": [
         "Science Fiction",
@@ -432,29 +432,14 @@
           "photo": "/np5rBCFRdeS1sXePL8uY09ktoC4.jpg"
         },
         {
-          "name": "Dan Stevens",
-          "character": "Travis \"Trapper\" Beasley",
-          "photo": "/fFsgginZKH527o38ZfdDxuzx7Ew.jpg"
-        },
-        {
           "name": "Jack O'Connell",
           "character": "John Portman",
           "photo": "/nctU4J8TwlX6vrPuxnL8epmDjWW.jpg"
         },
         {
-          "name": "Delroy Lindo",
-          "character": "Monarch Director Conway",
-          "photo": "/kLwUBBmEIdchrLqwsYzgLB2B6q5.jpg"
-        },
-        {
-          "name": "Matthew Modine",
-          "character": "E.D.N. General Fulton",
-          "photo": "/z974QEHL12qUvLyk6hlWGAmDgom.jpg"
-        },
-        {
-          "name": "Alycia Debnam-Carey",
-          "character": "",
-          "photo": "/upeSfJVt6IW0H8RzJ39iVHDh09d.jpg"
+          "name": "Dan Stevens",
+          "character": "Trapper",
+          "photo": "/fFsgginZKH527o38ZfdDxuzx7Ew.jpg"
         },
         {
           "name": "Sam Neill",
@@ -462,9 +447,24 @@
           "photo": "/iIfuxalf37xUayuGyK0zG7z6WEZ.jpg"
         },
         {
-          "name": "Harriet Joyce",
-          "character": "Young Jesse Portman",
-          "photo": "/y9SndKJkR24Ig31sQV5qKqVMQMH.jpg"
+          "name": "Matthew Modine",
+          "character": "E.D.N. General Fulton",
+          "photo": "/z974QEHL12qUvLyk6hlWGAmDgom.jpg"
+        },
+        {
+          "name": "Delroy Lindo",
+          "character": "Monarch Director Conway",
+          "photo": "/kLwUBBmEIdchrLqwsYzgLB2B6q5.jpg"
+        },
+        {
+          "name": "Alycia Debnam-Carey",
+          "character": "",
+          "photo": "/upeSfJVt6IW0H8RzJ39iVHDh09d.jpg"
+        },
+        {
+          "name": "Ryan Panizza",
+          "character": "",
+          "photo": "/qXqyiptta4EZR52ckGsaFLoLphl.jpg"
         }
       ],
       "countries": [
@@ -475,8 +475,8 @@
         "type": "Release",
         "where": "World"
       },
-      "trailer": null,
-      "match": 57,
+      "trailer": "https://www.youtube.com/watch?v=7-H5jiGZeTM",
+      "match": 59,
       "reasons": [
         "You like Science Fiction & Adventure",
         "Themes: sequel"
@@ -487,7 +487,7 @@
       "imdb_id": "tt43609247",
       "title": "Not Alone",
       "original_title": "Not Alone",
-      "tagline": "There’s more life out there.",
+      "tagline": "Some connections are out of this world.",
       "overview": "While preparing for a revolutionary space launch, an introverted rocket mechanic and a brilliant astro-botanist spark an unexpected romance—only for three runaway aliens to crash-land in his home, looking for a ride back to the stars.",
       "poster": "/9HqA8Hxwd7KNs6ttYqRbXtYHLpv.jpg",
       "backdrop": "/pu9qQUWDfWdp50Cy6sz9Apd9K7P.jpg",
@@ -571,7 +571,7 @@
       "original_title": "The Legend of Zelda",
       "tagline": "",
       "overview": "A live-action adaptation of Nintendo's Legend of Zelda video game series.",
-      "poster": "/4XuaHHQ5eR9czPZPHcaaUjekx5w.jpg",
+      "poster": "/obcEXMMrwSRIloR77egWSwOjZM2.jpg",
       "backdrop": "/7iHZruybsGB7g9vrm9eeypzmpV1.jpg",
       "runtime": null,
       "genres": [
@@ -646,6 +646,89 @@
       ]
     },
     {
+      "tmdb_id": 1450980,
+      "imdb_id": "tt31888498",
+      "title": "FING!",
+      "original_title": "FING!",
+      "tagline": "",
+      "overview": "Myrtle's parents will do anything to make her happy, even track down a strange creature in a remote jungle. But when a greedy wildlife park owner takes the rare Fing, the family must pull off a daring rescue to save their magical friend.",
+      "poster": "/4YB91INfnD8Nu7OPDD7f9T0hd7u.jpg",
+      "backdrop": "/bV6HzuK8zoKojrBbRoOedGILplR.jpg",
+      "runtime": 97,
+      "genres": [
+        "Adventure",
+        "Family",
+        "Fantasy",
+        "Mystery",
+        "Science Fiction"
+      ],
+      "category": "general",
+      "directors": [
+        "Jeffrey Walker"
+      ],
+      "writers": [
+        "David Walliams",
+        "Kevin Cecil"
+      ],
+      "cast": [
+        {
+          "name": "Iona Bell",
+          "character": "Myrtle Meek",
+          "photo": "/i4HCjoNFlyMNtn96ZNrNlAUlzQx.jpg"
+        },
+        {
+          "name": "Taika Waititi",
+          "character": "The Viscount",
+          "photo": "/ww6L2ksfJNMbuiIdDuvVKndUHsv.jpg"
+        },
+        {
+          "name": "Mia Wasikowska",
+          "character": "Maureen Meek",
+          "photo": "/e3tgrIryp5wTFbDbDdfjxd8012m.jpg"
+        },
+        {
+          "name": "Richard Roxburgh",
+          "character": "Mr Dour",
+          "photo": "/de1XpxnOuW4v4fFWFEjmBqmHaRf.jpg"
+        },
+        {
+          "name": "Matt Lucas",
+          "character": "Fing (voice)",
+          "photo": "/2OhGLJqiknaWlbTkG2KDwT935km.jpg"
+        },
+        {
+          "name": "Penelope Wilton",
+          "character": "Nanny",
+          "photo": "/msrGfQzw1v3WA0U7wLrCFjjmiVq.jpg"
+        },
+        {
+          "name": "Blake Harrison",
+          "character": "Christopher Meek",
+          "photo": "/nySNwcX863hwevtLbJPOdlTLftf.jpg"
+        },
+        {
+          "name": "Sidhant Anand",
+          "character": "Tyler",
+          "photo": "/gNhJpkd4fcmSkAasytng3XfZQZq.jpg"
+        }
+      ],
+      "countries": [
+        "AU",
+        "GB"
+      ],
+      "release": {
+        "date": "2027-01-15",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": "https://www.youtube.com/watch?v=_WJ7rBaAC_Y",
+      "match": 52,
+      "reasons": [
+        "You like Science Fiction & Adventure",
+        "Themes: friendship, monster, rescue mission"
+      ]
+    },
+    {
       "tmdb_id": 1306322,
       "imdb_id": "tt32659463",
       "title": "Spaceballs: The New One",
@@ -666,8 +749,8 @@
       ],
       "writers": [
         "Benji Samit",
-        "Josh Gad",
-        "Dan Hernandez"
+        "Dan Hernandez",
+        "Josh Gad"
       ],
       "cast": [
         {
@@ -719,7 +802,7 @@
         "type": "Release",
         "where": "World"
       },
-      "trailer": null,
+      "trailer": "https://www.youtube.com/watch?v=ykEF7XkoZUY",
       "match": 50,
       "reasons": [
         "You like Science Fiction & Adventure",
@@ -799,7 +882,7 @@
       "original_title": "Teenage Mutant Ninja Turtles: Mutant Mayhem 2",
       "tagline": "",
       "overview": "Donnie, Raph, Leo, and Mikey are back for their next adventure with Master Splinter, the Mutants, April, and a new villain they have to face: The Shredder.",
-      "poster": "/yukp9qq3JmgatfMSGnxdyn6jtRX.jpg",
+      "poster": "/1dcJRXbyG9cXebgd2UmYGQoqMRg.jpg",
       "backdrop": "/dYsXhu97sNCQbObZjq3awyrdoaf.jpg",
       "runtime": null,
       "genres": [
@@ -960,7 +1043,7 @@
       "original_title": "The Simpsons vs. the Future: The Movie",
       "tagline": "Homer's coming back for seconds.",
       "overview": "Twenty years after their big-screen debut, the Simpsons are back in theaters, and this time they’re taking on their future selves.",
-      "poster": "/rgjhlRfSSPmAN8mtDROw3NZsn1K.jpg",
+      "poster": "/40fUkmRhEN7ooQwrsc8MlixwTHy.jpg",
       "backdrop": "/moJRnabE13YGQRy5BPIdEOVMCb6.jpg",
       "runtime": null,
       "genres": [
@@ -1009,7 +1092,7 @@
         "where": "World"
       },
       "trailer": null,
-      "match": 45,
+      "match": 46,
       "reasons": [
         "You like Science Fiction & Animation",
         "Themes: sequel, family"
@@ -1023,7 +1106,7 @@
       "tagline": "",
       "overview": "Follows Rudhra's perilous adventures as ancient Varanasi stands on the brink of catastrophe from a looming asteroid in 2027 CE, unfolding across multiple timelines and distant continents.",
       "poster": "/9XHgX5XEQt95nwZIlp2yiMaw65D.jpg",
-      "backdrop": "/aCzuLjuc0AmmzzFD3wSgZUZK2EN.jpg",
+      "backdrop": "/tEaQfHcDVWCdgO5pYzLRRfdNrBP.jpg",
       "runtime": null,
       "genres": [
         "Adventure",
@@ -1070,7 +1153,7 @@
         "IN"
       ],
       "release": {
-        "date": "2027-08-12",
+        "date": "2027-04-07",
         "type": "Release",
         "where": "World"
       },
@@ -1412,7 +1495,7 @@
       "overview": "A dinosaur-and-lava-filled madcap adventure takes Manny, Sid, Diego, Ellie, Buck, acorn-obsessed Scrat – this time joined by Baby Scrat and the enormous Jurassic Scrat – and the rest of the herd to visit never before-seen corners of the treacherous Lost World.",
       "poster": "/h90ZGL00jrbCIwRoQJ86xN8Wdov.jpg",
       "backdrop": "/nTPXdweuKyYcNyFpyumEY1pCWvX.jpg",
-      "runtime": 103,
+      "runtime": 88,
       "genres": [
         "Adventure",
         "Animation",
@@ -1502,8 +1585,8 @@
       ],
       "category": "general",
       "directors": [
-        "Alex Huston Fischer",
-        "Eleanor Wilson"
+        "Eleanor Wilson",
+        "Alex Huston Fischer"
       ],
       "writers": [
         "Ursula Wills-Jones",
@@ -1809,6 +1892,86 @@
       ]
     },
     {
+      "tmdb_id": 1495141,
+      "imdb_id": "tt37245656",
+      "title": "ghost - end of night",
+      "original_title": "ghost／夜の果て",
+      "tagline": "",
+      "overview": "I want to know what is ＜real＞. Set in the near future where labor is no longer necessary, this is the story of Neekei, a girl who continues seeking the “real” while resisting the order of a content society.",
+      "poster": "/oKBUwuZiujlKeiEtwZ7GYZCOOxX.jpg",
+      "backdrop": "/5mBijAs1hu00x6UvrIlz5ePsnZW.jpg",
+      "runtime": 110,
+      "genres": [
+        "Animation",
+        "Science Fiction",
+        "Drama"
+      ],
+      "category": "animation",
+      "directors": [
+        "Shingo Natsume"
+      ],
+      "writers": [
+        "Shingo Natsume",
+        "Tomohiro Suzuki"
+      ],
+      "cast": [
+        {
+          "name": "Mayu Hotta",
+          "character": "Neekei (voice)",
+          "photo": "/hm8sFX6rXTuA7czOSruFxSz1gHM.jpg"
+        },
+        {
+          "name": "Issey Takahashi",
+          "character": "Masu (voice)",
+          "photo": "/o5V869FSj4cCS0gnpHrlbX3xV9v.jpg"
+        },
+        {
+          "name": "Kenjiro Tsuda",
+          "character": "Moby Dick (voice)",
+          "photo": "/yFpSPNHqYN4rdRiVpVaYmqXMkmi.jpg"
+        },
+        {
+          "name": "Hiroki Yasumoto",
+          "character": "Karate (voice)",
+          "photo": "/vNIGLl0wFmdhdnulMssQ1qyNeBs.jpg"
+        },
+        {
+          "name": "Hiroshi Kamiya",
+          "character": "Itō (voice)",
+          "photo": "/5aAAOlQ2hW5EqEQOzk4UeroxcTN.jpg"
+        },
+        {
+          "name": "Takeo Otsuka",
+          "character": "Bora (voice)",
+          "photo": "/wqeAMR0HOGUPBXz0TCNxDR51cQy.jpg"
+        },
+        {
+          "name": "Kazuhiro Yamaji",
+          "character": "Ahab (voice)",
+          "photo": "/fgGTdhTiWViGmjl2kABHWzLIpZ0.jpg"
+        },
+        {
+          "name": "Yuuki Shin",
+          "character": "Structure (voice)",
+          "photo": "/pyOAlLSA9ZabbVy5HD8j9QuUdV8.jpg"
+        }
+      ],
+      "countries": [
+        "JP"
+      ],
+      "release": {
+        "date": "2027-02-11",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": null,
+      "match": 37,
+      "reasons": [
+        "You like Science Fiction & Animation",
+        "Themes: anime"
+      ]
+    },
+    {
       "tmdb_id": 1290379,
       "imdb_id": "tt32367444",
       "title": "Road House 2",
@@ -1887,50 +2050,15 @@
       ]
     },
     {
-      "tmdb_id": 1716448,
-      "imdb_id": "tt43589449",
-      "title": "The Poolrooms",
-      "original_title": "The Poolrooms",
-      "tagline": "There is no end to the deep end.",
-      "overview": "A teenager trapped inside a seemingly endless aquatic labyrinth of swimming pools, towering waterslides, flooded corridors, and impossible architecture. As he ventures deeper into the surreal liminal maze and reality itself begins to unravel, a mysterious creature stalks him from beneath the water, forcing him to find a way out before he disappears forever.",
-      "poster": "/6KjDmH00cfFtWiuMwjc34dQwfSj.jpg",
-      "backdrop": "/wg9SLvfWNOPFkO4ulDWqQirpr51.jpg",
-      "runtime": null,
-      "genres": [
-        "Horror",
-        "Science Fiction"
-      ],
-      "category": "horror",
-      "directors": [
-        "Galen Christy",
-        "Sasha Yelaun"
-      ],
-      "writers": [],
-      "cast": [],
-      "countries": [
-        "US"
-      ],
-      "release": {
-        "date": "2026-12-25",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": "https://www.youtube.com/watch?v=8AFoK14RMJs",
-      "match": 36,
-      "reasons": [
-        "You like Science Fiction & Horror"
-      ]
-    },
-    {
       "tmdb_id": 1442761,
       "imdb_id": "tt37360759",
       "title": "Slayground",
       "original_title": "Slayground",
       "tagline": "Run like hell.",
       "overview": "Scare-actor \"Metal Mike\" Graves wakes up in a haunted attraction surrounded by the dead bodies of his co-workers with no memory of how they got there. As a state-wide manhunt closes in, he races to uncover the truth — even if the trail leads straight back to himself.",
-      "poster": "/tddu1x7RGU4GVWCsnGIeo7UHYL.jpg",
+      "poster": "/tWeXlQQAQ9GQkZsOW8qxVv6Ki4M.jpg",
       "backdrop": "/lE9pX6hPaiwsKgomIHn4gFU150o.jpg",
-      "runtime": 90,
+      "runtime": 130,
       "genres": [
         "Action",
         "Horror",
@@ -1953,7 +2081,7 @@
         {
           "name": "Chase Sui Wonders",
           "character": "Dawn",
-          "photo": "/xfkTa3vsB6VzQFXj7k7yWysl9C2.jpg"
+          "photo": "/fGMfx3RZIpwDLRZAFodzsl7XPL7.jpg"
         },
         {
           "name": "Sophie Wilde",
@@ -1995,10 +2123,45 @@
         "where": "World"
       },
       "trailer": null,
-      "match": 36,
+      "match": 37,
       "reasons": [
         "You like Action & Horror",
         "Themes: detective, halloween"
+      ]
+    },
+    {
+      "tmdb_id": 1716448,
+      "imdb_id": "tt43589449",
+      "title": "The Poolrooms",
+      "original_title": "The Poolrooms",
+      "tagline": "There is no end to the deep end.",
+      "overview": "A teenager trapped inside a seemingly endless aquatic labyrinth of swimming pools, towering waterslides, flooded corridors, and impossible architecture. As he ventures deeper into the surreal liminal maze and reality itself begins to unravel, a mysterious creature stalks him from beneath the water, forcing him to find a way out before he disappears forever.",
+      "poster": "/6KjDmH00cfFtWiuMwjc34dQwfSj.jpg",
+      "backdrop": "/wg9SLvfWNOPFkO4ulDWqQirpr51.jpg",
+      "runtime": null,
+      "genres": [
+        "Horror",
+        "Science Fiction"
+      ],
+      "category": "horror",
+      "directors": [
+        "Galen Christy",
+        "Sasha Yelaun"
+      ],
+      "writers": [],
+      "cast": [],
+      "countries": [
+        "US"
+      ],
+      "release": {
+        "date": "2026-12-25",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": "https://www.youtube.com/watch?v=8AFoK14RMJs",
+      "match": 36,
+      "reasons": [
+        "You like Science Fiction & Horror"
       ]
     },
     {
@@ -2078,7 +2241,7 @@
         "where": "World"
       },
       "trailer": "https://www.youtube.com/watch?v=JciwN7x6mB8",
-      "match": 34,
+      "match": 35,
       "reasons": [
         "You like Adventure & Animation",
         "Themes: magic"
@@ -2156,7 +2319,7 @@
         "where": "World"
       },
       "trailer": "https://www.youtube.com/watch?v=zHSYXDLH4io",
-      "match": 34,
+      "match": 35,
       "reasons": [
         "You like Action & Comedy",
         "Starring Ben Schwartz (Sonic the Hedgehog 4)"
@@ -2171,7 +2334,7 @@
       "overview": "A harrowing tale of devotion, damnation and the devil within.",
       "poster": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
       "backdrop": "/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
-      "runtime": 120,
+      "runtime": 121,
       "genres": [
         "Horror",
         "Drama",
@@ -2203,6 +2366,11 @@
           "photo": "/ui8e4sgZAwMPi3hzEO53jyBJF9B.jpg"
         },
         {
+          "name": "Vidal Arzoni",
+          "character": "Young Man",
+          "photo": "/dKyVt8FvccmqrMcP19aKGlnZykI.jpg"
+        },
+        {
           "name": "Bodhi Rae Breathnach",
           "character": "Girl",
           "photo": "/v4PXpYOKUQtcUCp85KAW2bIiS51.jpg"
@@ -2211,11 +2379,6 @@
           "name": "Ralph Ineson",
           "character": "Tall Hunter",
           "photo": "/sn3ONJw2pJxMHiCqPwvkaiWr5mc.jpg"
-        },
-        {
-          "name": "Vidal Arzoni",
-          "character": "Young Man",
-          "photo": "/dKyVt8FvccmqrMcP19aKGlnZykI.jpg"
         },
         {
           "name": "Ned Dennehy",
@@ -2233,7 +2396,7 @@
         "US"
       ],
       "release": {
-        "date": "2026-12-25",
+        "date": "2026-12-24",
         "type": "Release",
         "where": "World"
       },
@@ -2252,7 +2415,7 @@
       "tagline": "Fear runs deep.",
       "overview": "After the death of their father, three siblings take a boat trip to spread their dad's ashes. However, they discover they have inadvertently stumbled onto the hunting grounds of a strange pair of masked killers, and must fight for their lives on a busted motorboat.",
       "poster": "/xe9V5utoUjyb92g5eBWbro1MSKd.jpg",
-      "backdrop": "/oQyaR5wnm2SpCniS5owtA9YLayq.jpg",
+      "backdrop": "/d73IzKzDY2AFl5GnYWH6FMw71aR.jpg",
       "runtime": 93,
       "genres": [
         "Horror",
@@ -2393,85 +2556,6 @@
       ]
     },
     {
-      "tmdb_id": 1268053,
-      "imdb_id": "tt31945129",
-      "title": "Winnie-the-Pooh: Blood and Honey - The Lost Years",
-      "original_title": "Winnie-the-Pooh: Blood and Honey - The Lost Years",
-      "tagline": "Pooh and Friends are out for blood and honey",
-      "overview": "Fifteen years after Pooh, Tigger, and Rabbit are captured and turned into attractions for the sinister Woozles Circus, orphaned teenager Momo Milne begins searching for her missing mother. Following a clue linking her mother’s disappearance to the circus, Momo and her best friend Billie take jobs inside the bizarre traveling show to uncover the truth.  Behind the bright lights and carnival magic, they discover a nightmare: the circus hides monstrous half-human creatures, violent secrets, and a trail of missing victims. As Pooh and the others struggle under cruel captivity, their bloodthirsty instincts begin to resurface, turning the carnival into a slaughterhouse.  Trapped inside a deadly world of twisted fairy tales and brutal horrors, Momo must unravel the connection between her mother and the circus before she and Billie become the next victims of the Woozles’ terrifying show.",
-      "poster": "/lLoL2xtH0STFTIBvmN0PGaQILyg.jpg",
-      "backdrop": "/htMaNPQfNvtbOJf1VY0pliSHMqu.jpg",
-      "runtime": 85,
-      "genres": [
-        "Horror"
-      ],
-      "category": "horror",
-      "directors": [
-        "Scott Chambers"
-      ],
-      "writers": [
-        "A.A. Milne",
-        "Richard Stanley",
-        "Hans Christian Andersen"
-      ],
-      "cast": [
-        {
-          "name": "Josephine Blazier",
-          "character": "MoMo",
-          "photo": "/eF5Lvww6wT8a4wdq7i9Ak4gW3Th.jpg"
-        },
-        {
-          "name": "George Montague",
-          "character": "Winnie the Pooh",
-          "photo": "/zAg31yy46hUB2rjDcSHbWmbVSQi.jpg"
-        },
-        {
-          "name": "Leo Harris",
-          "character": "Oliver",
-          "photo": "/4bg57XX6Juv4VPgkFWnVkz5cW8f.jpg"
-        },
-        {
-          "name": "Roger L. Jackson",
-          "character": "Rabbit (voice)",
-          "photo": "/kDAoLRPVKgfTXRhDep0JNouhyAV.jpg"
-        },
-        {
-          "name": "Jacob Marshfield",
-          "character": "Rabbit",
-          "photo": "/UGHAL1yFxrd7KyyYNPM8NNR31b.jpg"
-        },
-        {
-          "name": "Zena Donnelly",
-          "character": "Billie",
-          "photo": "/xto2Nc6HfonsGEZUsCuKj5N7zWn.jpg"
-        },
-        {
-          "name": "Lewis Santer",
-          "character": "Tigger",
-          "photo": "/itfxF8FK4LasNtlwCAJv9a3T82D.jpg"
-        },
-        {
-          "name": "Richard Stanley",
-          "character": "Balthazar Von Woozle",
-          "photo": "/vI3tIvvqUdjC1v8uVtIaDnEDWX4.jpg"
-        }
-      ],
-      "countries": [
-        "GB"
-      ],
-      "release": {
-        "date": "2027-01-21",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": "https://www.youtube.com/watch?v=VpayIL-9kg4",
-      "match": 32,
-      "reasons": [
-        "You like Horror",
-        "Themes: mutation, sequel, revenge"
-      ]
-    },
-    {
       "tmdb_id": 1540936,
       "imdb_id": "tt38120758",
       "title": "Anything but Ghosts",
@@ -2545,10 +2629,89 @@
         "where": "World"
       },
       "trailer": null,
-      "match": 32,
+      "match": 33,
       "reasons": [
         "You like Horror & Comedy",
         "Themes: supernatural, manipulation, demon"
+      ]
+    },
+    {
+      "tmdb_id": 1268053,
+      "imdb_id": "tt31945129",
+      "title": "Winnie-the-Pooh: Blood and Honey - The Lost Years",
+      "original_title": "Winnie-the-Pooh: Blood and Honey - The Lost Years",
+      "tagline": "Pooh and Friends are out for blood and honey",
+      "overview": "Fifteen years after Pooh, Tigger, and Rabbit are captured and turned into attractions for the sinister Woozles Circus, orphaned teenager Momo Milne begins searching for her missing mother. Following a clue linking her mother’s disappearance to the circus, Momo and her best friend Billie take jobs inside the bizarre traveling show to uncover the truth.  Behind the bright lights and carnival magic, they discover a nightmare: the circus hides monstrous half-human creatures, violent secrets, and a trail of missing victims. As Pooh and the others struggle under cruel captivity, their bloodthirsty instincts begin to resurface, turning the carnival into a slaughterhouse.  Trapped inside a deadly world of twisted fairy tales and brutal horrors, Momo must unravel the connection between her mother and the circus before she and Billie become the next victims of the Woozles’ terrifying show.",
+      "poster": "/lLoL2xtH0STFTIBvmN0PGaQILyg.jpg",
+      "backdrop": "/htMaNPQfNvtbOJf1VY0pliSHMqu.jpg",
+      "runtime": 85,
+      "genres": [
+        "Horror"
+      ],
+      "category": "horror",
+      "directors": [
+        "Scott Chambers"
+      ],
+      "writers": [
+        "A.A. Milne",
+        "Richard Stanley",
+        "Hans Christian Andersen"
+      ],
+      "cast": [
+        {
+          "name": "Josephine Blazier",
+          "character": "MoMo",
+          "photo": "/eF5Lvww6wT8a4wdq7i9Ak4gW3Th.jpg"
+        },
+        {
+          "name": "George Montague",
+          "character": "Winnie the Pooh",
+          "photo": "/zAg31yy46hUB2rjDcSHbWmbVSQi.jpg"
+        },
+        {
+          "name": "Leo Harris",
+          "character": "Oliver",
+          "photo": "/4bg57XX6Juv4VPgkFWnVkz5cW8f.jpg"
+        },
+        {
+          "name": "Roger L. Jackson",
+          "character": "Rabbit (voice)",
+          "photo": "/kDAoLRPVKgfTXRhDep0JNouhyAV.jpg"
+        },
+        {
+          "name": "Jacob Marshfield",
+          "character": "Rabbit",
+          "photo": "/UGHAL1yFxrd7KyyYNPM8NNR31b.jpg"
+        },
+        {
+          "name": "Zena Donnelly",
+          "character": "Billie",
+          "photo": "/xto2Nc6HfonsGEZUsCuKj5N7zWn.jpg"
+        },
+        {
+          "name": "Lewis Santer",
+          "character": "Tigger",
+          "photo": "/itfxF8FK4LasNtlwCAJv9a3T82D.jpg"
+        },
+        {
+          "name": "Richard Stanley",
+          "character": "Balthazar Von Woozle",
+          "photo": "/vI3tIvvqUdjC1v8uVtIaDnEDWX4.jpg"
+        }
+      ],
+      "countries": [
+        "GB"
+      ],
+      "release": {
+        "date": "2027-01-21",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": "https://www.youtube.com/watch?v=VpayIL-9kg4",
+      "match": 33,
+      "reasons": [
+        "You like Horror",
+        "Themes: mutation, sequel, revenge"
       ]
     },
     {
@@ -2625,7 +2788,7 @@
         "where": "World"
       },
       "trailer": "https://www.youtube.com/watch?v=vX5AkAPxO8k",
-      "match": 30,
+      "match": 31,
       "reasons": [
         "You like Science Fiction & Horror"
       ]
@@ -2749,7 +2912,7 @@
         },
         {
           "name": "Enrico Casarosa",
-          "character": "Saverio (voice)",
+          "character": "Saverio Piccionini (voice)",
           "photo": "/1Y5cbZQN7fEZcCNCHUANPNfdVQK.jpg"
         },
         {
@@ -2791,6 +2954,84 @@
       "reasons": [
         "You like Animation & Comedy",
         "Themes: friendship, 3d animation"
+      ]
+    },
+    {
+      "tmdb_id": 1378760,
+      "imdb_id": "tt34346117",
+      "title": "Painter",
+      "original_title": "Painter",
+      "tagline": "Family fights together.",
+      "overview": "Painter, a young woman raised in the unforgiving hills of Appalachia, was molded by her adoptive father Henry into a survivor—tough, cunning, and relentless. When he's kidnapped, she's pulled into a high-stakes world of international espionage, where the clock is ticking and saving him will take every ruthless skill she has ever learned.",
+      "poster": "/l9bdGXAu3DYvGoFPV7jcgyu5Z78.jpg",
+      "backdrop": "/waxNRahsgtEgwHlyEKlMlQgNUaU.jpg",
+      "runtime": null,
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "category": "general",
+      "directors": [
+        "Garrett Warren"
+      ],
+      "writers": [
+        "Derek Kolstad"
+      ],
+      "cast": [
+        {
+          "name": "Amber Midthunder",
+          "character": "Painter",
+          "photo": "/f8VWGyaIS38NkDIzQ2hapXKt0N5.jpg"
+        },
+        {
+          "name": "Walton Goggins",
+          "character": "Henry",
+          "photo": "/5lcVMJbWrNDFiWa1WxK4oR8zwev.jpg"
+        },
+        {
+          "name": "Claes Bang",
+          "character": "",
+          "photo": "/w6kux5RIVfaGwHTb3yiDbaNHBPh.jpg"
+        },
+        {
+          "name": "Florian Munteanu",
+          "character": "",
+          "photo": "/lE26A169mjuwW5x0zx2wW9Q9o2w.jpg"
+        },
+        {
+          "name": "Daniel Bernhardt",
+          "character": "",
+          "photo": "/3BLz32inDr1jznU6pKQmh20zfhK.jpg"
+        },
+        {
+          "name": "Ving Rhames",
+          "character": "",
+          "photo": "/tOVDvu1EQP78AwaUw6uh1wN818E.jpg"
+        },
+        {
+          "name": "Matthew Needham",
+          "character": "",
+          "photo": "/sZHT2xFtnBawU3DoaWZACSv15gX.jpg"
+        },
+        {
+          "name": "Joshua Orpin",
+          "character": "",
+          "photo": "/bTrkIvIuacHyfWT9FzGvFFw0aCt.jpg"
+        }
+      ],
+      "countries": [
+        "US"
+      ],
+      "release": {
+        "date": "2027-01-15",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": "https://www.youtube.com/watch?v=Dp2OqbNz9yQ",
+      "match": 28,
+      "reasons": [
+        "You like Action & Thriller",
+        "Themes: rescue mission"
       ]
     },
     {
@@ -2868,248 +3109,10 @@
         "where": "World"
       },
       "trailer": null,
-      "match": 27,
+      "match": 28,
       "reasons": [
         "You like Animation & Mystery",
         "Themes: detective, based on manga, anime"
-      ]
-    },
-    {
-      "tmdb_id": 1514328,
-      "imdb_id": "tt37599264",
-      "title": "Wishful Thinking",
-      "original_title": "Wishful Thinking",
-      "tagline": "",
-      "overview": "Julia, an ambitious game designer, and Charlie, a struggling musician, are at a loss for how to repair their volatile relationship. After attending a couples-therapy seminar run by mysterious twin healers, they find that the ups-and-downs of their relationship have supernatural effects on the world around them. With earthquakes, the stock market, and entire nations at risk, Charlie and Julia must confront whether their passionate love can survive amidst so much chaos.",
-      "poster": "/36vsIO0FkNNm9CfzDQargqWjktC.jpg",
-      "backdrop": "/4nQzqQ9MSfP7PKOQHViMfZn6HOP.jpg",
-      "runtime": 105,
-      "genres": [
-        "Romance",
-        "Comedy",
-        "Science Fiction"
-      ],
-      "category": "general",
-      "directors": [
-        "Graham Parkes"
-      ],
-      "writers": [
-        "Graham Parkes"
-      ],
-      "cast": [
-        {
-          "name": "Maya Hawke",
-          "character": "Julia",
-          "photo": "/7oihORN6wlSC9qKULcpVq7Kqv1l.jpg"
-        },
-        {
-          "name": "Lewis Pullman",
-          "character": "Charlie",
-          "photo": "/47aEHJ8sgisX0dbczkZ4KztDBsz.jpg"
-        },
-        {
-          "name": "Amita Rao",
-          "character": "Ella",
-          "photo": "/qvU3TbxHqhi26hogT7r4QnyYSn8.jpg"
-        },
-        {
-          "name": "Eric Rahill",
-          "character": "Milo",
-          "photo": "/zJGmDvV5avrr9cta8wkdkU7irRu.jpg"
-        },
-        {
-          "name": "Sophie Lachman",
-          "character": "Gracie",
-          "photo": "/t7v2qJZLPXRqlq5vqRM2NvJa2UE.jpg"
-        },
-        {
-          "name": "Randall Park",
-          "character": "Bobby",
-          "photo": "/u1QpbjVIKegk79DJG9HFmg9Ljv4.jpg"
-        },
-        {
-          "name": "Kerri Kenney",
-          "character": "Charlie’s Mom",
-          "photo": "/xamVMZJDIcEuclUNO1E5dVala9e.jpg"
-        },
-        {
-          "name": "Dileep Rao",
-          "character": "",
-          "photo": "/jRNn8SZqFXuI5wOOlHwYsWh0hXs.jpg"
-        }
-      ],
-      "countries": [
-        "US"
-      ],
-      "release": {
-        "date": "2027-02-12",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": null,
-      "match": 26,
-      "reasons": [
-        "You like Science Fiction & Comedy"
-      ]
-    },
-    {
-      "tmdb_id": 1397972,
-      "imdb_id": "tt34900169",
-      "title": "Panic Carefully",
-      "original_title": "Panic Carefully",
-      "tagline": "You've been warned.",
-      "overview": "The world population is being threatened by a mysterious masked cyberterrorist who demands to have the system cleansed from being used by the people who never seem to help the helpless.",
-      "poster": "/lDUakE6o8tIjWfuu7QkqGGZNBi4.jpg",
-      "backdrop": "/6a0iDH5kuGyY6LtpFdotiWzChnf.jpg",
-      "runtime": null,
-      "genres": [
-        "Crime",
-        "Thriller"
-      ],
-      "category": "general",
-      "directors": [
-        "Sam Esmail"
-      ],
-      "writers": [
-        "Sam Esmail"
-      ],
-      "cast": [
-        {
-          "name": "Julia Roberts",
-          "character": "Noah",
-          "photo": "/fQacAdIa1WUNChQ6FgEko13eqOA.jpg"
-        },
-        {
-          "name": "Brian Tyree Henry",
-          "character": "",
-          "photo": "/2MsJh0bpyzwvOUnXOltHp3j85Pb.jpg"
-        },
-        {
-          "name": "Elizabeth Olsen",
-          "character": "Georgia",
-          "photo": "/vXz0E5lQKZS1RnlmcHSGbdR0CzG.jpg"
-        },
-        {
-          "name": "Eddie Redmayne",
-          "character": "Dev",
-          "photo": "/fSvG7qzoBBnJUmgtIuMgrK3EQPN.jpg"
-        },
-        {
-          "name": "Ben Chaplin",
-          "character": "",
-          "photo": "/oJc9gA7cRvRg1v4tgeAmpkaqFxO.jpg"
-        },
-        {
-          "name": "Aidan Gillen",
-          "character": "",
-          "photo": "/fWWRgyJEGjOPcx43CaFiUCWMBLo.jpg"
-        },
-        {
-          "name": "Joe Alwyn",
-          "character": "",
-          "photo": "/jAdaAeaDVYWlU8I5X5p5DuUI8Ii.jpg"
-        },
-        {
-          "name": "Domhnall Gleeson",
-          "character": "",
-          "photo": "/a63BgOBKzJ9XPaLFyu7u5Ge3REG.jpg"
-        }
-      ],
-      "countries": [
-        "US"
-      ],
-      "release": {
-        "date": "2027-04-08",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": "https://www.youtube.com/watch?v=sjLK-uc_axg",
-      "match": 26,
-      "reasons": [
-        "You like Thriller & Crime",
-        "Starring Brian Tyree Henry (Spider-Man: Beyond the Spider-Verse)",
-        "Themes: masked vigilante"
-      ]
-    },
-    {
-      "tmdb_id": 1492198,
-      "imdb_id": "tt37171180",
-      "title": "Artificial",
-      "original_title": "Artificial",
-      "tagline": "Save. Delete.",
-      "overview": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later.",
-      "poster": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
-      "backdrop": "/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
-      "runtime": 141,
-      "genres": [
-        "History",
-        "Drama",
-        "Comedy"
-      ],
-      "category": "general",
-      "directors": [
-        "Luca Guadagnino"
-      ],
-      "writers": [
-        "Simon Rich"
-      ],
-      "cast": [
-        {
-          "name": "Andrew Garfield",
-          "character": "Sam Altman",
-          "photo": "/beO5YvbTjrr5yy8hW26KVDMSr35.jpg"
-        },
-        {
-          "name": "Yura Borisov",
-          "character": "Ilya Sutskever",
-          "photo": "/zLcD2UmXJG6m3qOQhNZs13SQRIp.jpg"
-        },
-        {
-          "name": "Jason Schwartzman",
-          "character": "Zeke",
-          "photo": "/gCjMdmW1DiPAClHVl4zHEIffIsE.jpg"
-        },
-        {
-          "name": "Cooper Koch",
-          "character": "Patrick",
-          "photo": "/vqSQfHQEUMad8ZkU4GtNXHdFip2.jpg"
-        },
-        {
-          "name": "Cooper Hoffman",
-          "character": "Greg Brockman",
-          "photo": "/yvrh3ayw2BJa1tJb3R6RzPVHPX1.jpg"
-        },
-        {
-          "name": "Monica Barbaro",
-          "character": "Mira Murati",
-          "photo": "/yLhKN6jFrL8LOzXCUxolYMzFe86.jpg"
-        },
-        {
-          "name": "Billie Lourd",
-          "character": "Helen Toner",
-          "photo": "/1u8bZL6ZXu5iDbPO3Z0Spetyt34.jpg"
-        },
-        {
-          "name": "Zosia Mamet",
-          "character": "Tasha McCauley",
-          "photo": "/8G4n5CMVhzKfYworKrc9Pd2QjHm.jpg"
-        }
-      ],
-      "countries": [
-        "IT",
-        "GB",
-        "US"
-      ],
-      "release": {
-        "date": "2026-12-25",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": "https://www.youtube.com/watch?v=kHU6xA3l_Fw",
-      "match": 26,
-      "reasons": [
-        "You like Comedy & Drama",
-        "Themes: silicon valley, based on true story, aftercreditsstinger"
       ]
     }
   ]
