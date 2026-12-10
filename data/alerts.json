@@ -1,6 +1,13 @@
 {
   "alerts": [
     {
+      "kind": "home",
+      "text": "🇨🇭 \"Dune: Part Two\" new in CH: Amazon Prime Video (stream)",
+      "link": "https://www.themoviedb.org/movie/693134-dune-part-two/watch?locale=CH",
+      "imdb_id": "tt15239678",
+      "date": "2026-12-10T19:39:38.553Z"
+    },
+    {
       "kind": "first-anywhere",
       "text": "🎬 \"Wildwood\" is now legally available in 3 countries (GB, GG, IE)",
       "imdb_id": "tt2056785",
