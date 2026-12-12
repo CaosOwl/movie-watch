@@ -1,6 +1,6 @@
 {
   "home_country": "CH",
-  "generated": "2026-12-11T20:49:56.971Z",
+  "generated": "2026-12-12T19:38:11.189Z",
   "movies": [
     {
       "tmdb_id": 1417668,
@@ -687,7 +687,7 @@
         },
         {
           "name": "Josh Gad",
-          "character": "Barf",
+          "character": "Spew",
           "photo": "/17iKlfWZBDTAucqjkhRKHr9xjIz.jpg"
         },
         {
@@ -720,7 +720,7 @@
         "where": "World"
       },
       "trailer": "https://www.youtube.com/watch?v=ykEF7XkoZUY",
-      "match": 53,
+      "match": 52,
       "reasons": [
         "You like Science Fiction & Adventure",
         "Themes: satire, sequel"
@@ -733,8 +733,8 @@
       "original_title": "Batman: Knightfall Part 2: Knightquest",
       "tagline": "",
       "overview": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
-      "poster": "/nIc9dGVJAYtG3zMoHz8pWHmFC8B.jpg",
-      "backdrop": "/2Jcw1LQCReeSLB1TRodHqs2a0Cv.jpg",
+      "poster": "/fCzWH8gImd5oAmT5d89fPw66IsA.jpg",
+      "backdrop": "/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
       "runtime": 76,
       "genres": [
         "Animation",
@@ -879,8 +879,8 @@
       "title": "FING!",
       "original_title": "FING!",
       "tagline": "",
-      "overview": "Myrtle's parents will do anything to make her happy, even track down a strange creature in a remote jungle. But when a greedy wildlife park owner takes the rare Fing, the family must pull off a daring rescue to save their magical friend.",
-      "poster": "/4YB91INfnD8Nu7OPDD7f9T0hd7u.jpg",
+      "overview": "Myrtle Meek loves a challenge, and nothing captures her imagination like the mysterious Fing. Determined to prove the creature exists, she convinces her parents to help track one down. Their search leads to a rare jungle discovery that soon becomes the most unexpected member of the family. But when the Fing attracts the attention of a scheming wildlife park owner, Myrtle’s curiosity turns into a rescue mission, and she discovers what she is really willing to fight for.",
+      "poster": "/elU9AqbqBnMFv3wbvBbJkQnUGWC.jpg",
       "backdrop": "/k1cwtvXOfzqcARtFSNKIS5L7EUh.jpg",
       "runtime": 97,
       "genres": [
@@ -1031,6 +1031,87 @@
       ]
     },
     {
+      "tmdb_id": 1458319,
+      "imdb_id": "tt36416299",
+      "title": "How to Train Your Dragon 2",
+      "original_title": "How to Train Your Dragon 2",
+      "tagline": "New worlds, new dragons.",
+      "overview": "Two years after Hiccup, Toothless, Astrid, and their friends united Vikings and dragons, harmony reigns on the island of Berk. Chief Stoick the Vast is now beginning to prepare Hiccup to lead, even if Hiccup himself isn’t quite sure about that plan. He would much rather be traveling the wider world with Toothless, helping to resolve human-dragon conflicts beyond Berk, and that goal will lead him to a life-changing discovery. However, a new threat is brewing. A vengeful warlord, who harbors a simmering rage toward Hiccup’s family, is building an army powerful enough to destroy the peace that Hiccup and his friends fought to create. Now, all of Berk must bring together everything they know about dragons and justice to protect the people, and dragons, they most love.",
+      "poster": "/cCWu39xB8P5SFRCaCxgkzmxy9jE.jpg",
+      "backdrop": "/aEk9boVHUed1tnewX2LL2TRXI01.jpg",
+      "runtime": null,
+      "genres": [
+        "Fantasy",
+        "Family",
+        "Action",
+        "Adventure"
+      ],
+      "category": "general",
+      "directors": [
+        "Dean DeBlois"
+      ],
+      "writers": [
+        "Cressida Cowell",
+        "Dean DeBlois"
+      ],
+      "cast": [
+        {
+          "name": "Mason Thames",
+          "character": "Hiccup",
+          "photo": "/SfoR8rDtlacuxAHa3mRUfHChEf.jpg"
+        },
+        {
+          "name": "Nico Parker",
+          "character": "Astrid",
+          "photo": "/gt0NJClVSCPCEfcPgcLj3f85uLa.jpg"
+        },
+        {
+          "name": "Cate Blanchett",
+          "character": "Valka",
+          "photo": "/vUuEHiAR0eD3XEJhg2DWIjymUAA.jpg"
+        },
+        {
+          "name": "Gerard Butler",
+          "character": "Stoick",
+          "photo": "/i54XoxYieuff2w6MwyfwVUBvmR0.jpg"
+        },
+        {
+          "name": "Ólafur Darri Ólafsson",
+          "character": "Drago",
+          "photo": "/5ZlxkgsiKh9d4fWzR23sDf8d3HO.jpg"
+        },
+        {
+          "name": "Nick Frost",
+          "character": "Gobber",
+          "photo": "/2CHS4t6miNGLgMQAjhFqb4fFuKS.jpg"
+        },
+        {
+          "name": "Phil Dunster",
+          "character": "Eret",
+          "photo": "/mKPBzvglLwMoL2LwShO8eHYGgjo.jpg"
+        },
+        {
+          "name": "Julian Dennison",
+          "character": "Fishlegs",
+          "photo": "/zSFwaT2osi7D2G0vFetub4yCDwi.jpg"
+        }
+      ],
+      "countries": [
+        "US"
+      ],
+      "release": {
+        "date": "2027-06-09",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": "https://www.youtube.com/watch?v=M34P44nuRRc",
+      "match": 47,
+      "reasons": [
+        "You like Adventure & Action",
+        "Themes: sequel, battle"
+      ]
+    },
+    {
       "tmdb_id": 1300926,
       "imdb_id": "tt32557122",
       "title": "The Angry Birds Movie 3",
@@ -1115,87 +1196,6 @@
       "reasons": [
         "You like Adventure & Animation",
         "Themes: spider, sequel, family"
-      ]
-    },
-    {
-      "tmdb_id": 1458319,
-      "imdb_id": "tt36416299",
-      "title": "How to Train Your Dragon 2",
-      "original_title": "How to Train Your Dragon 2",
-      "tagline": "New worlds, new dragons.",
-      "overview": "Two years after Hiccup, Toothless, Astrid, and their friends united Vikings and dragons, harmony reigns on the island of Berk. Chief Stoick the Vast is now beginning to prepare Hiccup to lead, even if Hiccup himself isn’t quite sure about that plan. He would much rather be traveling the wider world with Toothless, helping to resolve human-dragon conflicts beyond Berk, and that goal will lead him to a life-changing discovery. However, a new threat is brewing. A vengeful warlord, who harbors a simmering rage toward Hiccup’s family, is building an army powerful enough to destroy the peace that Hiccup and his friends fought to create. Now, all of Berk must bring together everything they know about dragons and justice to protect the people, and dragons, they most love.",
-      "poster": "/cCWu39xB8P5SFRCaCxgkzmxy9jE.jpg",
-      "backdrop": "/aEk9boVHUed1tnewX2LL2TRXI01.jpg",
-      "runtime": null,
-      "genres": [
-        "Fantasy",
-        "Family",
-        "Action",
-        "Adventure"
-      ],
-      "category": "general",
-      "directors": [
-        "Dean DeBlois"
-      ],
-      "writers": [
-        "Cressida Cowell",
-        "Dean DeBlois"
-      ],
-      "cast": [
-        {
-          "name": "Mason Thames",
-          "character": "Hiccup",
-          "photo": "/SfoR8rDtlacuxAHa3mRUfHChEf.jpg"
-        },
-        {
-          "name": "Nico Parker",
-          "character": "Astrid",
-          "photo": "/gt0NJClVSCPCEfcPgcLj3f85uLa.jpg"
-        },
-        {
-          "name": "Cate Blanchett",
-          "character": "Valka",
-          "photo": "/vUuEHiAR0eD3XEJhg2DWIjymUAA.jpg"
-        },
-        {
-          "name": "Gerard Butler",
-          "character": "Stoick",
-          "photo": "/i54XoxYieuff2w6MwyfwVUBvmR0.jpg"
-        },
-        {
-          "name": "Ólafur Darri Ólafsson",
-          "character": "Drago",
-          "photo": "/5ZlxkgsiKh9d4fWzR23sDf8d3HO.jpg"
-        },
-        {
-          "name": "Nick Frost",
-          "character": "Gobber",
-          "photo": "/2CHS4t6miNGLgMQAjhFqb4fFuKS.jpg"
-        },
-        {
-          "name": "Phil Dunster",
-          "character": "Eret",
-          "photo": "/mKPBzvglLwMoL2LwShO8eHYGgjo.jpg"
-        },
-        {
-          "name": "Julian Dennison",
-          "character": "Fishlegs",
-          "photo": "/zSFwaT2osi7D2G0vFetub4yCDwi.jpg"
-        }
-      ],
-      "countries": [
-        "US"
-      ],
-      "release": {
-        "date": "2027-06-09",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": "https://www.youtube.com/watch?v=M34P44nuRRc",
-      "match": 46,
-      "reasons": [
-        "You like Adventure & Action",
-        "Themes: sequel, battle"
       ]
     },
     {
@@ -1747,8 +1747,8 @@
       ],
       "category": "general",
       "directors": [
-        "Alex Huston Fischer",
-        "Eleanor Wilson"
+        "Eleanor Wilson",
+        "Alex Huston Fischer"
       ],
       "writers": [
         "Ursula Wills-Jones",
@@ -1966,7 +1966,7 @@
         "where": "World"
       },
       "trailer": null,
-      "match": 39,
+      "match": 38,
       "reasons": [
         "You like Science Fiction & Horror",
         "Themes: sequel"
@@ -2301,7 +2301,7 @@
       "overview": "A harrowing tale of devotion, damnation and the devil within.",
       "poster": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
       "backdrop": "/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
-      "runtime": 121,
+      "runtime": null,
       "genres": [
         "Horror"
       ],
@@ -2369,6 +2369,155 @@
       "reasons": [
         "You like Horror",
         "Themes: monster, creature, body horror"
+      ]
+    },
+    {
+      "tmdb_id": 920167,
+      "imdb_id": "tt31970593",
+      "title": "Witch on the Holy Night",
+      "original_title": "魔法使いの夜",
+      "tagline": "",
+      "overview": "Aoko Aozaki, an ordinary high school girl, is actually a Magician who lives in the modern world...though she is still only an apprentice. As she spends her days living alongside her housemate, Alice Kuonji, striving to become a full-fledged Magician...she meets a boy, beginning of one young girl's story — the tale of a Witch.",
+      "poster": "/iJtcWNvcTPgfzJP1k0U7fbQ1HDZ.jpg",
+      "backdrop": "/eTs5EnaQtnMDfwawMFDoVZLs7Fp.jpg",
+      "runtime": null,
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Drama"
+      ],
+      "category": "animation",
+      "directors": [
+        "Hikaru Kondou",
+        "Masaru Takeuchi"
+      ],
+      "writers": [
+        "Kinoko Nasu"
+      ],
+      "cast": [
+        {
+          "name": "Haruka Tomatsu",
+          "character": "Aoko Aozaki (voice)",
+          "photo": "/geVvuA2zMGE5xzfc20aDelJSelu.jpg"
+        },
+        {
+          "name": "Kana Hanazawa",
+          "character": "Alice Kuonji (voice)",
+          "photo": "/mXdG6dBVQPJE7c1bnN72DHigP6F.jpg"
+        },
+        {
+          "name": "Yusuke Kobayashi",
+          "character": "Sojuro Shizuki (voice)",
+          "photo": "/y4ukKDSobZJNuB4H3k89hkrKCDC.jpg"
+        },
+        {
+          "name": "Shohei Kajikawa",
+          "character": "Housuke Kinomi (voice)",
+          "photo": "/yZccGkTo1lgdnDzBAH94B3i6ig5.jpg"
+        },
+        {
+          "name": "Chika Anzai",
+          "character": "Kojika Kumari (voice)",
+          "photo": "/lk3Az9O67qrXR69rctwDDHWqi9d.jpg"
+        },
+        {
+          "name": "Toshinari Fukamachi",
+          "character": "Tobimaru Tsukiji (voice)",
+          "photo": "/o7BCrhWApisvlVSsb9JAVVCNW5M.jpg"
+        }
+      ],
+      "countries": [
+        "JP"
+      ],
+      "release": {
+        "date": "2027-01-26",
+        "type": "Cinema",
+        "where": "CH"
+      },
+      "trailer": "https://www.youtube.com/watch?v=r0YiGg2e15Q",
+      "match": 33,
+      "reasons": [
+        "You like Animation & Fantasy",
+        "Themes: witch, magic, supernatural"
+      ]
+    },
+    {
+      "tmdb_id": 1268053,
+      "imdb_id": "tt31945129",
+      "title": "Winnie-the-Pooh: Blood and Honey - The Lost Years",
+      "original_title": "Winnie-the-Pooh: Blood and Honey - The Lost Years",
+      "tagline": "Pooh and Friends are out for blood and honey",
+      "overview": "Fifteen years after Pooh, Tigger, and Rabbit are captured and turned into attractions for the sinister Woozles Circus, orphaned teenager Momo Milne begins searching for her missing mother. Following a clue linking her mother’s disappearance to the circus, Momo and her best friend Billie take jobs inside the bizarre traveling show to uncover the truth.  Behind the bright lights and carnival magic, they discover a nightmare: the circus hides monstrous half-human creatures, violent secrets, and a trail of missing victims. As Pooh and the others struggle under cruel captivity, their bloodthirsty instincts begin to resurface, turning the carnival into a slaughterhouse.  Trapped inside a deadly world of twisted fairy tales and brutal horrors, Momo must unravel the connection between her mother and the circus before she and Billie become the next victims of the Woozles’ terrifying show.",
+      "poster": "/fW9cXD3KfVHhwgp6ilViKefGn3n.jpg",
+      "backdrop": "/htMaNPQfNvtbOJf1VY0pliSHMqu.jpg",
+      "runtime": 85,
+      "genres": [
+        "Horror"
+      ],
+      "category": "horror",
+      "directors": [
+        "Scott Chambers"
+      ],
+      "writers": [
+        "A.A. Milne",
+        "Richard Stanley",
+        "Hans Christian Andersen"
+      ],
+      "cast": [
+        {
+          "name": "Josephine Blazier",
+          "character": "MoMo",
+          "photo": "/eF5Lvww6wT8a4wdq7i9Ak4gW3Th.jpg"
+        },
+        {
+          "name": "George Montague",
+          "character": "Winnie the Pooh",
+          "photo": "/zAg31yy46hUB2rjDcSHbWmbVSQi.jpg"
+        },
+        {
+          "name": "Leo Harris",
+          "character": "Oliver",
+          "photo": "/4bg57XX6Juv4VPgkFWnVkz5cW8f.jpg"
+        },
+        {
+          "name": "Roger L. Jackson",
+          "character": "Rabbit (voice)",
+          "photo": "/kDAoLRPVKgfTXRhDep0JNouhyAV.jpg"
+        },
+        {
+          "name": "Jacob Marshfield",
+          "character": "Rabbit",
+          "photo": "/UGHAL1yFxrd7KyyYNPM8NNR31b.jpg"
+        },
+        {
+          "name": "Zena Donnelly",
+          "character": "Billie",
+          "photo": "/xto2Nc6HfonsGEZUsCuKj5N7zWn.jpg"
+        },
+        {
+          "name": "Lewis Santer",
+          "character": "Tigger",
+          "photo": "/itfxF8FK4LasNtlwCAJv9a3T82D.jpg"
+        },
+        {
+          "name": "Richard Stanley",
+          "character": "Balthazar Von Woozle",
+          "photo": "/vI3tIvvqUdjC1v8uVtIaDnEDWX4.jpg"
+        }
+      ],
+      "countries": [
+        "GB"
+      ],
+      "release": {
+        "date": "2027-01-21",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": "https://www.youtube.com/watch?v=VpayIL-9kg4",
+      "match": 33,
+      "reasons": [
+        "You like Horror",
+        "Themes: mutation, sequel, revenge"
       ]
     },
     {
@@ -2447,155 +2596,6 @@
       "reasons": [
         "You like Horror & Thriller",
         "Themes: survival, family, survival horror"
-      ]
-    },
-    {
-      "tmdb_id": 920167,
-      "imdb_id": "tt31970593",
-      "title": "Witch on the Holy Night",
-      "original_title": "魔法使いの夜",
-      "tagline": "",
-      "overview": "Aoko Aozaki, an ordinary high school girl, is actually a Magician who lives in the modern world...though she is still only an apprentice. As she spends her days living alongside her housemate, Alice Kuonji, striving to become a full-fledged Magician...she meets a boy, beginning of one young girl's story — the tale of a Witch.",
-      "poster": "/iJtcWNvcTPgfzJP1k0U7fbQ1HDZ.jpg",
-      "backdrop": "/eTs5EnaQtnMDfwawMFDoVZLs7Fp.jpg",
-      "runtime": null,
-      "genres": [
-        "Animation",
-        "Fantasy",
-        "Drama"
-      ],
-      "category": "animation",
-      "directors": [
-        "Hikaru Kondou",
-        "Masaru Takeuchi"
-      ],
-      "writers": [
-        "Kinoko Nasu"
-      ],
-      "cast": [
-        {
-          "name": "Haruka Tomatsu",
-          "character": "Aoko Aozaki (voice)",
-          "photo": "/geVvuA2zMGE5xzfc20aDelJSelu.jpg"
-        },
-        {
-          "name": "Kana Hanazawa",
-          "character": "Alice Kuonji (voice)",
-          "photo": "/mXdG6dBVQPJE7c1bnN72DHigP6F.jpg"
-        },
-        {
-          "name": "Yusuke Kobayashi",
-          "character": "Sojuro Shizuki (voice)",
-          "photo": "/y4ukKDSobZJNuB4H3k89hkrKCDC.jpg"
-        },
-        {
-          "name": "Shohei Kajikawa",
-          "character": "Housuke Kinomi (voice)",
-          "photo": "/yZccGkTo1lgdnDzBAH94B3i6ig5.jpg"
-        },
-        {
-          "name": "Chika Anzai",
-          "character": "Kojika Kumari (voice)",
-          "photo": "/lk3Az9O67qrXR69rctwDDHWqi9d.jpg"
-        },
-        {
-          "name": "Toshinari Fukamachi",
-          "character": "Tobimaru Tsukiji (voice)",
-          "photo": "/o7BCrhWApisvlVSsb9JAVVCNW5M.jpg"
-        }
-      ],
-      "countries": [
-        "JP"
-      ],
-      "release": {
-        "date": "2027-01-26",
-        "type": "Cinema",
-        "where": "CH"
-      },
-      "trailer": "https://www.youtube.com/watch?v=bkvGGVHT08M",
-      "match": 33,
-      "reasons": [
-        "You like Animation & Fantasy",
-        "Themes: witch, magic, supernatural"
-      ]
-    },
-    {
-      "tmdb_id": 1268053,
-      "imdb_id": "tt31945129",
-      "title": "Winnie-the-Pooh: Blood and Honey - The Lost Years",
-      "original_title": "Winnie-the-Pooh: Blood and Honey - The Lost Years",
-      "tagline": "Pooh and Friends are out for blood and honey",
-      "overview": "Fifteen years after Pooh, Tigger, and Rabbit are captured and turned into attractions for the sinister Woozles Circus, orphaned teenager Momo Milne begins searching for her missing mother. Following a clue linking her mother’s disappearance to the circus, Momo and her best friend Billie take jobs inside the bizarre traveling show to uncover the truth.  Behind the bright lights and carnival magic, they discover a nightmare: the circus hides monstrous half-human creatures, violent secrets, and a trail of missing victims. As Pooh and the others struggle under cruel captivity, their bloodthirsty instincts begin to resurface, turning the carnival into a slaughterhouse.  Trapped inside a deadly world of twisted fairy tales and brutal horrors, Momo must unravel the connection between her mother and the circus before she and Billie become the next victims of the Woozles’ terrifying show.",
-      "poster": "/lLoL2xtH0STFTIBvmN0PGaQILyg.jpg",
-      "backdrop": "/htMaNPQfNvtbOJf1VY0pliSHMqu.jpg",
-      "runtime": 85,
-      "genres": [
-        "Horror"
-      ],
-      "category": "horror",
-      "directors": [
-        "Scott Chambers"
-      ],
-      "writers": [
-        "A.A. Milne",
-        "Richard Stanley",
-        "Hans Christian Andersen"
-      ],
-      "cast": [
-        {
-          "name": "Josephine Blazier",
-          "character": "MoMo",
-          "photo": "/eF5Lvww6wT8a4wdq7i9Ak4gW3Th.jpg"
-        },
-        {
-          "name": "George Montague",
-          "character": "Winnie the Pooh",
-          "photo": "/zAg31yy46hUB2rjDcSHbWmbVSQi.jpg"
-        },
-        {
-          "name": "Leo Harris",
-          "character": "Oliver",
-          "photo": "/4bg57XX6Juv4VPgkFWnVkz5cW8f.jpg"
-        },
-        {
-          "name": "Roger L. Jackson",
-          "character": "Rabbit (voice)",
-          "photo": "/kDAoLRPVKgfTXRhDep0JNouhyAV.jpg"
-        },
-        {
-          "name": "Jacob Marshfield",
-          "character": "Rabbit",
-          "photo": "/UGHAL1yFxrd7KyyYNPM8NNR31b.jpg"
-        },
-        {
-          "name": "Zena Donnelly",
-          "character": "Billie",
-          "photo": "/xto2Nc6HfonsGEZUsCuKj5N7zWn.jpg"
-        },
-        {
-          "name": "Lewis Santer",
-          "character": "Tigger",
-          "photo": "/itfxF8FK4LasNtlwCAJv9a3T82D.jpg"
-        },
-        {
-          "name": "Richard Stanley",
-          "character": "Balthazar Von Woozle",
-          "photo": "/vI3tIvvqUdjC1v8uVtIaDnEDWX4.jpg"
-        }
-      ],
-      "countries": [
-        "GB"
-      ],
-      "release": {
-        "date": "2027-01-21",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": "https://www.youtube.com/watch?v=VpayIL-9kg4",
-      "match": 33,
-      "reasons": [
-        "You like Horror",
-        "Themes: mutation, sequel, revenge"
       ]
     },
     {
@@ -2682,7 +2682,7 @@
       "original_title": "Slayground",
       "tagline": "Run like hell.",
       "overview": "Scare-actor \"Metal Mike\" Graves wakes up in a haunted attraction surrounded by the dead bodies of his co-workers with no memory of how they got there. As a state-wide manhunt closes in, he races to uncover the truth — even if the trail leads straight back to himself.",
-      "poster": "/3m58Hksk2R4MXdGeT0GxDZWG94V.jpg",
+      "poster": "/tddu1x7RGU4GVWCsnGIeo7UHYL.jpg",
       "backdrop": "/lE9pX6hPaiwsKgomIHn4gFU150o.jpg",
       "runtime": 130,
       "genres": [
