@@ -1,6 +1,6 @@
 {
   "home_country": "CH",
-  "generated": "2026-12-13T19:02:54.444Z",
+  "generated": "2026-12-14T20:50:11.167Z",
   "movies": [
     {
       "tmdb_id": 1417668,
@@ -237,96 +237,11 @@
         "where": "World"
       },
       "trailer": "https://www.youtube.com/watch?v=a20LtkPALYM",
-      "match": 62,
+      "match": 61,
       "reasons": [
         "You like Adventure & Action",
         "Starring Idris Elba (Sonic the Hedgehog 4)",
         "Themes: based on novel or book, magic, based on young adult novel"
-      ]
-    },
-    {
-      "tmdb_id": 421892,
-      "imdb_id": "tt6113186",
-      "title": "Shrek 5",
-      "original_title": "Shrek 5",
-      "tagline": "The All-Star returns.",
-      "overview": "Shrek, Donkey and Fiona team up for another whirlwind, big-city adventure—this time, along with Fiona and their sons Fergus and Farkle, they travel to the magical city of Further, Further Away to rescue Felicia, who has left the swamp to learn magic.",
-      "poster": "/8XwmMjwiQ91Rm0eU4AcxyFA3XUZ.jpg",
-      "backdrop": "/wHbZr627WHFPMpfskRwX6NBgjxv.jpg",
-      "runtime": null,
-      "genres": [
-        "Comedy",
-        "Animation",
-        "Fantasy",
-        "Adventure",
-        "Family"
-      ],
-      "category": "animation",
-      "directors": [
-        "Walt Dohrn",
-        "Conrad Vernon"
-      ],
-      "writers": [
-        "Michael McCullers",
-        "William Steig",
-        "Chris Meledandri"
-      ],
-      "cast": [
-        {
-          "name": "Mike Myers",
-          "character": "Shrek (voice)",
-          "photo": "/gjfDl52Kk02MPgUYFjs9bOy33OY.jpg"
-        },
-        {
-          "name": "Eddie Murphy",
-          "character": "Donkey (voice)",
-          "photo": "/qgjMfefsKwSYsyCaIX46uyOXIpy.jpg"
-        },
-        {
-          "name": "Cameron Diaz",
-          "character": "Princess Fiona (voice)",
-          "photo": "/tIWUyvmJayu8gtbrzCWC0L3H8kH.jpg"
-        },
-        {
-          "name": "Marcello Hernández",
-          "character": "Fergus (voice)",
-          "photo": "/1HwInMPGpJ9Ne2eHe1Zirk6IDSN.jpg"
-        },
-        {
-          "name": "Skyler Gisondo",
-          "character": "Farkle (voice)",
-          "photo": "/vyalCuJUUP7Ht1vMWZQzhOrscXV.jpg"
-        },
-        {
-          "name": "Zendaya",
-          "character": "Felicia (voice)",
-          "photo": "/cc5gOrkI2vO1sAWynTjCJ1S9qIn.jpg"
-        },
-        {
-          "name": "Conrad Vernon",
-          "character": "Gingy (voice)",
-          "photo": "/2fhutx4eTBE6UR3eIRfYozKsUjk.jpg"
-        },
-        {
-          "name": "Chris Miller",
-          "character": "Magic Mirror (voice)",
-          "photo": "/qKdbhP9amIRlydcoivWlTx3szuS.jpg"
-        }
-      ],
-      "countries": [
-        "US"
-      ],
-      "release": {
-        "date": "2027-06-30",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": "https://www.youtube.com/watch?v=Swiz1XyfhcI",
-      "match": 61,
-      "reasons": [
-        "You like Adventure & Animation",
-        "Starring Zendaya (Dune: Part Two)",
-        "Themes: sequel, 3d animation"
       ]
     },
     {
@@ -434,7 +349,7 @@
         {
           "name": "Jack O'Connell",
           "character": "John Portman",
-          "photo": "/tCzR4clrIkbkijuJBYsNoEuwRDa.jpg"
+          "photo": "/nctU4J8TwlX6vrPuxnL8epmDjWW.jpg"
         },
         {
           "name": "Dan Stevens",
@@ -634,9 +549,9 @@
         "US"
       ],
       "release": {
-        "date": "2027-03-18",
-        "type": "Release",
-        "where": "World"
+        "date": "2027-04-14",
+        "type": "Cinema",
+        "where": "CH"
       },
       "trailer": "https://www.youtube.com/watch?v=XP4GCk7IcuY",
       "match": 57,
@@ -728,6 +643,157 @@
       ]
     },
     {
+      "tmdb_id": 421892,
+      "imdb_id": "tt6113186",
+      "title": "Shrek 5",
+      "original_title": "Shrek 5",
+      "tagline": "The All-Star returns.",
+      "overview": "Shrek, Donkey and Fiona team up for another whirlwind, big-city adventure—this time, along with Fiona and their sons Fergus and Farkle, they travel to the magical city of Further, Further Away to rescue Felicia, who has left the swamp to learn magic.",
+      "poster": "/8XwmMjwiQ91Rm0eU4AcxyFA3XUZ.jpg",
+      "backdrop": "/wHbZr627WHFPMpfskRwX6NBgjxv.jpg",
+      "runtime": null,
+      "genres": [
+        "Comedy",
+        "Animation",
+        "Fantasy",
+        "Adventure",
+        "Family"
+      ],
+      "category": "animation",
+      "directors": [
+        "Walt Dohrn",
+        "Conrad Vernon"
+      ],
+      "writers": [
+        "Michael McCullers",
+        "William Steig",
+        "Chris Meledandri"
+      ],
+      "cast": [
+        {
+          "name": "Mike Myers",
+          "character": "Shrek (voice)",
+          "photo": "/gjfDl52Kk02MPgUYFjs9bOy33OY.jpg"
+        },
+        {
+          "name": "Eddie Murphy",
+          "character": "Donkey (voice)",
+          "photo": "/qgjMfefsKwSYsyCaIX46uyOXIpy.jpg"
+        },
+        {
+          "name": "Cameron Diaz",
+          "character": "Princess Fiona (voice)",
+          "photo": "/tIWUyvmJayu8gtbrzCWC0L3H8kH.jpg"
+        },
+        {
+          "name": "Marcello Hernández",
+          "character": "Fergus (voice)",
+          "photo": "/1HwInMPGpJ9Ne2eHe1Zirk6IDSN.jpg"
+        },
+        {
+          "name": "Skyler Gisondo",
+          "character": "Farkle (voice)",
+          "photo": "/vyalCuJUUP7Ht1vMWZQzhOrscXV.jpg"
+        },
+        {
+          "name": "Zendaya",
+          "character": "Felicia (voice)",
+          "photo": "/cc5gOrkI2vO1sAWynTjCJ1S9qIn.jpg"
+        },
+        {
+          "name": "Conrad Vernon",
+          "character": "Gingy (voice)",
+          "photo": "/2fhutx4eTBE6UR3eIRfYozKsUjk.jpg"
+        },
+        {
+          "name": "Chris Miller",
+          "character": "Magic Mirror (voice)",
+          "photo": "/qKdbhP9amIRlydcoivWlTx3szuS.jpg"
+        }
+      ],
+      "countries": [
+        "US"
+      ],
+      "release": {
+        "date": "2027-06-30",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": "https://www.youtube.com/watch?v=Swiz1XyfhcI",
+      "match": 56,
+      "reasons": [
+        "You like Adventure & Animation",
+        "Starring Zendaya (Dune: Part Two)",
+        "Themes: sequel"
+      ]
+    },
+    {
+      "tmdb_id": 1389765,
+      "imdb_id": "tt38807532",
+      "title": "Batman: Knightfall Part 2: Knightquest",
+      "original_title": "Batman: Knightfall Part 2: Knightquest",
+      "tagline": "",
+      "overview": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
+      "poster": "/rS1v2H1q78oW5Q4oyudbvFmTWxx.jpg",
+      "backdrop": "/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
+      "runtime": 76,
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "category": "animation",
+      "directors": [
+        "Jeff Wamester"
+      ],
+      "writers": [
+        "Jeremy Adams",
+        "Bill Finger",
+        "Bob Kane"
+      ],
+      "cast": [
+        {
+          "name": "Anson Mount",
+          "character": "Batman / Bruce Wayne (voice)",
+          "photo": "/A4YBdwnzJKRcZXfodjT4UalHOK9.jpg"
+        },
+        {
+          "name": "Michael Mando",
+          "character": "Bane (voice)",
+          "photo": "/gvM2wG66bjEpiirdeQdyG9EzUfv.jpg"
+        },
+        {
+          "name": "Pablo Schreiber",
+          "character": "Jean-Paul Valley / Azrael (voice)",
+          "photo": "/trKW3kwhwx4UeCNZg43A1x1h4Uv.jpg"
+        },
+        {
+          "name": "Jack Griffo",
+          "character": "Robin / Tim Drake (voice)",
+          "photo": "/tPXgQ7FRoN2SOxkDncLOjwSiPdH.jpg"
+        },
+        {
+          "name": "Simon Templeman",
+          "character": "Alfred Pennyworth (voice)",
+          "photo": "/g0c8inA8Kboiqr6uGRq4gcesrK5.jpg"
+        }
+      ],
+      "countries": [
+        "US"
+      ],
+      "release": {
+        "date": "2026-12-14",
+        "type": "Digital",
+        "where": "CH"
+      },
+      "trailer": "https://www.youtube.com/watch?v=zG8TU7GTaoo",
+      "match": 54,
+      "reasons": [
+        "You like Adventure & Action",
+        "Themes: based on comic, sequel"
+      ]
+    },
+    {
       "tmdb_id": 1306322,
       "imdb_id": "tt32659463",
       "title": "Spaceballs: The New One",
@@ -809,69 +875,86 @@
       ]
     },
     {
-      "tmdb_id": 1389765,
-      "imdb_id": "tt38807532",
-      "title": "Batman: Knightfall Part 2: Knightquest",
-      "original_title": "Batman: Knightfall Part 2: Knightquest",
+      "tmdb_id": 1090869,
+      "imdb_id": "tt32328070",
+      "title": "The Lord of the Rings: The Hunt for Gollum",
+      "original_title": "The Lord of the Rings: The Hunt for Gollum",
       "tagline": "",
-      "overview": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
-      "poster": "/nIc9dGVJAYtG3zMoHz8pWHmFC8B.jpg",
-      "backdrop": "/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
-      "runtime": 76,
+      "overview": "Set between The Hobbit and The Lord of the Rings trilogies, Strider and Gandalf search for the corrupted Hobbit Gollum to learn more information about Bilbo Baggins' ring.",
+      "poster": "/dZIj0MxV54VLf39RaD4xjzjjLOY.jpg",
+      "backdrop": null,
+      "runtime": null,
       "genres": [
-        "Animation",
-        "Action",
-        "Adventure"
+        "Fantasy",
+        "Adventure",
+        "Action"
       ],
-      "category": "animation",
+      "category": "general",
       "directors": [
-        "Jeff Wamester"
+        "Andy Serkis"
       ],
       "writers": [
-        "Jeremy Adams",
-        "Bill Finger",
-        "Bob Kane"
+        "J. R. R. Tolkien",
+        "Phoebe Gittins",
+        "Philippa Boyens"
       ],
       "cast": [
         {
-          "name": "Anson Mount",
-          "character": "Batman / Bruce Wayne (voice)",
-          "photo": "/A4YBdwnzJKRcZXfodjT4UalHOK9.jpg"
+          "name": "Andy Serkis",
+          "character": "Gollum / Sméagol",
+          "photo": "/eNGqhebQ4cDssjVeNFrKtUvweV5.jpg"
         },
         {
-          "name": "Michael Mando",
-          "character": "Bane (voice)",
-          "photo": "/gvM2wG66bjEpiirdeQdyG9EzUfv.jpg"
+          "name": "Ian McKellen",
+          "character": "Gandalf",
+          "photo": "/5cnnnpnJG6TiYUSS7qgJheUZgnv.jpg"
         },
         {
-          "name": "Pablo Schreiber",
-          "character": "Jean-Paul Valley / Azrael (voice)",
-          "photo": "/trKW3kwhwx4UeCNZg43A1x1h4Uv.jpg"
+          "name": "Kate Winslet",
+          "character": "Marigol",
+          "photo": "/cPRq7uH3PIFcHilP15BrMKunink.jpg"
         },
         {
-          "name": "Jack Griffo",
-          "character": "Robin / Tim Drake (voice)",
-          "photo": "/tPXgQ7FRoN2SOxkDncLOjwSiPdH.jpg"
+          "name": "Jamie Dornan",
+          "character": "Strider",
+          "photo": "/qmTiAm3LII5moykSriVkJCeysKC.jpg"
         },
         {
-          "name": "Simon Templeman",
-          "character": "Alfred Pennyworth (voice)",
-          "photo": "/g0c8inA8Kboiqr6uGRq4gcesrK5.jpg"
+          "name": "Leo Woodall",
+          "character": "Halvard",
+          "photo": "/aurLg09FobKlhY3fNLg2xyiNBaZ.jpg"
+        },
+        {
+          "name": "Lee Pace",
+          "character": "Thranduil",
+          "photo": "/eeTc0d2AX1vFYVxZ6Qw7qZpg4Tz.jpg"
+        },
+        {
+          "name": "Elijah Wood",
+          "character": "Frodo Baggins",
+          "photo": "/7UKRbJBNG7mxBl2QQc5XsAh6F8B.jpg"
+        },
+        {
+          "name": "Anya Taylor-Joy",
+          "character": "Seren",
+          "photo": "/qYNofOjlRke2MlJVihmJmEdQI4v.jpg"
         }
       ],
       "countries": [
+        "NZ",
+        "GB",
         "US"
       ],
       "release": {
-        "date": "2026-12-14",
+        "date": "2027-12-15",
         "type": "Release",
         "where": "World"
       },
-      "trailer": "https://www.youtube.com/watch?v=zG8TU7GTaoo",
-      "match": 53,
+      "trailer": null,
+      "match": 51,
       "reasons": [
         "You like Adventure & Action",
-        "Themes: based on comic, sequel"
+        "Themes: based on novel or book, sequel, prequel"
       ]
     },
     {
@@ -1100,8 +1183,8 @@
       ],
       "release": {
         "date": "2027-06-09",
-        "type": "Release",
-        "where": "World"
+        "type": "Cinema",
+        "where": "CH"
       },
       "trailer": "https://www.youtube.com/watch?v=M34P44nuRRc",
       "match": 47,
@@ -1340,72 +1423,6 @@
       ]
     },
     {
-      "tmdb_id": 920708,
-      "imdb_id": "tt21438726",
-      "title": "Vāranāsi",
-      "original_title": "వారణాసి",
-      "tagline": "",
-      "overview": "Follows Rudhra's perilous adventures as ancient Varanasi stands on the brink of catastrophe from a looming asteroid in 2027 CE, unfolding across multiple timelines and distant continents.",
-      "poster": "/9XHgX5XEQt95nwZIlp2yiMaw65D.jpg",
-      "backdrop": "/tEaQfHcDVWCdgO5pYzLRRfdNrBP.jpg",
-      "runtime": null,
-      "genres": [
-        "Adventure",
-        "Action",
-        "Fantasy"
-      ],
-      "category": "general",
-      "directors": [
-        "S. S. Rajamouli"
-      ],
-      "writers": [
-        "Vijayendra Prasad",
-        "Chaitanya Prasad",
-        "Deva Katta"
-      ],
-      "cast": [
-        {
-          "name": "Mahesh Babu",
-          "character": "Rudhra / Rama",
-          "photo": "/fcxgYi1h6vywacUg8asM6S0IIhf.jpg"
-        },
-        {
-          "name": "Priyanka Chopra Jonas",
-          "character": "Mandakini",
-          "photo": "/hh48u9scic0nITGtzi9b6rJeAtT.jpg"
-        },
-        {
-          "name": "Prithviraj Sukumaran",
-          "character": "Kumbha",
-          "photo": "/1xhG42QU8tMQRTDdP1Ed3y9GRvm.jpg"
-        },
-        {
-          "name": "Prakash Raj",
-          "character": "",
-          "photo": "/dJvFZOXmZdkYCOUcKTXQAhBcAoH.jpg"
-        },
-        {
-          "name": "Raja Chembolu",
-          "character": "",
-          "photo": "/hWYmCpzj6MeuCUVxBCoK2Gbd6ge.jpg"
-        }
-      ],
-      "countries": [
-        "IN"
-      ],
-      "release": {
-        "date": "2027-04-07",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": "https://www.youtube.com/watch?v=odDvRxuP2wQ",
-      "match": 45,
-      "reasons": [
-        "You like Adventure & Action",
-        "Themes: hero, time travel"
-      ]
-    },
-    {
       "tmdb_id": 1260649,
       "imdb_id": "tt26735127",
       "title": "Jumanji: Open World",
@@ -1573,7 +1590,7 @@
       "tagline": "A universe begins.",
       "overview": "Two children discover a wood full of pools leading to other worlds. One takes them to a dead city beneath a dying sun, where they wake a queen who exterminated its population and accidentally bring her back to London.",
       "poster": "/yrqR0qquy4JOfqZCsFJV7vJoOSh.jpg",
-      "backdrop": "/gQvnOr5S9isMrrV97RtxXZlresC.jpg",
+      "backdrop": "/gL2T1p1XUBM6PwLeJyqYvMKhjqr.jpg",
       "runtime": null,
       "genres": [
         "Fantasy",
@@ -1730,90 +1747,6 @@
       ]
     },
     {
-      "tmdb_id": 1195803,
-      "imdb_id": "tt29611136",
-      "title": "Wicker",
-      "original_title": "Wicker",
-      "tagline": "Marriage material.",
-      "overview": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
-      "poster": "/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
-      "backdrop": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
-      "runtime": 105,
-      "genres": [
-        "Romance",
-        "Fantasy",
-        "Comedy"
-      ],
-      "category": "general",
-      "directors": [
-        "Alex Huston Fischer",
-        "Eleanor Wilson"
-      ],
-      "writers": [
-        "Ursula Wills-Jones",
-        "Alex Huston Fischer",
-        "Eleanor Wilson"
-      ],
-      "cast": [
-        {
-          "name": "Olivia Colman",
-          "character": "The Fisherwoman / Voice of the Wicker Woman (voice)",
-          "photo": "/lawJUdbLb1YW0niaYjiVGR9IBG8.jpg"
-        },
-        {
-          "name": "Alexander Skarsgård",
-          "character": "The Wicker Husband",
-          "photo": "/6VNNddrSrIVgdzhXr4Zg89gmOzY.jpg"
-        },
-        {
-          "name": "Peter Dinklage",
-          "character": "The Basketmaker",
-          "photo": "/9CAd7wr8QZyIN0E7nm8v1B6WkGn.jpg"
-        },
-        {
-          "name": "Elizabeth Debicki",
-          "character": "The Tailor's Wife",
-          "photo": "/sJxj44aKdY0pjSIgnxBgMWLrQmw.jpg"
-        },
-        {
-          "name": "Marli Siu",
-          "character": "The Bottlewasher's Wife",
-          "photo": "/pNi3TfnnJuDz25m93Nr2AKIYV4R.jpg"
-        },
-        {
-          "name": "Nabhaan Rizwan",
-          "character": "The Tailor",
-          "photo": "/ljDpNmRnx9Mxe6DZbOMVZlGVXAN.jpg"
-        },
-        {
-          "name": "Richard E. Grant",
-          "character": "The Doctor",
-          "photo": "/92oaBntIXhndCxUXaGywUyILIIE.jpg"
-        },
-        {
-          "name": "Phil Daniels",
-          "character": "The Butcher",
-          "photo": "/6yNFNjo3cWEcuAUrl0CNQnAnQ5M.jpg"
-        }
-      ],
-      "countries": [
-        "GB",
-        "US"
-      ],
-      "release": {
-        "date": "2027-02-11",
-        "type": "Cinema",
-        "where": "CH"
-      },
-      "trailer": "https://www.youtube.com/watch?v=kA9NfV4pM_Q",
-      "match": 41,
-      "reasons": [
-        "You like Fantasy & Comedy",
-        "Starring Richard E. Grant (Wildwood)",
-        "Themes: based on novel or book, satirical, cautionary"
-      ]
-    },
-    {
       "tmdb_id": 1324923,
       "imdb_id": "tt36495786",
       "title": "A Quiet Place Part III",
@@ -1859,7 +1792,7 @@
         {
           "name": "Jack O'Connell",
           "character": "",
-          "photo": "/tCzR4clrIkbkijuJBYsNoEuwRDa.jpg"
+          "photo": "/nctU4J8TwlX6vrPuxnL8epmDjWW.jpg"
         },
         {
           "name": "Jason Clarke",
@@ -1919,7 +1852,7 @@
         {
           "name": "Mario Maurer",
           "character": "Santi",
-          "photo": "/wbBpsHWCgey3VsWw0GAAWrsYxc0.jpg"
+          "photo": "/jfZdpXXSJp5IQM2xZ0VhDZcP34C.jpg"
         },
         {
           "name": "Natsha Taechamongkalapiwat",
@@ -1969,85 +1902,6 @@
       "match": 39,
       "reasons": [
         "You like Adventure & Action"
-      ]
-    },
-    {
-      "tmdb_id": 1668499,
-      "imdb_id": "tt42575634",
-      "title": "Vertiginous",
-      "original_title": "Le Vertige",
-      "tagline": "",
-      "overview": "Jacques goes to his friend Bruno's house to tell him some big news: the entire human race is living in a simulation...",
-      "poster": "/qO8nc3cSjzGduaC0deh8gBRKK9Z.jpg",
-      "backdrop": "/hMKAPLiacrrqRXlHGMyyIosfjzr.jpg",
-      "runtime": 67,
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Science Fiction"
-      ],
-      "category": "animation",
-      "directors": [
-        "Quentin Dupieux"
-      ],
-      "writers": [
-        "Quentin Dupieux"
-      ],
-      "cast": [
-        {
-          "name": "Alain Chabat",
-          "character": "Jacky (voice)",
-          "photo": "/xRjymE6LIJd0useKWN2R1WgKDRy.jpg"
-        },
-        {
-          "name": "Jonathan Cohen",
-          "character": "Bruno Moulin (voice)",
-          "photo": "/T7ucGNWUDsRRXrjjVfY3uhPfMq.jpg"
-        },
-        {
-          "name": "Anaïs Demoustier",
-          "character": "Fabienne Moulin / Claude Moulin (voice)",
-          "photo": "/kObYOu3UYkNcQGg1gnl4xitwhNc.jpg"
-        },
-        {
-          "name": "Jean-Marie Winling",
-          "character": "Christophe Bourgeois (voice)",
-          "photo": "/hrkiE87qncbrKfBznqkL8PzJqDx.jpg"
-        },
-        {
-          "name": "Jean-Christophe Le Guennan",
-          "character": "Old Man (voice)",
-          "photo": null
-        },
-        {
-          "name": "Oscar Vercken de Vreuschmen",
-          "character": "Child 1 (voice)",
-          "photo": null
-        },
-        {
-          "name": "Coco Dupieux",
-          "character": "Child 2 (voice)",
-          "photo": null
-        },
-        {
-          "name": "Anna-Marie Filippi",
-          "character": "Homeless (voice)",
-          "photo": null
-        }
-      ],
-      "countries": [
-        "FR"
-      ],
-      "release": {
-        "date": "2026-12-16",
-        "type": "Cinema (limited)",
-        "where": "CH"
-      },
-      "trailer": null,
-      "match": 39,
-      "reasons": [
-        "You like Science Fiction & Animation",
-        "Themes: new york city"
       ]
     },
     {
@@ -2128,6 +1982,85 @@
       "reasons": [
         "You like Science Fiction & Animation",
         "Themes: anime"
+      ]
+    },
+    {
+      "tmdb_id": 1668499,
+      "imdb_id": "tt42575634",
+      "title": "Vertiginous",
+      "original_title": "Le Vertige",
+      "tagline": "",
+      "overview": "Jacques goes to his friend Bruno's house to tell him some big news: the entire human race is living in a simulation...",
+      "poster": "/qO8nc3cSjzGduaC0deh8gBRKK9Z.jpg",
+      "backdrop": "/hMKAPLiacrrqRXlHGMyyIosfjzr.jpg",
+      "runtime": 67,
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Science Fiction"
+      ],
+      "category": "animation",
+      "directors": [
+        "Quentin Dupieux"
+      ],
+      "writers": [
+        "Quentin Dupieux"
+      ],
+      "cast": [
+        {
+          "name": "Alain Chabat",
+          "character": "Jacky (voice)",
+          "photo": "/xRjymE6LIJd0useKWN2R1WgKDRy.jpg"
+        },
+        {
+          "name": "Jonathan Cohen",
+          "character": "Bruno Moulin (voice)",
+          "photo": "/T7ucGNWUDsRRXrjjVfY3uhPfMq.jpg"
+        },
+        {
+          "name": "Anaïs Demoustier",
+          "character": "Fabienne Moulin / Claude Moulin (voice)",
+          "photo": "/kObYOu3UYkNcQGg1gnl4xitwhNc.jpg"
+        },
+        {
+          "name": "Jean-Marie Winling",
+          "character": "Christophe Bourgeois (voice)",
+          "photo": "/hrkiE87qncbrKfBznqkL8PzJqDx.jpg"
+        },
+        {
+          "name": "Jean-Christophe Le Guennan",
+          "character": "Old Man (voice)",
+          "photo": null
+        },
+        {
+          "name": "Oscar Vercken de Vreuschmen",
+          "character": "Child 1 (voice)",
+          "photo": null
+        },
+        {
+          "name": "Coco Dupieux",
+          "character": "Child 2 (voice)",
+          "photo": null
+        },
+        {
+          "name": "Anna-Marie Filippi",
+          "character": "Homeless (voice)",
+          "photo": null
+        }
+      ],
+      "countries": [
+        "FR"
+      ],
+      "release": {
+        "date": "2026-12-16",
+        "type": "Cinema (limited)",
+        "where": "CH"
+      },
+      "trailer": null,
+      "match": 39,
+      "reasons": [
+        "You like Science Fiction & Animation",
+        "Themes: new york city"
       ]
     },
     {
@@ -2277,86 +2210,87 @@
       ]
     },
     {
-      "tmdb_id": 1480503,
-      "imdb_id": "tt31339071",
-      "title": "CoComelon: The Movie",
-      "original_title": "CoComelon: The Movie",
-      "tagline": "",
-      "overview": "JJ embarks on the biggest adventure of his life: Kindergarten. But when, on his first day at school, JJ discovers that his beloved stuffed bear Boba has gone missing, JJ and his friends Cody, CeCe and Nina will begin a quest that will transport them into a magical land ruled by Princess Harmony, who has created a world with one rule: No singing.",
-      "poster": "/hLkIFdfDq0LuHDfRUzSU2DRiPW4.jpg",
-      "backdrop": "/fjLFbfay5SfILVkIGVGpJx1EQ7K.jpg",
-      "runtime": null,
+      "tmdb_id": 1195803,
+      "imdb_id": "tt29611136",
+      "title": "Wicker",
+      "original_title": "Wicker",
+      "tagline": "Marriage material.",
+      "overview": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
+      "poster": "/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
+      "backdrop": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
+      "runtime": 105,
       "genres": [
-        "Animation",
-        "Family",
-        "Adventure",
+        "Romance",
         "Fantasy",
         "Comedy"
       ],
-      "category": "animation",
+      "category": "general",
       "directors": [
-        "Kathleen Good"
+        "Alex Huston Fischer",
+        "Eleanor Wilson"
       ],
       "writers": [
-        "Adam Pava"
+        "Ursula Wills-Jones",
+        "Alex Huston Fischer",
+        "Eleanor Wilson"
       ],
       "cast": [
         {
-          "name": "Connor Esterson",
-          "character": "JJ (voice)",
-          "photo": "/jwcfncolsSmWh1tZSk7i7c9JYqU.jpg"
+          "name": "Olivia Colman",
+          "character": "The Fisherwoman / Voice of the Wicker Woman (voice)",
+          "photo": "/lawJUdbLb1YW0niaYjiVGR9IBG8.jpg"
         },
         {
-          "name": "Camden Brooks",
-          "character": "Cody (voice)",
-          "photo": "/ge9FgIjRERhyylebW2Np9YwkqqR.jpg"
+          "name": "Alexander Skarsgård",
+          "character": "The Wicker Husband",
+          "photo": "/6VNNddrSrIVgdzhXr4Zg89gmOzY.jpg"
         },
         {
-          "name": "Aerina DeBoer",
-          "character": "CeCe (voice)",
-          "photo": "/oUW3WLqQetaOQTt4cwV3IHdP06c.jpg"
+          "name": "Peter Dinklage",
+          "character": "The Basketmaker",
+          "photo": "/9CAd7wr8QZyIN0E7nm8v1B6WkGn.jpg"
         },
         {
-          "name": "Olivia London Leyva",
-          "character": "Nina (voice)",
-          "photo": null
+          "name": "Elizabeth Debicki",
+          "character": "The Tailor's Wife",
+          "photo": "/sJxj44aKdY0pjSIgnxBgMWLrQmw.jpg"
         },
         {
-          "name": "SZA",
-          "character": "Princess Harmony (voice)",
-          "photo": "/qLub6FscV7eZgKS2mUThG2fjq5F.jpg"
+          "name": "Marli Siu",
+          "character": "The Bottlewasher's Wife",
+          "photo": "/pNi3TfnnJuDz25m93Nr2AKIYV4R.jpg"
         },
         {
-          "name": "Ike Barinholtz",
-          "character": "Chicken Peels (voice)",
-          "photo": "/pxK1HXsQFfh3zT1KA3t6lEKMiZK.jpg"
+          "name": "Nabhaan Rizwan",
+          "character": "The Tailor",
+          "photo": "/ljDpNmRnx9Mxe6DZbOMVZlGVXAN.jpg"
         },
         {
-          "name": "Nicholas Hoult",
-          "character": "Boba (voice)",
-          "photo": "/pXm8GWTm9eIA8pUGOjvmYjlxamu.jpg"
+          "name": "Richard E. Grant",
+          "character": "The Doctor",
+          "photo": "/92oaBntIXhndCxUXaGywUyILIIE.jpg"
         },
         {
-          "name": "Rhys Darby",
-          "character": "Lefty (voice)",
-          "photo": "/65Zy72IsUjopCkRt0s55Tk68GIm.jpg"
+          "name": "Phil Daniels",
+          "character": "The Butcher",
+          "photo": "/6yNFNjo3cWEcuAUrl0CNQnAnQ5M.jpg"
         }
       ],
       "countries": [
         "GB",
-        "US",
-        "IN"
+        "US"
       ],
       "release": {
-        "date": "2027-02-04",
-        "type": "Release",
-        "where": "World"
+        "date": "2027-02-11",
+        "type": "Cinema",
+        "where": "CH"
       },
-      "trailer": "https://www.youtube.com/watch?v=JciwN7x6mB8",
-      "match": 35,
+      "trailer": "https://www.youtube.com/watch?v=kA9NfV4pM_Q",
+      "match": 36,
       "reasons": [
-        "You like Adventure & Animation",
-        "Themes: magic"
+        "You like Fantasy & Comedy",
+        "Starring Richard E. Grant (Wildwood)",
+        "Themes: based on novel or book, satirical"
       ]
     },
     {
@@ -2436,6 +2370,89 @@
       "reasons": [
         "You like Horror",
         "Themes: monster, creature, body horror"
+      ]
+    },
+    {
+      "tmdb_id": 1480503,
+      "imdb_id": "tt31339071",
+      "title": "CoComelon: The Movie",
+      "original_title": "CoComelon: The Movie",
+      "tagline": "",
+      "overview": "JJ embarks on the biggest adventure of his life: Kindergarten. But when, on his first day at school, JJ discovers that his beloved stuffed bear Boba has gone missing, JJ and his friends Cody, CeCe and Nina will begin a quest that will transport them into a magical land ruled by Princess Harmony, who has created a world with one rule: No singing.",
+      "poster": "/hLkIFdfDq0LuHDfRUzSU2DRiPW4.jpg",
+      "backdrop": "/fjLFbfay5SfILVkIGVGpJx1EQ7K.jpg",
+      "runtime": null,
+      "genres": [
+        "Animation",
+        "Family",
+        "Adventure",
+        "Fantasy",
+        "Comedy"
+      ],
+      "category": "animation",
+      "directors": [
+        "Kathleen Good"
+      ],
+      "writers": [
+        "Adam Pava"
+      ],
+      "cast": [
+        {
+          "name": "Connor Esterson",
+          "character": "JJ (voice)",
+          "photo": "/jwcfncolsSmWh1tZSk7i7c9JYqU.jpg"
+        },
+        {
+          "name": "Camden Brooks",
+          "character": "Cody (voice)",
+          "photo": "/ge9FgIjRERhyylebW2Np9YwkqqR.jpg"
+        },
+        {
+          "name": "Aerina DeBoer",
+          "character": "CeCe (voice)",
+          "photo": "/oUW3WLqQetaOQTt4cwV3IHdP06c.jpg"
+        },
+        {
+          "name": "Olivia London Leyva",
+          "character": "Nina (voice)",
+          "photo": null
+        },
+        {
+          "name": "SZA",
+          "character": "Princess Harmony (voice)",
+          "photo": "/qLub6FscV7eZgKS2mUThG2fjq5F.jpg"
+        },
+        {
+          "name": "Ike Barinholtz",
+          "character": "Chicken Peels (voice)",
+          "photo": "/pxK1HXsQFfh3zT1KA3t6lEKMiZK.jpg"
+        },
+        {
+          "name": "Nicholas Hoult",
+          "character": "Boba (voice)",
+          "photo": "/pXm8GWTm9eIA8pUGOjvmYjlxamu.jpg"
+        },
+        {
+          "name": "Rhys Darby",
+          "character": "Lefty (voice)",
+          "photo": "/65Zy72IsUjopCkRt0s55Tk68GIm.jpg"
+        }
+      ],
+      "countries": [
+        "GB",
+        "US",
+        "IN"
+      ],
+      "release": {
+        "date": "2027-02-04",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": "https://www.youtube.com/watch?v=JciwN7x6mB8",
+      "match": 34,
+      "reasons": [
+        "You like Adventure & Animation",
+        "Themes: magic"
       ]
     },
     {
@@ -3056,7 +3073,7 @@
       "match": 32,
       "reasons": [
         "You like Horror & Comedy",
-        "Themes: supernatural, manipulation, demon"
+        "Themes: supernatural, manipulation, fraud"
       ]
     },
     {
@@ -3067,7 +3084,7 @@
       "tagline": "Family fights together.",
       "overview": "Painter, a young woman raised in the unforgiving hills of Appalachia, was molded by her adoptive father Henry into a survivor—tough, cunning, and relentless. When he's kidnapped, she's pulled into a high-stakes world of international espionage, where the clock is ticking and saving him will take every ruthless skill she has ever learned.",
       "poster": "/l9bdGXAu3DYvGoFPV7jcgyu5Z78.jpg",
-      "backdrop": "/waxNRahsgtEgwHlyEKlMlQgNUaU.jpg",
+      "backdrop": "/lDQi9h8IAJSQs590D6FCaMs4ZjS.jpg",
       "runtime": null,
       "genres": [
         "Action",
