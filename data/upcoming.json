@@ -1,6 +1,6 @@
 {
   "home_country": "CH",
-  "generated": "2026-12-16T00:21:12.663Z",
+  "generated": "2026-12-16T15:22:50.743Z",
   "movies": [
     {
       "tmdb_id": 1417668,
@@ -237,7 +237,7 @@
         "where": "World"
       },
       "trailer": "https://www.youtube.com/watch?v=a20LtkPALYM",
-      "match": 61,
+      "match": 62,
       "reasons": [
         "You like Adventure & Action",
         "Starring Idris Elba (Sonic the Hedgehog 4)",
@@ -319,6 +319,94 @@
       ]
     },
     {
+      "tmdb_id": 1300926,
+      "imdb_id": "tt32557122",
+      "title": "The Angry Birds Movie 3",
+      "original_title": "The Angry Birds Movie 3",
+      "tagline": "One big angry family.",
+      "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
+      "poster": "/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+      "backdrop": "/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+      "runtime": 96,
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Comedy",
+        "Family",
+        "Science Fiction"
+      ],
+      "category": "animation",
+      "directors": [
+        "John Rice"
+      ],
+      "writers": [
+        "Thurop Van Orman",
+        "Vadim Bazhanov",
+        "Jon Vitti"
+      ],
+      "cast": [
+        {
+          "name": "Jason Sudeikis",
+          "character": "Red (voice)",
+          "photo": "/mtyHlptqMhIwnUhTGRQX55evvsz.jpg"
+        },
+        {
+          "name": "Josh Gad",
+          "character": "Chuck (voice)",
+          "photo": "/17iKlfWZBDTAucqjkhRKHr9xjIz.jpg"
+        },
+        {
+          "name": "Rachel Bloom",
+          "character": "Silver (voice)",
+          "photo": "/hfnU70X7QOdiURFEd1hM7gQIe6J.jpg"
+        },
+        {
+          "name": "Emma Myers",
+          "character": "June (voice)",
+          "photo": "/v1Y8RP39135ZOary9M4MbkrCAdn.jpg"
+        },
+        {
+          "name": "Walker Scobell",
+          "character": "Glider (voice)",
+          "photo": "/gfIZFH6SpwpOU8zc04e5MkeJcj2.jpg"
+        },
+        {
+          "name": "Danny McBride",
+          "character": "Bomb (voice)",
+          "photo": "/sVFPzl2t5QlGudQKWAszIWZCXZv.jpg"
+        },
+        {
+          "name": "Marcello Hernández",
+          "character": "Kurt (voice)",
+          "photo": "/1HwInMPGpJ9Ne2eHe1Zirk6IDSN.jpg"
+        },
+        {
+          "name": "Tim Robinson",
+          "character": "Porkchop (voice)",
+          "photo": "/tS0CF1hO6sUd6GGdBnz5lkHpeaG.jpg"
+        }
+      ],
+      "countries": [
+        "FI",
+        "JP",
+        "US",
+        "IN",
+        "HK",
+        "GB"
+      ],
+      "release": {
+        "date": "2026-12-23",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": "https://www.youtube.com/watch?v=FjYzudbOzlY",
+      "match": 60,
+      "reasons": [
+        "You like Science Fiction & Adventure",
+        "Themes: spider, sequel, family"
+      ]
+    },
+    {
       "tmdb_id": 1288438,
       "imdb_id": "tt32561550",
       "title": "Godzilla x Kong: Supernova",
@@ -391,7 +479,7 @@
         "where": "CH"
       },
       "trailer": "https://www.youtube.com/watch?v=7-H5jiGZeTM",
-      "match": 60,
+      "match": 59,
       "reasons": [
         "You like Science Fiction & Adventure",
         "Themes: sequel"
@@ -890,167 +978,6 @@
       ]
     },
     {
-      "tmdb_id": 1156621,
-      "imdb_id": "tt31512072",
-      "title": "Teenage Mutant Ninja Turtles: Mutant Mayhem 2",
-      "original_title": "Teenage Mutant Ninja Turtles: Mutant Mayhem 2",
-      "tagline": "",
-      "overview": "Donnie, Raph, Leo, and Mikey are back for their next adventure with Master Splinter, the Mutants, April, and a new villain they have to face: The Shredder.",
-      "poster": "/1dcJRXbyG9cXebgd2UmYGQoqMRg.jpg",
-      "backdrop": "/dYsXhu97sNCQbObZjq3awyrdoaf.jpg",
-      "runtime": null,
-      "genres": [
-        "Action",
-        "Animation",
-        "Comedy",
-        "Family",
-        "Science Fiction"
-      ],
-      "category": "animation",
-      "directors": [
-        "Jeff Rowe"
-      ],
-      "writers": [
-        "Jeff Rowe",
-        "Seth Rogen",
-        "Evan Goldberg"
-      ],
-      "cast": [
-        {
-          "name": "Micah Abbey",
-          "character": "Donatello (voice)",
-          "photo": "/nfQGd7AblQuHloLY3R4Lr46jQhL.jpg"
-        },
-        {
-          "name": "Nicolas Cantu",
-          "character": "Leonardo (voice)",
-          "photo": "/ySFxLOQ9ejiZddviRVf9bhZvDsf.jpg"
-        },
-        {
-          "name": "Brady Noon",
-          "character": "Raphael (voice)",
-          "photo": "/qn7dJS2XxKfSoJdK9BVgFiPEeCJ.jpg"
-        },
-        {
-          "name": "Shamon Brown Jr.",
-          "character": "Michelangelo (voice)",
-          "photo": "/wLg3pI7xqV5swxHnH7IfcSL5wjN.jpg"
-        },
-        {
-          "name": "Jackie Chan",
-          "character": "Splinter (voice)",
-          "photo": "/nraZoTzwJQPHspAVsKfgl3RXKKa.jpg"
-        },
-        {
-          "name": "Ayo Edebiri",
-          "character": "April O'Neil (voice)",
-          "photo": "/wrqYWaAmVPM2yueEEQUtMo6kCp2.jpg"
-        }
-      ],
-      "countries": [
-        "US",
-        "FR"
-      ],
-      "release": {
-        "date": "2027-08-12",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": null,
-      "match": 50,
-      "reasons": [
-        "You like Science Fiction & Action",
-        "Themes: based on comic, sequel"
-      ]
-    },
-    {
-      "tmdb_id": 1300926,
-      "imdb_id": "tt32557122",
-      "title": "The Angry Birds Movie 3",
-      "original_title": "The Angry Birds Movie 3",
-      "tagline": "One big angry family.",
-      "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
-      "poster": "/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
-      "backdrop": "/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
-      "runtime": 96,
-      "genres": [
-        "Adventure",
-        "Animation",
-        "Comedy",
-        "Family"
-      ],
-      "category": "animation",
-      "directors": [
-        "John Rice"
-      ],
-      "writers": [
-        "Thurop Van Orman",
-        "Vadim Bazhanov",
-        "Jon Vitti"
-      ],
-      "cast": [
-        {
-          "name": "Jason Sudeikis",
-          "character": "Red (voice)",
-          "photo": "/mtyHlptqMhIwnUhTGRQX55evvsz.jpg"
-        },
-        {
-          "name": "Josh Gad",
-          "character": "Chuck (voice)",
-          "photo": "/17iKlfWZBDTAucqjkhRKHr9xjIz.jpg"
-        },
-        {
-          "name": "Rachel Bloom",
-          "character": "Silver (voice)",
-          "photo": "/hfnU70X7QOdiURFEd1hM7gQIe6J.jpg"
-        },
-        {
-          "name": "Emma Myers",
-          "character": "June (voice)",
-          "photo": "/v1Y8RP39135ZOary9M4MbkrCAdn.jpg"
-        },
-        {
-          "name": "Walker Scobell",
-          "character": "Glider (voice)",
-          "photo": "/gfIZFH6SpwpOU8zc04e5MkeJcj2.jpg"
-        },
-        {
-          "name": "Danny McBride",
-          "character": "Bomb (voice)",
-          "photo": "/sVFPzl2t5QlGudQKWAszIWZCXZv.jpg"
-        },
-        {
-          "name": "Marcello Hernández",
-          "character": "Kurt (voice)",
-          "photo": "/1HwInMPGpJ9Ne2eHe1Zirk6IDSN.jpg"
-        },
-        {
-          "name": "Tim Robinson",
-          "character": "Porkchop (voice)",
-          "photo": "/tS0CF1hO6sUd6GGdBnz5lkHpeaG.jpg"
-        }
-      ],
-      "countries": [
-        "FI",
-        "JP",
-        "US",
-        "IN",
-        "HK",
-        "GB"
-      ],
-      "release": {
-        "date": "2026-12-23",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": "https://www.youtube.com/watch?v=FjYzudbOzlY",
-      "match": 47,
-      "reasons": [
-        "You like Adventure & Animation",
-        "Themes: spider, sequel, family"
-      ]
-    },
-    {
       "tmdb_id": 1458319,
       "imdb_id": "tt36416299",
       "title": "How to Train Your Dragon 2",
@@ -1187,90 +1114,10 @@
         "where": "World"
       },
       "trailer": null,
-      "match": 47,
+      "match": 46,
       "reasons": [
         "You like Science Fiction & Animation",
         "Themes: sequel, family"
-      ]
-    },
-    {
-      "tmdb_id": 953295,
-      "imdb_id": "tt0472429",
-      "title": "Voltron",
-      "original_title": "Voltron",
-      "tagline": "No one stands alone.",
-      "overview": "A young man from Earth is whisked across the galaxy and discovers he is destined to help save the universe from galactic domination. Joining four guardians to pilot gigantic robotic Lions, he must learn to trust, to lead, and to open his heart-for only when five fight as one can they form VOLTRON, Defender of the Universe.",
-      "poster": "/sqa4vVRMicrWhD1leBNP5QPKvvb.jpg",
-      "backdrop": "/pWpmvDKqNbc98U3sb1dGwekwb6G.jpg",
-      "runtime": 117,
-      "genres": [
-        "Fantasy",
-        "Action",
-        "Adventure"
-      ],
-      "category": "general",
-      "directors": [
-        "Rawson Marshall Thurber"
-      ],
-      "writers": [
-        "Rawson Marshall Thurber",
-        "Ellen Shanman"
-      ],
-      "cast": [
-        {
-          "name": "Daniel Quinn-Toye",
-          "character": "Macallan",
-          "photo": "/lMjyqIpTZeLG6z1lpwkCsomJPkb.jpg"
-        },
-        {
-          "name": "Sterling K. Brown",
-          "character": "Zarkon",
-          "photo": "/uq4kBHad6mOA4iXpX8f16PQJBEA.jpg"
-        },
-        {
-          "name": "Alba Baptista",
-          "character": "Ava",
-          "photo": "/gV5LYhN7BRc7xjySFek9gdm5tNA.jpg"
-        },
-        {
-          "name": "Rita Ora",
-          "character": "Haggar",
-          "photo": "/tti3t4tDPt0LgSfY2vBsR5rofn0.jpg"
-        },
-        {
-          "name": "Henry Cavill",
-          "character": "Alrin",
-          "photo": "/kN3A5oLgtKYAxa9lAkpsIGYKYVo.jpg"
-        },
-        {
-          "name": "John Harlan Kim",
-          "character": "Nox",
-          "photo": "/hnGA5MwUfNJzzqk1korHzXTILWN.jpg"
-        },
-        {
-          "name": "Samson Kayo",
-          "character": "Dako",
-          "photo": "/jyGT8cgl6MEANOpRKoHgXaC1yp6.jpg"
-        },
-        {
-          "name": "Tharanya Tharan",
-          "character": "Tiki",
-          "photo": "/rL8wHrJM2cfAfnMpSqhFLy3WVT1.jpg"
-        }
-      ],
-      "countries": [
-        "US"
-      ],
-      "release": {
-        "date": "2027-05-05",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": "https://www.youtube.com/watch?v=4nqSLB4iz8w",
-      "match": 45,
-      "reasons": [
-        "You like Adventure & Action",
-        "Themes: giant robot, destiny"
       ]
     },
     {
@@ -1355,6 +1202,169 @@
       ]
     },
     {
+      "tmdb_id": 1147572,
+      "imdb_id": "tt9077514",
+      "title": "Narnia: The Magician's Nephew",
+      "original_title": "Narnia: The Magician's Nephew",
+      "tagline": "Look beyond what you can see.",
+      "overview": "Two children discover a wood full of pools leading to other worlds. One takes them to a dead city beneath a dying sun, where they wake a queen who exterminated its population and accidentally bring her back to London.",
+      "poster": "/DuNa7LRXtUKaokpMUYTQX77lE7.jpg",
+      "backdrop": "/9qAgzcnMfuqIun0CBumMlCSmMAx.jpg",
+      "runtime": null,
+      "genres": [
+        "Fantasy",
+        "Adventure",
+        "Family"
+      ],
+      "category": "general",
+      "directors": [
+        "Greta Gerwig"
+      ],
+      "writers": [
+        "C. S. Lewis",
+        "Greta Gerwig"
+      ],
+      "cast": [
+        {
+          "name": "David McKenna",
+          "character": "Digory Kirke",
+          "photo": "/m3iSEe5F8oAQkE0kRN3LTqMTpG.jpg"
+        },
+        {
+          "name": "Beatrice Campbell",
+          "character": "Polly Plummer",
+          "photo": "/nzUTSc7KSPwnOo7tfRNDiFMWMgN.jpg"
+        },
+        {
+          "name": "Daniel Craig",
+          "character": "Andrew Ketterley",
+          "photo": "/iFerDZUmC5Fu26i4qI8xnUVEHc7.jpg"
+        },
+        {
+          "name": "Carey Mulligan",
+          "character": "Mabel Kirke",
+          "photo": "/iwVHhqoz5b62FR0SDpZ7wfsuTBI.jpg"
+        },
+        {
+          "name": "Emma Mackey",
+          "character": "Jadis / The White Witch",
+          "photo": "/l4JOGnGOAeZr3BQvAerFyvakrU0.jpg"
+        },
+        {
+          "name": "Meryl Streep",
+          "character": "Aslan (voice)",
+          "photo": "/g5cVxQBAQ3AXt3LhdBXtbbN47Uc.jpg"
+        },
+        {
+          "name": "Ciarán Hinds",
+          "character": "",
+          "photo": "/lyaKf0FipuiYWsVEQ5Nt0v5KwYx.jpg"
+        },
+        {
+          "name": "Kobna Holdbrook-Smith",
+          "character": "Frank",
+          "photo": "/6KNQjNWVdosnKAehV7FHpxQV2dD.jpg"
+        }
+      ],
+      "countries": [
+        "US",
+        "GB"
+      ],
+      "release": {
+        "date": "2027-02-10",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": "https://www.youtube.com/watch?v=rUDxKRL2MPU",
+      "match": 44,
+      "reasons": [
+        "You like Adventure & Fantasy",
+        "Starring Carey Mulligan (Wildwood)",
+        "Themes: based on novel or book"
+      ]
+    },
+    {
+      "tmdb_id": 1752217,
+      "imdb_id": "tt50489195",
+      "title": "Leviathan",
+      "original_title": "リバイアサン",
+      "tagline": "",
+      "overview": "In a drifting spaceship running out of oxygen. When the students on board discover that the life-support system can sustain only one person, all 38 of them are thrown into a deadly survival game.",
+      "poster": "/4FSykWbyUEj2kMcD7DbembrHCDH.jpg",
+      "backdrop": "/v8x5s6LF89uXPIhJidHy1HnexdJ.jpg",
+      "runtime": null,
+      "genres": [
+        "Science Fiction",
+        "Thriller"
+      ],
+      "category": "general",
+      "directors": [
+        "Michihito Fujii",
+        "Ryohei Shingu"
+      ],
+      "writers": [
+        "Shiro Kuroi",
+        "Michihito Fujii",
+        "Izumi Takahashi"
+      ],
+      "cast": [
+        {
+          "name": "Shunsuke Michieda",
+          "character": "Kazuma Ichinose",
+          "photo": "/aO4Y05pJPGQ5QwL1ahMAWZGYcNI.jpg"
+        },
+        {
+          "name": "Natsuki Deguchi",
+          "character": "Futaba Nikaido",
+          "photo": "/7Y5m9AE7lH2V9ElY9mYHGirZlUD.jpg"
+        },
+        {
+          "name": "Riko",
+          "character": "Aya Yahiro",
+          "photo": "/jqh2swEDQ73roBNwuGcYdvIOSut.jpg"
+        },
+        {
+          "name": "Shun Oguri",
+          "character": "Senri Senda",
+          "photo": "/4tfrhvqp3IGHPATor0lYE9X9UD3.jpg"
+        },
+        {
+          "name": "Ai Hashimoto",
+          "character": "Yuriko Momose",
+          "photo": "/2sTNnkzF5e6dogfHEsnD1aU36J4.jpg"
+        },
+        {
+          "name": "Kaito Sakurai",
+          "character": "Yo Yahata",
+          "photo": "/iuq8QAdCFe9dUvyQzdSNLswFtgX.jpg"
+        },
+        {
+          "name": "Ryuto Sakuma",
+          "character": "Kyu Kuki",
+          "photo": "/lfMNCFI0noGTm7p2UudBkb0TknY.jpg"
+        },
+        {
+          "name": "Kairi Jo",
+          "character": "San Mikami",
+          "photo": "/asekPbtKNWY4hptwL027Xi9xZY1.jpg"
+        }
+      ],
+      "countries": [
+        "JP"
+      ],
+      "release": {
+        "date": "2027-02-11",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": null,
+      "match": 43,
+      "reasons": [
+        "You like Science Fiction & Thriller",
+        "Themes: survival, based on manga"
+      ]
+    },
+    {
       "tmdb_id": 1297467,
       "imdb_id": "tt32492552",
       "title": "The Exorcist: Martyrs",
@@ -1431,88 +1441,6 @@
         "You like Horror",
         "Starring Scarlett Johansson (Ray Gunn)",
         "Themes: based on novel or book, supernatural, exorcism"
-      ]
-    },
-    {
-      "tmdb_id": 1147572,
-      "imdb_id": "tt9077514",
-      "title": "Narnia: The Magician's Nephew",
-      "original_title": "Narnia: The Magician's Nephew",
-      "tagline": "Look beyond what you can see.",
-      "overview": "Two children discover a wood full of pools leading to other worlds. One takes them to a dead city beneath a dying sun, where they wake a queen who exterminated its population and accidentally bring her back to London.",
-      "poster": "/vDGjpD6pzHGzVUV37EAfBahNGXh.jpg",
-      "backdrop": "/e6NgUQW7e2lEdkvC3rOsqkZALUu.jpg",
-      "runtime": null,
-      "genres": [
-        "Fantasy",
-        "Adventure",
-        "Family"
-      ],
-      "category": "general",
-      "directors": [
-        "Greta Gerwig"
-      ],
-      "writers": [
-        "C. S. Lewis",
-        "Greta Gerwig"
-      ],
-      "cast": [
-        {
-          "name": "David McKenna",
-          "character": "Digory Kirke",
-          "photo": "/m3iSEe5F8oAQkE0kRN3LTqMTpG.jpg"
-        },
-        {
-          "name": "Beatrice Campbell",
-          "character": "Polly Plummer",
-          "photo": "/nzUTSc7KSPwnOo7tfRNDiFMWMgN.jpg"
-        },
-        {
-          "name": "Daniel Craig",
-          "character": "Andrew Ketterley",
-          "photo": "/iFerDZUmC5Fu26i4qI8xnUVEHc7.jpg"
-        },
-        {
-          "name": "Carey Mulligan",
-          "character": "Mabel Kirke",
-          "photo": "/iwVHhqoz5b62FR0SDpZ7wfsuTBI.jpg"
-        },
-        {
-          "name": "Emma Mackey",
-          "character": "Jadis / The White Witch",
-          "photo": "/l4JOGnGOAeZr3BQvAerFyvakrU0.jpg"
-        },
-        {
-          "name": "Meryl Streep",
-          "character": "Aslan (voice)",
-          "photo": "/g5cVxQBAQ3AXt3LhdBXtbbN47Uc.jpg"
-        },
-        {
-          "name": "Ciarán Hinds",
-          "character": "",
-          "photo": "/lyaKf0FipuiYWsVEQ5Nt0v5KwYx.jpg"
-        },
-        {
-          "name": "Kobna Holdbrook-Smith",
-          "character": "Frank",
-          "photo": "/6KNQjNWVdosnKAehV7FHpxQV2dD.jpg"
-        }
-      ],
-      "countries": [
-        "US",
-        "GB"
-      ],
-      "release": {
-        "date": "2027-02-10",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": "https://www.youtube.com/watch?v=rUDxKRL2MPU",
-      "match": 42,
-      "reasons": [
-        "You like Adventure & Fantasy",
-        "Starring Carey Mulligan (Wildwood)",
-        "Themes: based on novel or book"
       ]
     },
     {
@@ -1595,85 +1523,6 @@
       "reasons": [
         "You like Adventure & Animation",
         "Themes: sequel, snow"
-      ]
-    },
-    {
-      "tmdb_id": 1324923,
-      "imdb_id": "tt36495786",
-      "title": "A Quiet Place Part III",
-      "original_title": "A Quiet Place Part III",
-      "tagline": "",
-      "overview": "The third installment in the franchise. Plot TBA.",
-      "poster": "/37XcaePjgtaga0gB3dFNSc7QnuS.jpg",
-      "backdrop": "/t9FIKABadNBLQaHTu3jnmT5tnhL.jpg",
-      "runtime": null,
-      "genres": [
-        "Horror",
-        "Science Fiction",
-        "Thriller"
-      ],
-      "category": "horror",
-      "directors": [
-        "John Krasinski"
-      ],
-      "writers": [
-        "John Krasinski"
-      ],
-      "cast": [
-        {
-          "name": "Emily Blunt",
-          "character": "Evelyn Abbott",
-          "photo": "/5nCSG5TL1bP1geD8aaBfaLnLLCD.jpg"
-        },
-        {
-          "name": "Cillian Murphy",
-          "character": "Emmett",
-          "photo": "/llkbyWKwpfowZ6C8peBjIV9jj99.jpg"
-        },
-        {
-          "name": "Noah Jupe",
-          "character": "Marcus Abbott",
-          "photo": "/xbswZN0SHgeCbyo5GQ0xfZKH3vs.jpg"
-        },
-        {
-          "name": "Millicent Simmonds",
-          "character": "Regan Abbott",
-          "photo": "/clNmG7JlsI5qZTVjYoXiGZ3Pvbq.jpg"
-        },
-        {
-          "name": "Jack O'Connell",
-          "character": "",
-          "photo": "/nctU4J8TwlX6vrPuxnL8epmDjWW.jpg"
-        },
-        {
-          "name": "Jason Clarke",
-          "character": "",
-          "photo": "/quH4y2dto3UAgZOfaM0QriyRLPN.jpg"
-        },
-        {
-          "name": "Katy O'Brian",
-          "character": "",
-          "photo": "/b7i6dQrHhCYu4Z9bgaXO5U2hrgP.jpg"
-        },
-        {
-          "name": "Alex Wolff",
-          "character": "Reuben",
-          "photo": "/7PMu5zFOEH7PqFDzrKThgKD4Ndf.jpg"
-        }
-      ],
-      "countries": [
-        "US"
-      ],
-      "release": {
-        "date": "2027-07-28",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": null,
-      "match": 40,
-      "reasons": [
-        "You like Science Fiction & Horror",
-        "Themes: sequel"
       ]
     },
     {
@@ -1983,81 +1832,82 @@
       ]
     },
     {
-      "tmdb_id": 1290379,
-      "imdb_id": "tt32367444",
-      "title": "Road House 2",
-      "original_title": "Road House 2",
-      "tagline": "",
-      "overview": "When a former lover's desperate plea sends him across the globe to track down his former mentor — her father — Dalton is pulled into a lethal underground tournament where the only rule is survival.",
-      "poster": "/9De4Y41RcC4xMrqj5u86CQInSCz.jpg",
-      "backdrop": "/kb2qV80l71WaXv9P70Aax1Hje9w.jpg",
-      "runtime": 100,
+      "tmdb_id": 1421903,
+      "imdb_id": "tt35514120",
+      "title": "Werwulf",
+      "original_title": "Werwulf",
+      "tagline": "Every nightmare has a beginning.",
+      "overview": "A harrowing tale of devotion, damnation and the devil within.",
+      "poster": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
+      "backdrop": "/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
+      "runtime": 121,
       "genres": [
-        "Action"
+        "Horror"
       ],
-      "category": "general",
+      "category": "horror",
       "directors": [
-        "Ilya Naishuller"
+        "Robert Eggers"
       ],
       "writers": [
-        "Will Beall",
-        "R. Lance Hill"
+        "Robert Eggers",
+        "Sjón"
       ],
       "cast": [
         {
-          "name": "Jake Gyllenhaal",
-          "character": "Dalton",
-          "photo": "/ct2Gh2sJSxd4yaMrSsqSt1HpIC3.jpg"
+          "name": "Aaron Taylor-Johnson",
+          "character": "Man",
+          "photo": "/pFtHhih2XEaFaD3qOFyQW6q83br.jpg"
         },
         {
-          "name": "Dave Bautista",
-          "character": "",
-          "photo": "/snk6JiXOOoRjPtHU5VMoy6qbd32.jpg"
+          "name": "Lily-Rose Depp",
+          "character": "Woman",
+          "photo": "/fulxfCO2UjDTVX3lhy4mup4wXqM.jpg"
         },
         {
-          "name": "Leila George",
-          "character": "Jessie",
-          "photo": "/s46DMiPDGSMq6qad5TL8mG5qfdy.jpg"
+          "name": "Willem Dafoe",
+          "character": "Old Hunter",
+          "photo": "/ui8e4sgZAwMPi3hzEO53jyBJF9B.jpg"
         },
         {
-          "name": "Aldis Hodge",
-          "character": "",
-          "photo": "/enDU0pemco1mFxxdLKUzWakC6sk.jpg"
+          "name": "Vidal Arzoni",
+          "character": "Young Man",
+          "photo": "/dKyVt8FvccmqrMcP19aKGlnZykI.jpg"
         },
         {
-          "name": "Peter Sarsgaard",
-          "character": "",
-          "photo": "/5UANyM4co2nwYPgSEmGeNlZRm7V.jpg"
+          "name": "Bodhi Rae Breathnach",
+          "character": "Girl",
+          "photo": "/v4PXpYOKUQtcUCp85KAW2bIiS51.jpg"
         },
         {
-          "name": "Rob Delaney",
-          "character": "",
-          "photo": "/xirfT1znRkkughLiPemKu3NhkKQ.jpg"
+          "name": "Ralph Ineson",
+          "character": "Tall Hunter",
+          "photo": "/sn3ONJw2pJxMHiCqPwvkaiWr5mc.jpg"
         },
         {
-          "name": "Andrew Bachelor",
-          "character": "",
-          "photo": "/dReXjimiVOydELw2ASQwRcStkbo.jpg"
+          "name": "Ned Dennehy",
+          "character": "Cave-Dwelling Friar",
+          "photo": "/gSEtkD9YwYnIPbnagDc797kMVJ2.jpg"
         },
         {
-          "name": "Iko Uwais",
-          "character": "",
-          "photo": "/9WngJ2lOCy3UczLv3L2JRZvX0UM.jpg"
+          "name": "Jack Morris",
+          "character": "Young Hunter",
+          "photo": "/dQbK7ZBX1ERN2zxMnyWAkBmYAfX.jpg"
         }
       ],
       "countries": [
+        "GB",
         "US"
       ],
       "release": {
-        "date": "2027-03-31",
+        "date": "2026-12-24",
         "type": "Release",
         "where": "World"
       },
-      "trailer": null,
+      "trailer": "https://www.youtube.com/watch?v=CL1EFACsWag",
       "match": 36,
       "reasons": [
-        "You like Action",
-        "Themes: sequel, reboot"
+        "You like Horror",
+        "Themes: monster, creature, body horror"
       ]
     },
     {
@@ -2137,90 +1987,11 @@
         "where": "CH"
       },
       "trailer": "https://www.youtube.com/watch?v=kA9NfV4pM_Q",
-      "match": 36,
+      "match": 35,
       "reasons": [
         "You like Fantasy & Comedy",
         "Starring Richard E. Grant (Wildwood)",
         "Themes: based on novel or book, satirical"
-      ]
-    },
-    {
-      "tmdb_id": 1421903,
-      "imdb_id": "tt35514120",
-      "title": "Werwulf",
-      "original_title": "Werwulf",
-      "tagline": "Every nightmare has a beginning.",
-      "overview": "A harrowing tale of devotion, damnation and the devil within.",
-      "poster": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
-      "backdrop": "/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
-      "runtime": 121,
-      "genres": [
-        "Horror"
-      ],
-      "category": "horror",
-      "directors": [
-        "Robert Eggers"
-      ],
-      "writers": [
-        "Robert Eggers",
-        "Sjón"
-      ],
-      "cast": [
-        {
-          "name": "Aaron Taylor-Johnson",
-          "character": "Man",
-          "photo": "/pFtHhih2XEaFaD3qOFyQW6q83br.jpg"
-        },
-        {
-          "name": "Lily-Rose Depp",
-          "character": "Woman",
-          "photo": "/fulxfCO2UjDTVX3lhy4mup4wXqM.jpg"
-        },
-        {
-          "name": "Willem Dafoe",
-          "character": "Old Hunter",
-          "photo": "/ui8e4sgZAwMPi3hzEO53jyBJF9B.jpg"
-        },
-        {
-          "name": "Vidal Arzoni",
-          "character": "Young Man",
-          "photo": "/dKyVt8FvccmqrMcP19aKGlnZykI.jpg"
-        },
-        {
-          "name": "Bodhi Rae Breathnach",
-          "character": "Girl",
-          "photo": "/v4PXpYOKUQtcUCp85KAW2bIiS51.jpg"
-        },
-        {
-          "name": "Ralph Ineson",
-          "character": "Tall Hunter",
-          "photo": "/sn3ONJw2pJxMHiCqPwvkaiWr5mc.jpg"
-        },
-        {
-          "name": "Ned Dennehy",
-          "character": "Cave-Dwelling Friar",
-          "photo": "/gSEtkD9YwYnIPbnagDc797kMVJ2.jpg"
-        },
-        {
-          "name": "Jack Morris",
-          "character": "Young Hunter",
-          "photo": "/dQbK7ZBX1ERN2zxMnyWAkBmYAfX.jpg"
-        }
-      ],
-      "countries": [
-        "GB",
-        "US"
-      ],
-      "release": {
-        "date": "2026-12-24",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": "https://www.youtube.com/watch?v=CL1EFACsWag",
-      "match": 35,
-      "reasons": [
-        "You like Horror",
-        "Themes: monster, creature, body horror"
       ]
     },
     {
@@ -2307,6 +2078,76 @@
       ]
     },
     {
+      "tmdb_id": 920167,
+      "imdb_id": "tt31970593",
+      "title": "Witch on the Holy Night",
+      "original_title": "魔法使いの夜",
+      "tagline": "",
+      "overview": "Aoko Aozaki, an ordinary high school girl, is actually a Magician who lives in the modern world...though she is still only an apprentice. As she spends her days living alongside her housemate, Alice Kuonji, striving to become a full-fledged Magician...she meets a boy, beginning of one young girl's story — the tale of a Witch.",
+      "poster": "/iJtcWNvcTPgfzJP1k0U7fbQ1HDZ.jpg",
+      "backdrop": "/eTs5EnaQtnMDfwawMFDoVZLs7Fp.jpg",
+      "runtime": null,
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Drama"
+      ],
+      "category": "animation",
+      "directors": [
+        "Hikaru Kondou",
+        "Masaru Takeuchi"
+      ],
+      "writers": [
+        "Kinoko Nasu"
+      ],
+      "cast": [
+        {
+          "name": "Haruka Tomatsu",
+          "character": "Aoko Aozaki (voice)",
+          "photo": "/geVvuA2zMGE5xzfc20aDelJSelu.jpg"
+        },
+        {
+          "name": "Kana Hanazawa",
+          "character": "Alice Kuonji (voice)",
+          "photo": "/mXdG6dBVQPJE7c1bnN72DHigP6F.jpg"
+        },
+        {
+          "name": "Yusuke Kobayashi",
+          "character": "Sojuro Shizuki (voice)",
+          "photo": "/y4ukKDSobZJNuB4H3k89hkrKCDC.jpg"
+        },
+        {
+          "name": "Shohei Kajikawa",
+          "character": "Housuke Kinomi (voice)",
+          "photo": "/yZccGkTo1lgdnDzBAH94B3i6ig5.jpg"
+        },
+        {
+          "name": "Chika Anzai",
+          "character": "Kojika Kumari (voice)",
+          "photo": "/lk3Az9O67qrXR69rctwDDHWqi9d.jpg"
+        },
+        {
+          "name": "Toshinari Fukamachi",
+          "character": "Tobimaru Tsukiji (voice)",
+          "photo": "/o7BCrhWApisvlVSsb9JAVVCNW5M.jpg"
+        }
+      ],
+      "countries": [
+        "JP"
+      ],
+      "release": {
+        "date": "2027-01-26",
+        "type": "Cinema",
+        "where": "CH"
+      },
+      "trailer": "https://www.youtube.com/watch?v=r0YiGg2e15Q",
+      "match": 33,
+      "reasons": [
+        "You like Animation & Fantasy",
+        "Themes: witch, magic, supernatural"
+      ]
+    },
+    {
       "tmdb_id": 1268053,
       "imdb_id": "tt31945129",
       "title": "Winnie-the-Pooh: Blood and Honey - The Lost Years",
@@ -2383,76 +2224,6 @@
       "reasons": [
         "You like Horror",
         "Themes: mutation, sequel, revenge"
-      ]
-    },
-    {
-      "tmdb_id": 920167,
-      "imdb_id": "tt31970593",
-      "title": "Witch on the Holy Night",
-      "original_title": "魔法使いの夜",
-      "tagline": "",
-      "overview": "Aoko Aozaki, an ordinary high school girl, is actually a Magician who lives in the modern world...though she is still only an apprentice. As she spends her days living alongside her housemate, Alice Kuonji, striving to become a full-fledged Magician...she meets a boy, beginning of one young girl's story — the tale of a Witch.",
-      "poster": "/iJtcWNvcTPgfzJP1k0U7fbQ1HDZ.jpg",
-      "backdrop": "/eTs5EnaQtnMDfwawMFDoVZLs7Fp.jpg",
-      "runtime": null,
-      "genres": [
-        "Animation",
-        "Fantasy",
-        "Drama"
-      ],
-      "category": "animation",
-      "directors": [
-        "Hikaru Kondou",
-        "Masaru Takeuchi"
-      ],
-      "writers": [
-        "Kinoko Nasu"
-      ],
-      "cast": [
-        {
-          "name": "Haruka Tomatsu",
-          "character": "Aoko Aozaki (voice)",
-          "photo": "/geVvuA2zMGE5xzfc20aDelJSelu.jpg"
-        },
-        {
-          "name": "Kana Hanazawa",
-          "character": "Alice Kuonji (voice)",
-          "photo": "/mXdG6dBVQPJE7c1bnN72DHigP6F.jpg"
-        },
-        {
-          "name": "Yusuke Kobayashi",
-          "character": "Sojuro Shizuki (voice)",
-          "photo": "/y4ukKDSobZJNuB4H3k89hkrKCDC.jpg"
-        },
-        {
-          "name": "Shohei Kajikawa",
-          "character": "Housuke Kinomi (voice)",
-          "photo": "/yZccGkTo1lgdnDzBAH94B3i6ig5.jpg"
-        },
-        {
-          "name": "Chika Anzai",
-          "character": "Kojika Kumari (voice)",
-          "photo": "/lk3Az9O67qrXR69rctwDDHWqi9d.jpg"
-        },
-        {
-          "name": "Toshinari Fukamachi",
-          "character": "Tobimaru Tsukiji (voice)",
-          "photo": "/o7BCrhWApisvlVSsb9JAVVCNW5M.jpg"
-        }
-      ],
-      "countries": [
-        "JP"
-      ],
-      "release": {
-        "date": "2027-01-26",
-        "type": "Cinema",
-        "where": "CH"
-      },
-      "trailer": "https://www.youtube.com/watch?v=r0YiGg2e15Q",
-      "match": 33,
-      "reasons": [
-        "You like Animation & Fantasy",
-        "Themes: witch, magic, supernatural"
       ]
     },
     {
@@ -2984,7 +2755,7 @@
         {
           "name": "Pom Klementieff",
           "character": "",
-          "photo": "/hfUKAI2kXTMMWjno0i4sLPJud5N.jpg"
+          "photo": "/6Jih1fz178231Ne1eg3WNBQ9vnJ.jpg"
         },
         {
           "name": "Adam Copeland",
@@ -3006,84 +2777,6 @@
       "reasons": [
         "You like Action & Thriller",
         "Themes: sequel"
-      ]
-    },
-    {
-      "tmdb_id": 1378760,
-      "imdb_id": "tt34346117",
-      "title": "Painter",
-      "original_title": "Painter",
-      "tagline": "Family fights together.",
-      "overview": "Painter, a young woman raised in the unforgiving hills of Appalachia, was molded by her adoptive father Henry into a survivor—tough, cunning, and relentless. When he's kidnapped, she's pulled into a high-stakes world of international espionage, where the clock is ticking and saving him will take every ruthless skill she has ever learned.",
-      "poster": "/l9bdGXAu3DYvGoFPV7jcgyu5Z78.jpg",
-      "backdrop": "/lDQi9h8IAJSQs590D6FCaMs4ZjS.jpg",
-      "runtime": null,
-      "genres": [
-        "Action",
-        "Thriller"
-      ],
-      "category": "general",
-      "directors": [
-        "Garrett Warren"
-      ],
-      "writers": [
-        "Derek Kolstad"
-      ],
-      "cast": [
-        {
-          "name": "Amber Midthunder",
-          "character": "Painter",
-          "photo": "/f8VWGyaIS38NkDIzQ2hapXKt0N5.jpg"
-        },
-        {
-          "name": "Walton Goggins",
-          "character": "Henry",
-          "photo": "/5lcVMJbWrNDFiWa1WxK4oR8zwev.jpg"
-        },
-        {
-          "name": "Claes Bang",
-          "character": "",
-          "photo": "/w6kux5RIVfaGwHTb3yiDbaNHBPh.jpg"
-        },
-        {
-          "name": "Florian Munteanu",
-          "character": "",
-          "photo": "/lE26A169mjuwW5x0zx2wW9Q9o2w.jpg"
-        },
-        {
-          "name": "Daniel Bernhardt",
-          "character": "",
-          "photo": "/3BLz32inDr1jznU6pKQmh20zfhK.jpg"
-        },
-        {
-          "name": "Ving Rhames",
-          "character": "",
-          "photo": "/tOVDvu1EQP78AwaUw6uh1wN818E.jpg"
-        },
-        {
-          "name": "Matthew Needham",
-          "character": "",
-          "photo": "/sZHT2xFtnBawU3DoaWZACSv15gX.jpg"
-        },
-        {
-          "name": "Joshua Orpin",
-          "character": "",
-          "photo": "/bTrkIvIuacHyfWT9FzGvFFw0aCt.jpg"
-        }
-      ],
-      "countries": [
-        "US"
-      ],
-      "release": {
-        "date": "2027-01-15",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": "https://www.youtube.com/watch?v=Dp2OqbNz9yQ",
-      "match": 28,
-      "reasons": [
-        "You like Action & Thriller",
-        "Themes: rescue mission"
       ]
     },
     {
@@ -3165,6 +2858,322 @@
       "reasons": [
         "You like Animation & Mystery",
         "Themes: detective, based on manga, anime"
+      ]
+    },
+    {
+      "tmdb_id": 1534061,
+      "imdb_id": "tt38066158",
+      "title": "The Young People",
+      "original_title": "The Young People",
+      "tagline": "",
+      "overview": "Two school friends drift apart as one starts exhibiting disturbing behavior, turning their relationship sinister.",
+      "poster": "/gIUUujid6FA2knncgdLqftBTvCW.jpg",
+      "backdrop": "/7XaStL45HQ53oScREwqJT5jvadL.jpg",
+      "runtime": null,
+      "genres": [
+        "Horror"
+      ],
+      "category": "horror",
+      "directors": [
+        "Osgood Perkins"
+      ],
+      "writers": [
+        "Osgood Perkins"
+      ],
+      "cast": [
+        {
+          "name": "Lola Tung",
+          "character": "Kitty",
+          "photo": "/gnkrdZniagAbZQcYSoYcADKOQMg.jpg"
+        },
+        {
+          "name": "Nico Parker",
+          "character": "Sue",
+          "photo": "/gt0NJClVSCPCEfcPgcLj3f85uLa.jpg"
+        },
+        {
+          "name": "Lily Collias",
+          "character": "",
+          "photo": "/cy7BAIoU9PVvaADzaHb8Uykelhq.jpg"
+        },
+        {
+          "name": "Heather Graham",
+          "character": "Kitty’s Mom",
+          "photo": "/avYdNkeg1oTvmrNJbFDcTlBCkKs.jpg"
+        },
+        {
+          "name": "Nicole Kidman",
+          "character": "",
+          "photo": "/4KSQDodyBtTDMaREYgMdWD1LbH1.jpg"
+        },
+        {
+          "name": "Johnny Knoxville",
+          "character": "",
+          "photo": "/7XDKsHsLC4uNYaGsuWG1tQXWRnu.jpg"
+        },
+        {
+          "name": "Tatiana Maslany",
+          "character": "",
+          "photo": "/mVdss3kBhKiWYWFFcrdOSAAfwC0.jpg"
+        },
+        {
+          "name": "Lexi Minetree",
+          "character": "Athena",
+          "photo": "/3WtXFA7rV6iU2nms1EY2yjNOhAZ.jpg"
+        }
+      ],
+      "countries": [
+        "US",
+        "CA"
+      ],
+      "release": {
+        "date": "2027-02-25",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": null,
+      "match": 27,
+      "reasons": [
+        "You like Horror",
+        "Themes: friendship, friends"
+      ]
+    },
+    {
+      "tmdb_id": 1145110,
+      "imdb_id": "tt28228084",
+      "title": "King",
+      "original_title": "किंग",
+      "tagline": "",
+      "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
+      "poster": "/74fHULlTBMGGLusfFBVAkMAZbce.jpg",
+      "backdrop": "/tInyP783MTHruydmJMSo7mfag1U.jpg",
+      "runtime": 197,
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "category": "general",
+      "directors": [
+        "Siddharth Anand"
+      ],
+      "writers": [
+        "Sujoy Ghosh",
+        "Sagar Pandya",
+        "Suresh Nair"
+      ],
+      "cast": [
+        {
+          "name": "Shah Rukh Khan",
+          "character": "",
+          "photo": "/tKeQhSyXyzlzxNtxFq24iIvzXrC.jpg"
+        },
+        {
+          "name": "Suhana Khan",
+          "character": "",
+          "photo": "/iOwA7DenXjNqF9CpUnPoKeAZrRm.jpg"
+        },
+        {
+          "name": "Deepika Padukone",
+          "character": "",
+          "photo": "/rzvvBQ0r6oiqDdzcsdTRB7jN4Rx.jpg"
+        },
+        {
+          "name": "Abhishek Bachchan",
+          "character": "",
+          "photo": "/cALtfAvfUtS0Luf8MZaSiLfFRwd.jpg"
+        },
+        {
+          "name": "Rani Mukerji",
+          "character": "",
+          "photo": "/t82PAPb2ZGicWvHco72V2XEh0Lo.jpg"
+        },
+        {
+          "name": "Anil Kapoor",
+          "character": "",
+          "photo": "/dwvnpiwg9m2zj0VHzlgzEotFl0G.jpg"
+        },
+        {
+          "name": "Jaideep Ahlawat",
+          "character": "",
+          "photo": "/uILn4y8EWbMdeu71laMsh8zHY0M.jpg"
+        },
+        {
+          "name": "Raghav Juyal",
+          "character": "",
+          "photo": "/ncJa8IBYfDknQLpjeciaQy6dXkH.jpg"
+        }
+      ],
+      "countries": [
+        "IN"
+      ],
+      "release": {
+        "date": "2026-12-24",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": null,
+      "match": 26,
+      "reasons": [
+        "You like Action & Thriller"
+      ]
+    },
+    {
+      "tmdb_id": 1827631,
+      "imdb_id": "tt43715290",
+      "title": "Navoria",
+      "original_title": "நவோரியா",
+      "tagline": "The Game For Life",
+      "overview": "Adhi and his friends travel to their native place and enter a mountainous cave, where they discover mystical elements and a Yogi who tells them they've been chosen for a mission by a force called Navoria.",
+      "poster": "/6dYxa367Qr54DWG0tm4obv6G9k6.jpg",
+      "backdrop": null,
+      "runtime": null,
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "category": "general",
+      "directors": [
+        "Chimbu Deven"
+      ],
+      "writers": [
+        "Chimbu Deven",
+        "Mohan Rajan",
+        "Muthamil"
+      ],
+      "cast": [
+        {
+          "name": "Vimal",
+          "character": "Adhi",
+          "photo": "/qEdTjIrjdECJs29FoU0DuS3Monu.jpg"
+        },
+        {
+          "name": "Ann Sheetal",
+          "character": "Abhi",
+          "photo": "/jP7db4QAGgfZoQ51N4cAaKywJEd.jpg"
+        },
+        {
+          "name": "Aari Arjuna",
+          "character": "Gowthama Rajarajan",
+          "photo": "/y6jpT7JzjTiKQhoY2iWzohekO8f.jpg"
+        },
+        {
+          "name": "Balasaravanan",
+          "character": "Prem",
+          "photo": "/1Hyg5Src1SQnVw9E3g0QHMUydVx.jpg"
+        },
+        {
+          "name": "Nizhalgal Ravi",
+          "character": "Siththar",
+          "photo": "/g62k2PPCRcet0PhagJxS3rFTpdK.jpg"
+        },
+        {
+          "name": "Thambi Ramaiah",
+          "character": "Mama",
+          "photo": "/murNGZdySdA7uKgLBeMwOK4wEdg.jpg"
+        },
+        {
+          "name": "Vadivukarasi",
+          "character": "",
+          "photo": "/cGfFXJ20h1KECAzSPfo7zURtdqI.jpg"
+        },
+        {
+          "name": "Balaji Sakthivel",
+          "character": "Malaimuzhungi",
+          "photo": "/d4j8H4uYjQMTRMxw8CIN9igIE7.jpg"
+        }
+      ],
+      "countries": [
+        "IN"
+      ],
+      "release": {
+        "date": "2027-01-01",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": null,
+      "match": 26,
+      "reasons": [
+        "You like Adventure & Fantasy"
+      ]
+    },
+    {
+      "tmdb_id": 1788516,
+      "imdb_id": "tt45381855",
+      "title": "Angel Street",
+      "original_title": "Улица ангела",
+      "tagline": "",
+      "overview": "Angel Street is a heartwarming story about the miracles we often overlook in everyday life. For five centuries, an Angel has faithfully watched over a single street. But when he comes to believe that people no longer need him—too absorbed in their daily worries to hear his voice—he makes an extraordinary decision. Entrusting his powers to a young boy, the Angel sets out to experience life as a human for three days.",
+      "poster": "/bTFUjfBwqKjpbujTFO7uzTTzvMg.jpg",
+      "backdrop": null,
+      "runtime": 90,
+      "genres": [
+        "Family",
+        "Adventure"
+      ],
+      "category": "general",
+      "directors": [
+        "Alexandr Kovtunets"
+      ],
+      "writers": [
+        "Alexandr Kovtunets",
+        "Alexey Kovtunets",
+        "Artem Vitkin"
+      ],
+      "cast": [
+        {
+          "name": "Alexandr Kovtunets",
+          "character": "",
+          "photo": "/ttRaLtyO5sqobASlwc0G1kTB1bK.jpg"
+        },
+        {
+          "name": "Alexey Kovtunets",
+          "character": "",
+          "photo": null
+        },
+        {
+          "name": "Sofya Nikolaeva",
+          "character": "",
+          "photo": "/utPEXjabGVToheV8Alc73FxSQIK.jpg"
+        },
+        {
+          "name": "Zara Bagirova",
+          "character": "",
+          "photo": null
+        },
+        {
+          "name": "Mariya Mironova",
+          "character": "",
+          "photo": "/sS1KCWTpIi0wPqrzSoiBxeeG3nW.jpg"
+        },
+        {
+          "name": "Timur Batrutdinov",
+          "character": "",
+          "photo": "/lcSD27vmAPtKimx2Iw2UX6xMsTg.jpg"
+        },
+        {
+          "name": "Ivan Okhlobystin",
+          "character": "",
+          "photo": "/5aJPa5hQsUxuRvSmU2k8KUR56Tk.jpg"
+        },
+        {
+          "name": "Alexander Samoylenko",
+          "character": "",
+          "photo": "/udIlqbPuW7SNUHw0q6i6YYJkU2S.jpg"
+        }
+      ],
+      "countries": [
+        "RU"
+      ],
+      "release": {
+        "date": "2027-04-29",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": null,
+      "match": 25,
+      "reasons": [
+        "You like Adventure & Family"
       ]
     }
   ]
