@@ -1,6 +1,6 @@
 {
   "home_country": "CH",
-  "generated": "2026-12-16T15:22:50.743Z",
+  "generated": "2026-12-17T10:57:18.353Z",
   "movies": [
     {
       "tmdb_id": 1417668,
@@ -9,7 +9,7 @@
       "original_title": "Star Wars: Starfighter",
       "tagline": "",
       "overview": "When cynical rogue Kade Auberon is confronted by his mysterious past, he is hurled into a dangerous adventure across the galaxy that puts him on a crash course with destiny.",
-      "poster": "/1YgSWj8f6URLs3gcAV1ThmvHMgt.jpg",
+      "poster": "/rUK3Q0MvGoUHmqh2ARsmyEWJGZZ.jpg",
       "backdrop": "/oVjiUAsIQ4WZ9W6p7ElnXneoho3.jpg",
       "runtime": null,
       "genres": [
@@ -215,7 +215,7 @@
         {
           "name": "Cynthia Erivo",
           "character": "Admiral Kaea",
-          "photo": "/eiFzhLYPkKuud8DIUsganj6K9ip.jpg"
+          "photo": "/gIAXqZwZCBqkh2ppfAV4xcnMxki.jpg"
         },
         {
           "name": "Idris Elba",
@@ -650,87 +650,6 @@
       ]
     },
     {
-      "tmdb_id": 1231322,
-      "imdb_id": "tt32174149",
-      "title": "The Wandering Earth III",
-      "original_title": "流浪地球3（上）",
-      "tagline": "",
-      "overview": "The sun is about to be destroyed, and humans have built huge thrusters on the surface of the earth to find a new home. However, the road to the universe is full of dangers. In order to save the earth, young people from the wandering earth era stepped forward for the third time and started a life-and-death battle against time.",
-      "poster": "/7pNAki9AIaJGhNFOs8ePTFI0lDc.jpg",
-      "backdrop": "/cCzMePim8EXRHExizmBhJC063Ju.jpg",
-      "runtime": null,
-      "genres": [
-        "Science Fiction",
-        "Action",
-        "Adventure"
-      ],
-      "category": "general",
-      "directors": [
-        "Frant Gwo"
-      ],
-      "writers": [
-        "Liu Cixin",
-        "Frant Gwo",
-        "Gong Geer"
-      ],
-      "cast": [
-        {
-          "name": "Wu Jing",
-          "character": "Liu Peiqiang",
-          "photo": "/s7DOAkkBII5JuS7CcjaifGnJZlG.jpg"
-        },
-        {
-          "name": "Shen Teng",
-          "character": "You Li",
-          "photo": "/h9l1fHqty8EdCqDWNWjO5tp48xZ.jpg"
-        },
-        {
-          "name": "Andy Lau Tak-wah",
-          "character": "Tu Hengyu",
-          "photo": "/eYZL8INePysNznxnRSDmPY9uiKc.jpg"
-        },
-        {
-          "name": "Li Xuejian",
-          "character": "Zhou Zhezhi",
-          "photo": "/22QFJKWJPNj3O3A6PdRKJc0qeKK.jpg"
-        },
-        {
-          "name": "Qu Chuxiao",
-          "character": "Liu Qi",
-          "photo": "/gaYaPnO6gRfEW4jeVWWno8fwPB2.jpg"
-        },
-        {
-          "name": "Ma Li",
-          "character": "",
-          "photo": "/qyZrvxKCUHMXTyrqXSi78X2Sgu8.jpg"
-        },
-        {
-          "name": "Michelle Yeoh",
-          "character": "",
-          "photo": "/klATAW2KEfV2Glm5uhWAhJWt2ip.jpg"
-        },
-        {
-          "name": "Li Guangjie",
-          "character": "Wang Lei",
-          "photo": "/snTfuCkX8Q1GHJJwB3UHQJt7KZs.jpg"
-        }
-      ],
-      "countries": [
-        "CN"
-      ],
-      "release": {
-        "date": "2027-02-06",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": null,
-      "match": 56,
-      "reasons": [
-        "You like Science Fiction & Adventure",
-        "Themes: based on novel or book"
-      ]
-    },
-    {
       "tmdb_id": 421892,
       "imdb_id": "tt6113186",
       "title": "Shrek 5",
@@ -822,7 +741,7 @@
       "original_title": "Spaceballs: The New One",
       "tagline": "Shot entirely with cameras.",
       "overview": "Forty years after the events of the first Spaceballs, the galaxy is once again under threat. A threat so evil, so unstoppable, so completely lacking in any original ideas, that it has vowed to bring back the past... every last bit of it. With Lone Starr in hiding, Queen Vespa on the throne, and the Schwartz stretched thinner than a franchise releasing TV episodes theatrically, the only hope for the galaxy is Vespa's undisciplined son, Prince Starburst, and a mysterious Palace advisor named Destiny. Together, they must find Lone Starr, Yogurt, and any other iconic legacy characters fans are demanding before they discover the hard way that, while some threats you can fight, the reboot is not one of them.",
-      "poster": "/hpL58seyWxFiqYEA3zAN7CBJ37q.jpg",
+      "poster": "/2Aexrr55eKl75kf4SHzx0mYFEli.jpg",
       "backdrop": "/iXNIjG6blR7YvJoJJAvbBrO4ZXh.jpg",
       "runtime": null,
       "genres": [
@@ -890,7 +809,7 @@
         "where": "World"
       },
       "trailer": "https://www.youtube.com/watch?v=ykEF7XkoZUY",
-      "match": 54,
+      "match": 53,
       "reasons": [
         "You like Science Fiction & Adventure",
         "Themes: satire, sequel"
@@ -903,7 +822,7 @@
       "original_title": "The Legend of Zelda",
       "tagline": "",
       "overview": "A live-action adaptation of Nintendo's Legend of Zelda video game series.",
-      "poster": "/obcEXMMrwSRIloR77egWSwOjZM2.jpg",
+      "poster": "/4XuaHHQ5eR9czPZPHcaaUjekx5w.jpg",
       "backdrop": "/7iHZruybsGB7g9vrm9eeypzmpV1.jpg",
       "runtime": null,
       "genres": [
@@ -1052,7 +971,7 @@
         "where": "CH"
       },
       "trailer": "https://www.youtube.com/watch?v=M34P44nuRRc",
-      "match": 47,
+      "match": 46,
       "reasons": [
         "You like Adventure & Action",
         "Themes: sequel, battle"
@@ -1121,13 +1040,79 @@
       ]
     },
     {
+      "tmdb_id": 920708,
+      "imdb_id": "tt21438726",
+      "title": "Vāranāsi",
+      "original_title": "వారణాసి",
+      "tagline": "",
+      "overview": "Follows Rudhra's perilous adventures as ancient Varanasi stands on the brink of catastrophe from a looming asteroid in 2027 CE, unfolding across multiple timelines and distant continents.",
+      "poster": "/9XHgX5XEQt95nwZIlp2yiMaw65D.jpg",
+      "backdrop": "/tEaQfHcDVWCdgO5pYzLRRfdNrBP.jpg",
+      "runtime": null,
+      "genres": [
+        "Adventure",
+        "Action",
+        "Fantasy"
+      ],
+      "category": "general",
+      "directors": [
+        "S. S. Rajamouli"
+      ],
+      "writers": [
+        "Vijayendra Prasad",
+        "Chaitanya Prasad",
+        "Deva Katta"
+      ],
+      "cast": [
+        {
+          "name": "Mahesh Babu",
+          "character": "Rudhra / Rama",
+          "photo": "/fcxgYi1h6vywacUg8asM6S0IIhf.jpg"
+        },
+        {
+          "name": "Priyanka Chopra Jonas",
+          "character": "Mandakini",
+          "photo": "/hh48u9scic0nITGtzi9b6rJeAtT.jpg"
+        },
+        {
+          "name": "Prithviraj Sukumaran",
+          "character": "Kumbha",
+          "photo": "/1xhG42QU8tMQRTDdP1Ed3y9GRvm.jpg"
+        },
+        {
+          "name": "Prakash Raj",
+          "character": "",
+          "photo": "/dJvFZOXmZdkYCOUcKTXQAhBcAoH.jpg"
+        },
+        {
+          "name": "Raja Chembolu",
+          "character": "",
+          "photo": "/hWYmCpzj6MeuCUVxBCoK2Gbd6ge.jpg"
+        }
+      ],
+      "countries": [
+        "IN"
+      ],
+      "release": {
+        "date": "2027-08-12",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": "https://www.youtube.com/watch?v=odDvRxuP2wQ",
+      "match": 45,
+      "reasons": [
+        "You like Adventure & Action",
+        "Themes: hero, time travel"
+      ]
+    },
+    {
       "tmdb_id": 1260649,
       "imdb_id": "tt26735127",
       "title": "Jumanji: Open World",
       "original_title": "Jumanji: Open World",
       "tagline": "Two worlds collide. One final game.",
       "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
-      "poster": "/ntjF2gemedf3ZcWzARGt6cuZlnJ.jpg",
+      "poster": "/eo1lbyYVkOcgAf3AsgKcLb5hOS1.jpg",
       "backdrop": "/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
       "runtime": 121,
       "genres": [
@@ -1199,88 +1184,6 @@
       "reasons": [
         "You like Adventure & Fantasy",
         "Themes: based on novel or book, sequel, snow"
-      ]
-    },
-    {
-      "tmdb_id": 1147572,
-      "imdb_id": "tt9077514",
-      "title": "Narnia: The Magician's Nephew",
-      "original_title": "Narnia: The Magician's Nephew",
-      "tagline": "Look beyond what you can see.",
-      "overview": "Two children discover a wood full of pools leading to other worlds. One takes them to a dead city beneath a dying sun, where they wake a queen who exterminated its population and accidentally bring her back to London.",
-      "poster": "/DuNa7LRXtUKaokpMUYTQX77lE7.jpg",
-      "backdrop": "/9qAgzcnMfuqIun0CBumMlCSmMAx.jpg",
-      "runtime": null,
-      "genres": [
-        "Fantasy",
-        "Adventure",
-        "Family"
-      ],
-      "category": "general",
-      "directors": [
-        "Greta Gerwig"
-      ],
-      "writers": [
-        "C. S. Lewis",
-        "Greta Gerwig"
-      ],
-      "cast": [
-        {
-          "name": "David McKenna",
-          "character": "Digory Kirke",
-          "photo": "/m3iSEe5F8oAQkE0kRN3LTqMTpG.jpg"
-        },
-        {
-          "name": "Beatrice Campbell",
-          "character": "Polly Plummer",
-          "photo": "/nzUTSc7KSPwnOo7tfRNDiFMWMgN.jpg"
-        },
-        {
-          "name": "Daniel Craig",
-          "character": "Andrew Ketterley",
-          "photo": "/iFerDZUmC5Fu26i4qI8xnUVEHc7.jpg"
-        },
-        {
-          "name": "Carey Mulligan",
-          "character": "Mabel Kirke",
-          "photo": "/iwVHhqoz5b62FR0SDpZ7wfsuTBI.jpg"
-        },
-        {
-          "name": "Emma Mackey",
-          "character": "Jadis / The White Witch",
-          "photo": "/l4JOGnGOAeZr3BQvAerFyvakrU0.jpg"
-        },
-        {
-          "name": "Meryl Streep",
-          "character": "Aslan (voice)",
-          "photo": "/g5cVxQBAQ3AXt3LhdBXtbbN47Uc.jpg"
-        },
-        {
-          "name": "Ciarán Hinds",
-          "character": "",
-          "photo": "/lyaKf0FipuiYWsVEQ5Nt0v5KwYx.jpg"
-        },
-        {
-          "name": "Kobna Holdbrook-Smith",
-          "character": "Frank",
-          "photo": "/6KNQjNWVdosnKAehV7FHpxQV2dD.jpg"
-        }
-      ],
-      "countries": [
-        "US",
-        "GB"
-      ],
-      "release": {
-        "date": "2027-02-10",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": "https://www.youtube.com/watch?v=rUDxKRL2MPU",
-      "match": 44,
-      "reasons": [
-        "You like Adventure & Fantasy",
-        "Starring Carey Mulligan (Wildwood)",
-        "Themes: based on novel or book"
       ]
     },
     {
@@ -1389,7 +1292,7 @@
         {
           "name": "Scarlett Johansson",
           "character": "Det. Julie Miller",
-          "photo": "/mjReG6rR7NPMEIWb1T4YWtV11ty.jpg"
+          "photo": "/2I2xAQmL87k5YswCnc4vHjpXxE0.jpg"
         },
         {
           "name": "Sasha Calle",
@@ -1441,6 +1344,88 @@
         "You like Horror",
         "Starring Scarlett Johansson (Ray Gunn)",
         "Themes: based on novel or book, supernatural, exorcism"
+      ]
+    },
+    {
+      "tmdb_id": 1147572,
+      "imdb_id": "tt9077514",
+      "title": "Narnia: The Magician's Nephew",
+      "original_title": "Narnia: The Magician's Nephew",
+      "tagline": "Look beyond what you can see.",
+      "overview": "Two children discover a wood full of pools leading to other worlds. One takes them to a dead city beneath a dying sun, where they wake a queen who exterminated its population and accidentally bring her back to London.",
+      "poster": "/DuNa7LRXtUKaokpMUYTQX77lE7.jpg",
+      "backdrop": "/9qAgzcnMfuqIun0CBumMlCSmMAx.jpg",
+      "runtime": 120,
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Family"
+      ],
+      "category": "general",
+      "directors": [
+        "Greta Gerwig"
+      ],
+      "writers": [
+        "C. S. Lewis",
+        "Greta Gerwig"
+      ],
+      "cast": [
+        {
+          "name": "David McKenna",
+          "character": "Digory Kirke",
+          "photo": "/m3iSEe5F8oAQkE0kRN3LTqMTpG.jpg"
+        },
+        {
+          "name": "Beatrice Campbell",
+          "character": "Polly Plummer",
+          "photo": "/nzUTSc7KSPwnOo7tfRNDiFMWMgN.jpg"
+        },
+        {
+          "name": "Daniel Craig",
+          "character": "Andrew Ketterley",
+          "photo": "/iFerDZUmC5Fu26i4qI8xnUVEHc7.jpg"
+        },
+        {
+          "name": "Carey Mulligan",
+          "character": "Mabel Kirke",
+          "photo": "/iwVHhqoz5b62FR0SDpZ7wfsuTBI.jpg"
+        },
+        {
+          "name": "Emma Mackey",
+          "character": "Jadis / The White Witch",
+          "photo": "/l4JOGnGOAeZr3BQvAerFyvakrU0.jpg"
+        },
+        {
+          "name": "Meryl Streep",
+          "character": "Aslan (voice)",
+          "photo": "/g5cVxQBAQ3AXt3LhdBXtbbN47Uc.jpg"
+        },
+        {
+          "name": "Ciarán Hinds",
+          "character": "",
+          "photo": "/lyaKf0FipuiYWsVEQ5Nt0v5KwYx.jpg"
+        },
+        {
+          "name": "Kobna Holdbrook-Smith",
+          "character": "Frank",
+          "photo": "/6KNQjNWVdosnKAehV7FHpxQV2dD.jpg"
+        }
+      ],
+      "countries": [
+        "US",
+        "GB"
+      ],
+      "release": {
+        "date": "2027-02-10",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": "https://www.youtube.com/watch?v=rUDxKRL2MPU",
+      "match": 42,
+      "reasons": [
+        "You like Action & Fantasy",
+        "Starring Carey Mulligan (Wildwood)",
+        "Themes: based on novel or book"
       ]
     },
     {
@@ -1523,6 +1508,85 @@
       "reasons": [
         "You like Adventure & Animation",
         "Themes: sequel, snow"
+      ]
+    },
+    {
+      "tmdb_id": 1324923,
+      "imdb_id": "tt36495786",
+      "title": "A Quiet Place Part III",
+      "original_title": "A Quiet Place Part III",
+      "tagline": "",
+      "overview": "The third installment in the franchise. Plot TBA.",
+      "poster": "/37XcaePjgtaga0gB3dFNSc7QnuS.jpg",
+      "backdrop": "/t9FIKABadNBLQaHTu3jnmT5tnhL.jpg",
+      "runtime": null,
+      "genres": [
+        "Horror",
+        "Science Fiction",
+        "Thriller"
+      ],
+      "category": "horror",
+      "directors": [
+        "John Krasinski"
+      ],
+      "writers": [
+        "John Krasinski"
+      ],
+      "cast": [
+        {
+          "name": "Emily Blunt",
+          "character": "Evelyn Abbott",
+          "photo": "/5nCSG5TL1bP1geD8aaBfaLnLLCD.jpg"
+        },
+        {
+          "name": "Cillian Murphy",
+          "character": "Emmett",
+          "photo": "/llkbyWKwpfowZ6C8peBjIV9jj99.jpg"
+        },
+        {
+          "name": "Noah Jupe",
+          "character": "Marcus Abbott",
+          "photo": "/xbswZN0SHgeCbyo5GQ0xfZKH3vs.jpg"
+        },
+        {
+          "name": "Millicent Simmonds",
+          "character": "Regan Abbott",
+          "photo": "/clNmG7JlsI5qZTVjYoXiGZ3Pvbq.jpg"
+        },
+        {
+          "name": "Jack O'Connell",
+          "character": "",
+          "photo": "/nctU4J8TwlX6vrPuxnL8epmDjWW.jpg"
+        },
+        {
+          "name": "Jason Clarke",
+          "character": "",
+          "photo": "/quH4y2dto3UAgZOfaM0QriyRLPN.jpg"
+        },
+        {
+          "name": "Katy O'Brian",
+          "character": "",
+          "photo": "/b7i6dQrHhCYu4Z9bgaXO5U2hrgP.jpg"
+        },
+        {
+          "name": "Alex Wolff",
+          "character": "Reuben",
+          "photo": "/7PMu5zFOEH7PqFDzrKThgKD4Ndf.jpg"
+        }
+      ],
+      "countries": [
+        "US"
+      ],
+      "release": {
+        "date": "2027-07-28",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": null,
+      "match": 40,
+      "reasons": [
+        "You like Science Fiction & Horror",
+        "Themes: sequel"
       ]
     },
     {
@@ -1685,85 +1749,6 @@
       ]
     },
     {
-      "tmdb_id": 1668499,
-      "imdb_id": "tt42575634",
-      "title": "Vertiginous",
-      "original_title": "Le Vertige",
-      "tagline": "",
-      "overview": "Jacques goes to his friend Bruno's house to tell him some big news: the entire human race is living in a simulation...",
-      "poster": "/qO8nc3cSjzGduaC0deh8gBRKK9Z.jpg",
-      "backdrop": "/hMKAPLiacrrqRXlHGMyyIosfjzr.jpg",
-      "runtime": 67,
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Science Fiction"
-      ],
-      "category": "animation",
-      "directors": [
-        "Quentin Dupieux"
-      ],
-      "writers": [
-        "Quentin Dupieux"
-      ],
-      "cast": [
-        {
-          "name": "Alain Chabat",
-          "character": "Jacky (voice)",
-          "photo": "/xRjymE6LIJd0useKWN2R1WgKDRy.jpg"
-        },
-        {
-          "name": "Jonathan Cohen",
-          "character": "Bruno Moulin (voice)",
-          "photo": "/T7ucGNWUDsRRXrjjVfY3uhPfMq.jpg"
-        },
-        {
-          "name": "Anaïs Demoustier",
-          "character": "Fabienne Moulin / Claude Moulin (voice)",
-          "photo": "/kObYOu3UYkNcQGg1gnl4xitwhNc.jpg"
-        },
-        {
-          "name": "Jean-Marie Winling",
-          "character": "Christophe Bourgeois (voice)",
-          "photo": "/hrkiE87qncbrKfBznqkL8PzJqDx.jpg"
-        },
-        {
-          "name": "Jean-Christophe Le Guennan",
-          "character": "Old Man (voice)",
-          "photo": null
-        },
-        {
-          "name": "Oscar Vercken de Vreuschmen",
-          "character": "Child 1 (voice)",
-          "photo": null
-        },
-        {
-          "name": "Coco Dupieux",
-          "character": "Child 2 (voice)",
-          "photo": null
-        },
-        {
-          "name": "Anna-Marie Filippi",
-          "character": "Homeless (voice)",
-          "photo": null
-        }
-      ],
-      "countries": [
-        "FR"
-      ],
-      "release": {
-        "date": "2026-12-16",
-        "type": "Cinema (limited)",
-        "where": "CH"
-      },
-      "trailer": null,
-      "match": 39,
-      "reasons": [
-        "You like Science Fiction & Animation",
-        "Themes: new york city"
-      ]
-    },
-    {
       "tmdb_id": 1805281,
       "imdb_id": "tt51914144",
       "title": "Kamen Rider Shinobi: Final NinPOW!!!",
@@ -1832,6 +1817,84 @@
       ]
     },
     {
+      "tmdb_id": 1290379,
+      "imdb_id": "tt32367444",
+      "title": "Road House 2",
+      "original_title": "Road House 2",
+      "tagline": "",
+      "overview": "When a former lover's desperate plea sends him across the globe to track down his former mentor — her father — Dalton is pulled into a lethal underground tournament where the only rule is survival.",
+      "poster": "/9De4Y41RcC4xMrqj5u86CQInSCz.jpg",
+      "backdrop": "/kb2qV80l71WaXv9P70Aax1Hje9w.jpg",
+      "runtime": 100,
+      "genres": [
+        "Action"
+      ],
+      "category": "general",
+      "directors": [
+        "Ilya Naishuller"
+      ],
+      "writers": [
+        "Will Beall",
+        "R. Lance Hill"
+      ],
+      "cast": [
+        {
+          "name": "Jake Gyllenhaal",
+          "character": "Dalton",
+          "photo": "/ct2Gh2sJSxd4yaMrSsqSt1HpIC3.jpg"
+        },
+        {
+          "name": "Dave Bautista",
+          "character": "",
+          "photo": "/snk6JiXOOoRjPtHU5VMoy6qbd32.jpg"
+        },
+        {
+          "name": "Leila George",
+          "character": "Jessie",
+          "photo": "/s46DMiPDGSMq6qad5TL8mG5qfdy.jpg"
+        },
+        {
+          "name": "Aldis Hodge",
+          "character": "",
+          "photo": "/enDU0pemco1mFxxdLKUzWakC6sk.jpg"
+        },
+        {
+          "name": "Peter Sarsgaard",
+          "character": "",
+          "photo": "/5UANyM4co2nwYPgSEmGeNlZRm7V.jpg"
+        },
+        {
+          "name": "Rob Delaney",
+          "character": "",
+          "photo": "/xirfT1znRkkughLiPemKu3NhkKQ.jpg"
+        },
+        {
+          "name": "Andrew Bachelor",
+          "character": "",
+          "photo": "/dReXjimiVOydELw2ASQwRcStkbo.jpg"
+        },
+        {
+          "name": "Iko Uwais",
+          "character": "",
+          "photo": "/9WngJ2lOCy3UczLv3L2JRZvX0UM.jpg"
+        }
+      ],
+      "countries": [
+        "US"
+      ],
+      "release": {
+        "date": "2027-03-31",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": null,
+      "match": 36,
+      "reasons": [
+        "You like Action",
+        "Themes: sequel, reboot"
+      ]
+    },
+    {
       "tmdb_id": 1421903,
       "imdb_id": "tt35514120",
       "title": "Werwulf",
@@ -1840,7 +1903,7 @@
       "overview": "A harrowing tale of devotion, damnation and the devil within.",
       "poster": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
       "backdrop": "/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
-      "runtime": 121,
+      "runtime": 120,
       "genres": [
         "Horror"
       ],
@@ -1927,8 +1990,8 @@
       ],
       "category": "general",
       "directors": [
-        "Eleanor Wilson",
-        "Alex Huston Fischer"
+        "Alex Huston Fischer",
+        "Eleanor Wilson"
       ],
       "writers": [
         "Ursula Wills-Jones",
@@ -1944,7 +2007,7 @@
         {
           "name": "Alexander Skarsgård",
           "character": "The Wicker Husband",
-          "photo": "/6VNNddrSrIVgdzhXr4Zg89gmOzY.jpg"
+          "photo": "/yOzQcgu2y1ABr7azSCRqFxBMFdq.jpg"
         },
         {
           "name": "Peter Dinklage",
@@ -2078,73 +2141,80 @@
       ]
     },
     {
-      "tmdb_id": 920167,
-      "imdb_id": "tt31970593",
-      "title": "Witch on the Holy Night",
-      "original_title": "魔法使いの夜",
-      "tagline": "",
-      "overview": "Aoko Aozaki, an ordinary high school girl, is actually a Magician who lives in the modern world...though she is still only an apprentice. As she spends her days living alongside her housemate, Alice Kuonji, striving to become a full-fledged Magician...she meets a boy, beginning of one young girl's story — the tale of a Witch.",
-      "poster": "/iJtcWNvcTPgfzJP1k0U7fbQ1HDZ.jpg",
-      "backdrop": "/eTs5EnaQtnMDfwawMFDoVZLs7Fp.jpg",
-      "runtime": null,
+      "tmdb_id": 1214368,
+      "imdb_id": "tt9598520",
+      "title": "Golmaal 5",
+      "original_title": "गोलमाल ५",
+      "tagline": "Five friends. One dream. A whole lot of chaos!",
+      "overview": "Gopal, Madhav, Lucky, Laxman and the boys reunite for a brand-new adventure with their wives and pets.",
+      "poster": "/c6AME5gEwnEyEaoz7rwuMs6N7aN.jpg",
+      "backdrop": null,
+      "runtime": 150,
       "genres": [
-        "Animation",
-        "Fantasy",
-        "Drama"
+        "Action",
+        "Comedy",
+        "Horror"
       ],
-      "category": "animation",
+      "category": "horror",
       "directors": [
-        "Hikaru Kondou",
-        "Masaru Takeuchi"
+        "Rohit Shetty"
       ],
-      "writers": [
-        "Kinoko Nasu"
-      ],
+      "writers": [],
       "cast": [
         {
-          "name": "Haruka Tomatsu",
-          "character": "Aoko Aozaki (voice)",
-          "photo": "/geVvuA2zMGE5xzfc20aDelJSelu.jpg"
+          "name": "Ajay Devgn",
+          "character": "Gopal Kumar Santoshi",
+          "photo": "/vnHQQFzTjJ0sv14DGMIoKa3qTxN.jpg"
         },
         {
-          "name": "Kana Hanazawa",
-          "character": "Alice Kuonji (voice)",
-          "photo": "/mXdG6dBVQPJE7c1bnN72DHigP6F.jpg"
+          "name": "Akshay Kumar",
+          "character": "Bala Bhau",
+          "photo": "/sR8nASRtTpiwXqkFHjG2jdRBZ7a.jpg"
         },
         {
-          "name": "Yusuke Kobayashi",
-          "character": "Sojuro Shizuki (voice)",
-          "photo": "/y4ukKDSobZJNuB4H3k89hkrKCDC.jpg"
+          "name": "Arshad Warsi",
+          "character": "Madhav Singh Ghai",
+          "photo": "/1Hv35hhpfwNXNm0DqJxpfNJt1q.jpg"
         },
         {
-          "name": "Shohei Kajikawa",
-          "character": "Housuke Kinomi (voice)",
-          "photo": "/yZccGkTo1lgdnDzBAH94B3i6ig5.jpg"
+          "name": "Kunal Kemmu",
+          "character": "Laxman",
+          "photo": "/b14MYOFVeebBGyD2Zr86DIMNH0h.jpg"
         },
         {
-          "name": "Chika Anzai",
-          "character": "Kojika Kumari (voice)",
-          "photo": "/lk3Az9O67qrXR69rctwDDHWqi9d.jpg"
+          "name": "Shreyas Talpade",
+          "character": "Laxman",
+          "photo": "/rKORFoIrI4GlcIfzzyVwCQNL9no.jpg"
         },
         {
-          "name": "Toshinari Fukamachi",
-          "character": "Tobimaru Tsukiji (voice)",
-          "photo": "/o7BCrhWApisvlVSsb9JAVVCNW5M.jpg"
+          "name": "Tusshar Kapoor",
+          "character": "Lucky Gill",
+          "photo": "/5ApUsEt56R0SVQMu11fbmUSHCIi.jpg"
+        },
+        {
+          "name": "Sharman Joshi",
+          "character": "Laxman",
+          "photo": "/mQr8ynFFVq08qgQ4aSNl5B0ko8v.jpg"
+        },
+        {
+          "name": "Priyamani",
+          "character": "",
+          "photo": "/grcW2eMm77Q2Kj1xX0HvZlRpGRR.jpg"
         }
       ],
       "countries": [
-        "JP"
+        "IN"
       ],
       "release": {
-        "date": "2027-01-26",
-        "type": "Cinema",
-        "where": "CH"
+        "date": "2027-01-08",
+        "type": "Release",
+        "where": "World"
       },
-      "trailer": "https://www.youtube.com/watch?v=r0YiGg2e15Q",
+      "trailer": null,
       "match": 33,
       "reasons": [
-        "You like Animation & Fantasy",
-        "Themes: witch, magic, supernatural"
+        "You like Action & Horror",
+        "Themes: haunted house"
       ]
     },
     {
@@ -2227,6 +2297,76 @@
       ]
     },
     {
+      "tmdb_id": 920167,
+      "imdb_id": "tt31970593",
+      "title": "Witch on the Holy Night",
+      "original_title": "魔法使いの夜",
+      "tagline": "",
+      "overview": "Aoko Aozaki, an ordinary high school girl, is actually a Magician who lives in the modern world...though she is still only an apprentice. As she spends her days living alongside her housemate, Alice Kuonji, striving to become a full-fledged Magician...she meets a boy, beginning of one young girl's story — the tale of a Witch.",
+      "poster": "/iJtcWNvcTPgfzJP1k0U7fbQ1HDZ.jpg",
+      "backdrop": "/eTs5EnaQtnMDfwawMFDoVZLs7Fp.jpg",
+      "runtime": null,
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Drama"
+      ],
+      "category": "animation",
+      "directors": [
+        "Hikaru Kondou",
+        "Masaru Takeuchi"
+      ],
+      "writers": [
+        "Kinoko Nasu"
+      ],
+      "cast": [
+        {
+          "name": "Haruka Tomatsu",
+          "character": "Aoko Aozaki (voice)",
+          "photo": "/geVvuA2zMGE5xzfc20aDelJSelu.jpg"
+        },
+        {
+          "name": "Kana Hanazawa",
+          "character": "Alice Kuonji (voice)",
+          "photo": "/mXdG6dBVQPJE7c1bnN72DHigP6F.jpg"
+        },
+        {
+          "name": "Yusuke Kobayashi",
+          "character": "Sojuro Shizuki (voice)",
+          "photo": "/y4ukKDSobZJNuB4H3k89hkrKCDC.jpg"
+        },
+        {
+          "name": "Shohei Kajikawa",
+          "character": "Housuke Kinomi (voice)",
+          "photo": "/yZccGkTo1lgdnDzBAH94B3i6ig5.jpg"
+        },
+        {
+          "name": "Chika Anzai",
+          "character": "Kojika Kumari (voice)",
+          "photo": "/lk3Az9O67qrXR69rctwDDHWqi9d.jpg"
+        },
+        {
+          "name": "Toshinari Fukamachi",
+          "character": "Tobimaru Tsukiji (voice)",
+          "photo": "/o7BCrhWApisvlVSsb9JAVVCNW5M.jpg"
+        }
+      ],
+      "countries": [
+        "JP"
+      ],
+      "release": {
+        "date": "2027-01-26",
+        "type": "Cinema",
+        "where": "CH"
+      },
+      "trailer": "https://www.youtube.com/watch?v=r0YiGg2e15Q",
+      "match": 33,
+      "reasons": [
+        "You like Animation & Fantasy",
+        "Themes: witch, magic, supernatural"
+      ]
+    },
+    {
       "tmdb_id": 1439881,
       "imdb_id": "tt37340919",
       "title": "Imposters",
@@ -2303,83 +2443,6 @@
       "match": 32,
       "reasons": [
         "You like Science Fiction & Horror"
-      ]
-    },
-    {
-      "tmdb_id": 1214368,
-      "imdb_id": "tt9598520",
-      "title": "Golmaal 5",
-      "original_title": "गोलमाल ५",
-      "tagline": "Five friends. One dream. A whole lot of chaos!",
-      "overview": "Gopal, Madhav, Lucky, Laxman and the boys reunite for a brand-new adventure with their wives and pets.",
-      "poster": "/c6AME5gEwnEyEaoz7rwuMs6N7aN.jpg",
-      "backdrop": null,
-      "runtime": 150,
-      "genres": [
-        "Action",
-        "Comedy",
-        "Horror"
-      ],
-      "category": "horror",
-      "directors": [
-        "Rohit Shetty"
-      ],
-      "writers": [],
-      "cast": [
-        {
-          "name": "Ajay Devgn",
-          "character": "Gopal Kumar Santoshi",
-          "photo": "/vnHQQFzTjJ0sv14DGMIoKa3qTxN.jpg"
-        },
-        {
-          "name": "Akshay Kumar",
-          "character": "Bala Bhau",
-          "photo": "/sR8nASRtTpiwXqkFHjG2jdRBZ7a.jpg"
-        },
-        {
-          "name": "Arshad Warsi",
-          "character": "Madhav Singh Ghai",
-          "photo": "/1Hv35hhpfwNXNm0DqJxpfNJt1q.jpg"
-        },
-        {
-          "name": "Kunal Kemmu",
-          "character": "Laxman",
-          "photo": "/b14MYOFVeebBGyD2Zr86DIMNH0h.jpg"
-        },
-        {
-          "name": "Shreyas Talpade",
-          "character": "Laxman",
-          "photo": "/rKORFoIrI4GlcIfzzyVwCQNL9no.jpg"
-        },
-        {
-          "name": "Tusshar Kapoor",
-          "character": "Lucky Gill",
-          "photo": "/5ApUsEt56R0SVQMu11fbmUSHCIi.jpg"
-        },
-        {
-          "name": "Sharman Joshi",
-          "character": "Laxman",
-          "photo": "/mQr8ynFFVq08qgQ4aSNl5B0ko8v.jpg"
-        },
-        {
-          "name": "Priyamani",
-          "character": "",
-          "photo": "/grcW2eMm77Q2Kj1xX0HvZlRpGRR.jpg"
-        }
-      ],
-      "countries": [
-        "IN"
-      ],
-      "release": {
-        "date": "2027-01-08",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": null,
-      "match": 32,
-      "reasons": [
-        "You like Action & Horror",
-        "Themes: haunted house"
       ]
     },
     {
@@ -2699,6 +2762,87 @@
       ]
     },
     {
+      "tmdb_id": 1828176,
+      "imdb_id": null,
+      "title": "Detective Conan: The Two Great Detectives",
+      "original_title": "名探偵コナン ふたりの名探偵",
+      "tagline": "",
+      "overview": "The 31st installment in the Detective Conan film series. Plot TBA.",
+      "poster": "/ny5VyHOKKSQtATAbywhIMhps3Lg.jpg",
+      "backdrop": "/gvzk4ccS3vicAqwBhNfoQcBbvnL.jpg",
+      "runtime": null,
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Crime",
+        "Romance"
+      ],
+      "category": "animation",
+      "directors": [
+        "Yuzuru Tachikawa"
+      ],
+      "writers": [
+        "Yuzuru Tachikawa",
+        "Gosho Aoyama"
+      ],
+      "cast": [
+        {
+          "name": "Minami Takayama",
+          "character": "Conan Edogawa (voice)",
+          "photo": "/4Gunxt2UWnAX74ZoXKtqK2rI0e.jpg"
+        },
+        {
+          "name": "Kappei Yamaguchi",
+          "character": "Shinichi Kudo (voice)",
+          "photo": "/mJyxKRZxLv9D7LH5KcNSkjSKYOB.jpg"
+        },
+        {
+          "name": "Akemi Okamura",
+          "character": "Ran Mouri (voice)",
+          "photo": "/qEwVfsrA23SCzRZMSlghw2sHctQ.jpg"
+        },
+        {
+          "name": "Rikiya Koyama",
+          "character": "Kogoro Mouri (voice)",
+          "photo": "/hsZm87BORLpzhaycBaWOD5xpjVC.jpg"
+        },
+        {
+          "name": "Megumi Hayashibara",
+          "character": "Ai Haibara (voice)",
+          "photo": "/3Alm4pmBIxpeeh0Sdippxdbkpne.jpg"
+        },
+        {
+          "name": "Ikue Otani",
+          "character": "Mitsuhiko Tsuburaya (voice)",
+          "photo": "/my8LBLQ4MsK4hRz1PAATIqtieaI.jpg"
+        },
+        {
+          "name": "Wataru Takagi",
+          "character": "Wataru Takagi / Genta Kojima (voice)",
+          "photo": "/amccLvyTl5JP7T9F05BojgQedNw.jpg"
+        },
+        {
+          "name": "Naoko Matsui",
+          "character": "Sonoko Suzuki (voice)",
+          "photo": "/xtBpoWzP90fY2od1Y90D83mMZ2G.jpg"
+        }
+      ],
+      "countries": [
+        "JP"
+      ],
+      "release": {
+        "date": "2027-04-16",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": null,
+      "match": 29,
+      "reasons": [
+        "You like Animation & Mystery",
+        "Themes: detective, based on manga, anime"
+      ]
+    },
+    {
       "tmdb_id": 1440769,
       "imdb_id": "tt35935357",
       "title": "The Beekeeper 2",
@@ -2780,84 +2924,81 @@
       ]
     },
     {
-      "tmdb_id": 1828176,
-      "imdb_id": null,
-      "title": "Detective Conan: The Two Great Detectives",
-      "original_title": "名探偵コナン ふたりの名探偵",
-      "tagline": "",
-      "overview": "The 31st installment in the Detective Conan film series. Plot TBA.",
-      "poster": "/ny5VyHOKKSQtATAbywhIMhps3Lg.jpg",
-      "backdrop": "/gvzk4ccS3vicAqwBhNfoQcBbvnL.jpg",
+      "tmdb_id": 1378760,
+      "imdb_id": "tt34346117",
+      "title": "Painter",
+      "original_title": "Painter",
+      "tagline": "Family fights together.",
+      "overview": "Painter, a young woman raised in the unforgiving hills of Appalachia, was molded by her adoptive father Henry into a survivor—tough, cunning, and relentless. When he's kidnapped, she's pulled into a high-stakes world of international espionage, where the clock is ticking and saving him will take every ruthless skill she has ever learned.",
+      "poster": "/l9bdGXAu3DYvGoFPV7jcgyu5Z78.jpg",
+      "backdrop": "/lDQi9h8IAJSQs590D6FCaMs4ZjS.jpg",
       "runtime": null,
       "genres": [
-        "Animation",
-        "Mystery",
-        "Crime",
-        "Romance"
+        "Action",
+        "Thriller"
       ],
-      "category": "animation",
+      "category": "general",
       "directors": [
-        "Yuzuru Tachikawa"
+        "Garrett Warren"
       ],
       "writers": [
-        "Yuzuru Tachikawa",
-        "Gosho Aoyama"
+        "Derek Kolstad"
       ],
       "cast": [
         {
-          "name": "Minami Takayama",
-          "character": "Conan Edogawa (voice)",
-          "photo": "/4Gunxt2UWnAX74ZoXKtqK2rI0e.jpg"
+          "name": "Amber Midthunder",
+          "character": "Painter",
+          "photo": "/f8VWGyaIS38NkDIzQ2hapXKt0N5.jpg"
         },
         {
-          "name": "Kappei Yamaguchi",
-          "character": "Shinichi Kudo (voice)",
-          "photo": "/mJyxKRZxLv9D7LH5KcNSkjSKYOB.jpg"
+          "name": "Walton Goggins",
+          "character": "Henry",
+          "photo": "/5lcVMJbWrNDFiWa1WxK4oR8zwev.jpg"
         },
         {
-          "name": "Akemi Okamura",
-          "character": "Ran Mouri (voice)",
-          "photo": "/qEwVfsrA23SCzRZMSlghw2sHctQ.jpg"
+          "name": "Claes Bang",
+          "character": "",
+          "photo": "/w6kux5RIVfaGwHTb3yiDbaNHBPh.jpg"
         },
         {
-          "name": "Rikiya Koyama",
-          "character": "Kogoro Mouri (voice)",
-          "photo": "/hsZm87BORLpzhaycBaWOD5xpjVC.jpg"
+          "name": "Florian Munteanu",
+          "character": "",
+          "photo": "/lE26A169mjuwW5x0zx2wW9Q9o2w.jpg"
         },
         {
-          "name": "Megumi Hayashibara",
-          "character": "Ai Haibara (voice)",
-          "photo": "/3Alm4pmBIxpeeh0Sdippxdbkpne.jpg"
+          "name": "Daniel Bernhardt",
+          "character": "",
+          "photo": "/3BLz32inDr1jznU6pKQmh20zfhK.jpg"
         },
         {
-          "name": "Ikue Otani",
-          "character": "Mitsuhiko Tsuburaya (voice)",
-          "photo": "/my8LBLQ4MsK4hRz1PAATIqtieaI.jpg"
+          "name": "Ving Rhames",
+          "character": "",
+          "photo": "/tOVDvu1EQP78AwaUw6uh1wN818E.jpg"
         },
         {
-          "name": "Wataru Takagi",
-          "character": "Wataru Takagi / Genta Kojima (voice)",
-          "photo": "/amccLvyTl5JP7T9F05BojgQedNw.jpg"
+          "name": "Matthew Needham",
+          "character": "",
+          "photo": "/sZHT2xFtnBawU3DoaWZACSv15gX.jpg"
         },
         {
-          "name": "Naoko Matsui",
-          "character": "Sonoko Suzuki (voice)",
-          "photo": "/xtBpoWzP90fY2od1Y90D83mMZ2G.jpg"
+          "name": "Joshua Orpin",
+          "character": "",
+          "photo": "/bTrkIvIuacHyfWT9FzGvFFw0aCt.jpg"
         }
       ],
       "countries": [
-        "JP"
+        "US"
       ],
       "release": {
-        "date": "2027-04-16",
+        "date": "2027-01-15",
         "type": "Release",
         "where": "World"
       },
-      "trailer": null,
+      "trailer": "https://www.youtube.com/watch?v=Dp2OqbNz9yQ",
       "match": 28,
       "reasons": [
-        "You like Animation & Mystery",
-        "Themes: detective, based on manga, anime"
+        "You like Action & Thriller",
+        "Themes: rescue mission"
       ]
     },
     {
@@ -2927,12 +3068,12 @@
         "CA"
       ],
       "release": {
-        "date": "2027-02-25",
+        "date": "2027-08-19",
         "type": "Release",
         "where": "World"
       },
       "trailer": null,
-      "match": 27,
+      "match": 28,
       "reasons": [
         "You like Horror",
         "Themes: friendship, friends"
@@ -2946,7 +3087,7 @@
       "tagline": "",
       "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
       "poster": "/74fHULlTBMGGLusfFBVAkMAZbce.jpg",
-      "backdrop": "/tInyP783MTHruydmJMSo7mfag1U.jpg",
+      "backdrop": "/v8azR1MSD7f7kzEasyhwXST5DkA.jpg",
       "runtime": 197,
       "genres": [
         "Action",
@@ -3015,165 +3156,6 @@
       "match": 26,
       "reasons": [
         "You like Action & Thriller"
-      ]
-    },
-    {
-      "tmdb_id": 1827631,
-      "imdb_id": "tt43715290",
-      "title": "Navoria",
-      "original_title": "நவோரியா",
-      "tagline": "The Game For Life",
-      "overview": "Adhi and his friends travel to their native place and enter a mountainous cave, where they discover mystical elements and a Yogi who tells them they've been chosen for a mission by a force called Navoria.",
-      "poster": "/6dYxa367Qr54DWG0tm4obv6G9k6.jpg",
-      "backdrop": null,
-      "runtime": null,
-      "genres": [
-        "Adventure",
-        "Comedy",
-        "Fantasy"
-      ],
-      "category": "general",
-      "directors": [
-        "Chimbu Deven"
-      ],
-      "writers": [
-        "Chimbu Deven",
-        "Mohan Rajan",
-        "Muthamil"
-      ],
-      "cast": [
-        {
-          "name": "Vimal",
-          "character": "Adhi",
-          "photo": "/qEdTjIrjdECJs29FoU0DuS3Monu.jpg"
-        },
-        {
-          "name": "Ann Sheetal",
-          "character": "Abhi",
-          "photo": "/jP7db4QAGgfZoQ51N4cAaKywJEd.jpg"
-        },
-        {
-          "name": "Aari Arjuna",
-          "character": "Gowthama Rajarajan",
-          "photo": "/y6jpT7JzjTiKQhoY2iWzohekO8f.jpg"
-        },
-        {
-          "name": "Balasaravanan",
-          "character": "Prem",
-          "photo": "/1Hyg5Src1SQnVw9E3g0QHMUydVx.jpg"
-        },
-        {
-          "name": "Nizhalgal Ravi",
-          "character": "Siththar",
-          "photo": "/g62k2PPCRcet0PhagJxS3rFTpdK.jpg"
-        },
-        {
-          "name": "Thambi Ramaiah",
-          "character": "Mama",
-          "photo": "/murNGZdySdA7uKgLBeMwOK4wEdg.jpg"
-        },
-        {
-          "name": "Vadivukarasi",
-          "character": "",
-          "photo": "/cGfFXJ20h1KECAzSPfo7zURtdqI.jpg"
-        },
-        {
-          "name": "Balaji Sakthivel",
-          "character": "Malaimuzhungi",
-          "photo": "/d4j8H4uYjQMTRMxw8CIN9igIE7.jpg"
-        }
-      ],
-      "countries": [
-        "IN"
-      ],
-      "release": {
-        "date": "2027-01-01",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": null,
-      "match": 26,
-      "reasons": [
-        "You like Adventure & Fantasy"
-      ]
-    },
-    {
-      "tmdb_id": 1788516,
-      "imdb_id": "tt45381855",
-      "title": "Angel Street",
-      "original_title": "Улица ангела",
-      "tagline": "",
-      "overview": "Angel Street is a heartwarming story about the miracles we often overlook in everyday life. For five centuries, an Angel has faithfully watched over a single street. But when he comes to believe that people no longer need him—too absorbed in their daily worries to hear his voice—he makes an extraordinary decision. Entrusting his powers to a young boy, the Angel sets out to experience life as a human for three days.",
-      "poster": "/bTFUjfBwqKjpbujTFO7uzTTzvMg.jpg",
-      "backdrop": null,
-      "runtime": 90,
-      "genres": [
-        "Family",
-        "Adventure"
-      ],
-      "category": "general",
-      "directors": [
-        "Alexandr Kovtunets"
-      ],
-      "writers": [
-        "Alexandr Kovtunets",
-        "Alexey Kovtunets",
-        "Artem Vitkin"
-      ],
-      "cast": [
-        {
-          "name": "Alexandr Kovtunets",
-          "character": "",
-          "photo": "/ttRaLtyO5sqobASlwc0G1kTB1bK.jpg"
-        },
-        {
-          "name": "Alexey Kovtunets",
-          "character": "",
-          "photo": null
-        },
-        {
-          "name": "Sofya Nikolaeva",
-          "character": "",
-          "photo": "/utPEXjabGVToheV8Alc73FxSQIK.jpg"
-        },
-        {
-          "name": "Zara Bagirova",
-          "character": "",
-          "photo": null
-        },
-        {
-          "name": "Mariya Mironova",
-          "character": "",
-          "photo": "/sS1KCWTpIi0wPqrzSoiBxeeG3nW.jpg"
-        },
-        {
-          "name": "Timur Batrutdinov",
-          "character": "",
-          "photo": "/lcSD27vmAPtKimx2Iw2UX6xMsTg.jpg"
-        },
-        {
-          "name": "Ivan Okhlobystin",
-          "character": "",
-          "photo": "/5aJPa5hQsUxuRvSmU2k8KUR56Tk.jpg"
-        },
-        {
-          "name": "Alexander Samoylenko",
-          "character": "",
-          "photo": "/udIlqbPuW7SNUHw0q6i6YYJkU2S.jpg"
-        }
-      ],
-      "countries": [
-        "RU"
-      ],
-      "release": {
-        "date": "2027-04-29",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": null,
-      "match": 25,
-      "reasons": [
-        "You like Adventure & Family"
       ]
     }
   ]
