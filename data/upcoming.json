@@ -1,6 +1,6 @@
 {
   "home_country": "CH",
-  "generated": "2026-12-17T10:57:18.353Z",
+  "generated": "2026-12-18T10:31:14.637Z",
   "movies": [
     {
       "tmdb_id": 1417668,
@@ -89,7 +89,7 @@
       "original_title": "Man of Tomorrow",
       "tagline": "",
       "overview": "Superman and Lex Luthor find themselves forced to work together—to a certain degree—against a much, much bigger threat when Brainiac sets his sights on Earth.",
-      "poster": "/YUy9hmpzUbXABAvag8zR9y5dSL.jpg",
+      "poster": "/fHVozzFtGFlD3Lq6aX9moefg26L.jpg",
       "backdrop": "/lX2TpAZxdIus6cnMCDBOrs96NBY.jpg",
       "runtime": null,
       "genres": [
@@ -120,7 +120,7 @@
         {
           "name": "Rachel Brosnahan",
           "character": "Lois Lane",
-          "photo": "/rO0QB7J89EpS4LmPWR2Zg5Qd6vY.jpg"
+          "photo": "/piB7t3ykZaylYTRoyK46FknyF2p.jpg"
         },
         {
           "name": "Lars Eidinger",
@@ -245,80 +245,6 @@
       ]
     },
     {
-      "tmdb_id": 1461519,
-      "imdb_id": "tt37788431",
-      "title": "A Minecraft Movie Squared",
-      "original_title": "A Minecraft Movie Squared",
-      "tagline": "",
-      "overview": "The second installment in the franchise. Plot TBA.",
-      "poster": "/dTlFgQFiILG6stHBhXMDXblgdCw.jpg",
-      "backdrop": "/Aas6zyCznVr9V175xLB59YroQ9Q.jpg",
-      "runtime": null,
-      "genres": [
-        "Family",
-        "Fantasy",
-        "Comedy",
-        "Adventure"
-      ],
-      "category": "general",
-      "directors": [
-        "Jared Hess"
-      ],
-      "writers": [
-        "Jared Hess",
-        "Chris Galletta"
-      ],
-      "cast": [
-        {
-          "name": "Jason Momoa",
-          "character": "Garrett",
-          "photo": "/rsdpJXHtKDq4oAlWQyF01N4neBV.jpg"
-        },
-        {
-          "name": "Jack Black",
-          "character": "Steve",
-          "photo": "/rtCx0fiYxJVhzXXdwZE2XRTfIKE.jpg"
-        },
-        {
-          "name": "Kirsten Dunst",
-          "character": "Alex",
-          "photo": "/yhLKGjuiMMdbGnFrR8AREkCZcVF.jpg"
-        },
-        {
-          "name": "Danielle Brooks",
-          "character": "Dawn",
-          "photo": "/hwrMFbcALcqrV7S2pRP9C5BXrU0.jpg"
-        },
-        {
-          "name": "Matt Berry",
-          "character": "",
-          "photo": "/1UCAuXgzQfeANlLnZFVSuq0OFhR.jpg"
-        },
-        {
-          "name": "Jennifer Coolidge",
-          "character": "Vice Principal Marlene",
-          "photo": "/hcpbV0dY4ZJxmZi1WcAWe8euqV2.jpg"
-        }
-      ],
-      "countries": [
-        "US",
-        "SE"
-      ],
-      "release": {
-        "date": "2027-07-22",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": null,
-      "match": 61,
-      "reasons": [
-        "You like Adventure & Fantasy",
-        "Starring Jason Momoa (Dune: Part Three)",
-        "Starring Matt Berry (Ray Gunn)",
-        "Themes: friendship, portal, sequel"
-      ]
-    },
-    {
       "tmdb_id": 1300926,
       "imdb_id": "tt32557122",
       "title": "The Angry Birds Movie 3",
@@ -400,10 +326,167 @@
         "where": "World"
       },
       "trailer": "https://www.youtube.com/watch?v=FjYzudbOzlY",
-      "match": 60,
+      "match": 61,
       "reasons": [
         "You like Science Fiction & Adventure",
         "Themes: spider, sequel, family"
+      ]
+    },
+    {
+      "tmdb_id": 1695893,
+      "imdb_id": "tt34424243",
+      "title": "Mobile Suit Gundam SEED FREEDOM ZERO",
+      "original_title": "機動戦士ガンダムSEED FREEDOM ZERO",
+      "tagline": "Who was that anger for?",
+      "overview": "After the collapse of the Destiny Plan proposed by Dullindal, Cagalli has been working to bring about a peaceful new order by establishing a global peace monitoring agency called COMPS (pronounced \"Compass\"). In C.E.74, the great war is over but Shinn has yet to decide what course he should follow. When a mobile suit that survived many past battlefields is stolen from COMPS's temporary base on Onogoro Island, Shinn and his comrades once again throw themselves into battle.",
+      "poster": "/b3jkbA0cmpMQxxNh5bKrKNpq8Y8.jpg",
+      "backdrop": "/z6HZ6lLu37UEz6cYmbD3dF1Wo7Z.jpg",
+      "runtime": null,
+      "genres": [
+        "Science Fiction",
+        "Animation",
+        "Action",
+        "Drama"
+      ],
+      "category": "animation",
+      "directors": [
+        "Mitsuo Fukuda"
+      ],
+      "writers": [
+        "Chiaki Morosawa",
+        "Shigeru Morita",
+        "Yoshiyuki Tomino"
+      ],
+      "cast": [
+        {
+          "name": "Kenichi Suzumura",
+          "character": "Shinn Asuka (voice)",
+          "photo": "/vFqjmIjxfgBkh3ZmUin7QETV0sy.jpg"
+        },
+        {
+          "name": "Maaya Sakamoto",
+          "character": "Lunamaria Hawke (voice)",
+          "photo": "/jcjTJbxN3rYOtjSJihvbygvEFFZ.jpg"
+        },
+        {
+          "name": "Houko Kuwashima",
+          "character": "Agnes Giebenrath (voice)",
+          "photo": "/uZSmoh5jSdLwmkLaCnC3Xju6TTN.jpg"
+        },
+        {
+          "name": "Daisuke Ono",
+          "character": "Leonard Valway (voice)",
+          "photo": "/5rjl28lx84JjRS0hzq3Ajvx2dhp.jpg"
+        },
+        {
+          "name": "Soichiro Hoshi",
+          "character": "Kira Yamato (voice)",
+          "photo": "/kBULhALfWrkacAuX9KZHBx27nfJ.jpg"
+        },
+        {
+          "name": "Rie Tanaka",
+          "character": "Lacus Clyne (voice)",
+          "photo": "/wBWsjzwpFovyHDv027zU0oZyWHd.jpg"
+        },
+        {
+          "name": "Akira Ishida",
+          "character": "Athrun Zala (voice)",
+          "photo": "/jnW2Gn2NlR2uwOCeyOuzypnTmkH.jpg"
+        },
+        {
+          "name": "Nanako Mori",
+          "character": "Cagalli Yula Athha (voice)",
+          "photo": "/pWnGeuTEA4OUA8lcpl6yWVsC5tg.jpg"
+        }
+      ],
+      "countries": [
+        "JP"
+      ],
+      "release": {
+        "date": "2027-01-15",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": null,
+      "match": 61,
+      "reasons": [
+        "You like Science Fiction & Action",
+        "Starring Akira Ishida (Demon Slayer: Kimetsu no Yaiba Infinity Castle)",
+        "Themes: prequel, anime"
+      ]
+    },
+    {
+      "tmdb_id": 1461519,
+      "imdb_id": "tt37788431",
+      "title": "A Minecraft Movie Squared",
+      "original_title": "A Minecraft Movie Squared",
+      "tagline": "",
+      "overview": "The second installment in the franchise. Plot TBA.",
+      "poster": "/dTlFgQFiILG6stHBhXMDXblgdCw.jpg",
+      "backdrop": "/Aas6zyCznVr9V175xLB59YroQ9Q.jpg",
+      "runtime": null,
+      "genres": [
+        "Family",
+        "Fantasy",
+        "Comedy",
+        "Adventure"
+      ],
+      "category": "general",
+      "directors": [
+        "Jared Hess"
+      ],
+      "writers": [
+        "Jared Hess",
+        "Chris Galletta"
+      ],
+      "cast": [
+        {
+          "name": "Jason Momoa",
+          "character": "Garrett",
+          "photo": "/rsdpJXHtKDq4oAlWQyF01N4neBV.jpg"
+        },
+        {
+          "name": "Jack Black",
+          "character": "Steve",
+          "photo": "/rtCx0fiYxJVhzXXdwZE2XRTfIKE.jpg"
+        },
+        {
+          "name": "Kirsten Dunst",
+          "character": "Alex",
+          "photo": "/yhLKGjuiMMdbGnFrR8AREkCZcVF.jpg"
+        },
+        {
+          "name": "Danielle Brooks",
+          "character": "Dawn",
+          "photo": "/hwrMFbcALcqrV7S2pRP9C5BXrU0.jpg"
+        },
+        {
+          "name": "Matt Berry",
+          "character": "",
+          "photo": "/1UCAuXgzQfeANlLnZFVSuq0OFhR.jpg"
+        },
+        {
+          "name": "Jennifer Coolidge",
+          "character": "Vice Principal Marlene",
+          "photo": "/hcpbV0dY4ZJxmZi1WcAWe8euqV2.jpg"
+        }
+      ],
+      "countries": [
+        "US",
+        "SE"
+      ],
+      "release": {
+        "date": "2027-07-22",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": null,
+      "match": 61,
+      "reasons": [
+        "You like Adventure & Fantasy",
+        "Starring Jason Momoa (Dune: Part Three)",
+        "Starring Matt Berry (Ray Gunn)",
+        "Themes: friendship, portal, sequel"
       ]
     },
     {
@@ -437,7 +520,7 @@
         {
           "name": "Jack O'Connell",
           "character": "John Portman",
-          "photo": "/nctU4J8TwlX6vrPuxnL8epmDjWW.jpg"
+          "photo": "/tCzR4clrIkbkijuJBYsNoEuwRDa.jpg"
         },
         {
           "name": "Dan Stevens",
@@ -568,88 +651,6 @@
       ]
     },
     {
-      "tmdb_id": 1718699,
-      "imdb_id": "tt43609247",
-      "title": "Not Alone",
-      "original_title": "Not Alone",
-      "tagline": "Some connections are out of this world.",
-      "overview": "While preparing for a revolutionary space launch, an introverted rocket mechanic and a brilliant astro-botanist spark an unexpected romance—only for three runaway aliens to crash-land in his home, looking for a ride back to the stars.",
-      "poster": "/rcTPOhSlqNd30fdVJPjfc6X6nx1.jpg",
-      "backdrop": "/pu9qQUWDfWdp50Cy6sz9Apd9K7P.jpg",
-      "runtime": null,
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Family",
-        "Romance",
-        "Science Fiction"
-      ],
-      "category": "animation",
-      "directors": [
-        "Eric Guillon",
-        "Claire Dodgson",
-        "Jonathan del Val"
-      ],
-      "writers": [],
-      "cast": [
-        {
-          "name": "Timothée Chalamet",
-          "character": "Joe (voice)",
-          "photo": "/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg"
-        },
-        {
-          "name": "Selena Gomez",
-          "character": "Fran (voice)",
-          "photo": "/fLjGtchxniZtAxnZsFzDn2lsWmY.jpg"
-        },
-        {
-          "name": "Rob Brydon",
-          "character": "Dunk (voice)",
-          "photo": "/xoKLZVwzaUgTUEvPX4vymXpC1fU.jpg"
-        },
-        {
-          "name": "Diane Morgan",
-          "character": "Welly (voice)",
-          "photo": "/46Mdcr9ycOaLCKApoj101Cx1c1S.jpg"
-        },
-        {
-          "name": "Jamie Demetriou",
-          "character": "Shirm (voice)",
-          "photo": "/txvWmokZ7KytXO1Ke1GEWoAQ9to.jpg"
-        },
-        {
-          "name": "Brett Goldstein",
-          "character": "Officer Zandro (voice)",
-          "photo": "/xYdFNE7EkncE8uiPJzT3RrkqcAQ.jpg"
-        },
-        {
-          "name": "Allison Janney",
-          "character": "(voice)",
-          "photo": "/AnpevvFjyFPRL3vDGo7o1Woina1.jpg"
-        },
-        {
-          "name": "Lamorne Morris",
-          "character": "(voice)",
-          "photo": "/9qPDnMsF7JbYSSn1K9yryFBmmXl.jpg"
-        }
-      ],
-      "countries": [
-        "US"
-      ],
-      "release": {
-        "date": "2027-04-14",
-        "type": "Cinema",
-        "where": "CH"
-      },
-      "trailer": "https://www.youtube.com/watch?v=XP4GCk7IcuY",
-      "match": 57,
-      "reasons": [
-        "You like Science Fiction & Animation",
-        "Starring Timothée Chalamet (Dune: Part Two)",
-        "Themes: space"
-      ]
-    },
-    {
       "tmdb_id": 421892,
       "imdb_id": "tt6113186",
       "title": "Shrek 5",
@@ -732,6 +733,88 @@
         "You like Adventure & Animation",
         "Starring Zendaya (Dune: Part Two)",
         "Themes: sequel"
+      ]
+    },
+    {
+      "tmdb_id": 1718699,
+      "imdb_id": "tt43609247",
+      "title": "Not Alone",
+      "original_title": "Not Alone",
+      "tagline": "Some connections are out of this world.",
+      "overview": "While preparing for a revolutionary space launch, an introverted rocket mechanic and a brilliant astro-botanist spark an unexpected romance—only for three runaway aliens to crash-land in his home, looking for a ride back to the stars.",
+      "poster": "/rcTPOhSlqNd30fdVJPjfc6X6nx1.jpg",
+      "backdrop": "/pu9qQUWDfWdp50Cy6sz9Apd9K7P.jpg",
+      "runtime": null,
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family",
+        "Romance",
+        "Science Fiction"
+      ],
+      "category": "animation",
+      "directors": [
+        "Eric Guillon",
+        "Claire Dodgson",
+        "Jonathan del Val"
+      ],
+      "writers": [],
+      "cast": [
+        {
+          "name": "Timothée Chalamet",
+          "character": "Joe (voice)",
+          "photo": "/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg"
+        },
+        {
+          "name": "Selena Gomez",
+          "character": "Fran (voice)",
+          "photo": "/fLjGtchxniZtAxnZsFzDn2lsWmY.jpg"
+        },
+        {
+          "name": "Rob Brydon",
+          "character": "Dunk (voice)",
+          "photo": "/xoKLZVwzaUgTUEvPX4vymXpC1fU.jpg"
+        },
+        {
+          "name": "Diane Morgan",
+          "character": "Welly (voice)",
+          "photo": "/46Mdcr9ycOaLCKApoj101Cx1c1S.jpg"
+        },
+        {
+          "name": "Jamie Demetriou",
+          "character": "Shirm (voice)",
+          "photo": "/txvWmokZ7KytXO1Ke1GEWoAQ9to.jpg"
+        },
+        {
+          "name": "Brett Goldstein",
+          "character": "Officer Zandro (voice)",
+          "photo": "/xYdFNE7EkncE8uiPJzT3RrkqcAQ.jpg"
+        },
+        {
+          "name": "Allison Janney",
+          "character": "(voice)",
+          "photo": "/AnpevvFjyFPRL3vDGo7o1Woina1.jpg"
+        },
+        {
+          "name": "Lamorne Morris",
+          "character": "(voice)",
+          "photo": "/9qPDnMsF7JbYSSn1K9yryFBmmXl.jpg"
+        }
+      ],
+      "countries": [
+        "US"
+      ],
+      "release": {
+        "date": "2027-04-14",
+        "type": "Cinema",
+        "where": "CH"
+      },
+      "trailer": "https://www.youtube.com/watch?v=XP4GCk7IcuY",
+      "match": 56,
+      "reasons": [
+        "You like Science Fiction & Animation",
+        "Starring Timothée Chalamet (Dune: Part Two)",
+        "Themes: space"
       ]
     },
     {
@@ -897,6 +980,142 @@
       ]
     },
     {
+      "tmdb_id": 1156621,
+      "imdb_id": "tt31512072",
+      "title": "Teenage Mutant Ninja Turtles: Mutant Mayhem 2",
+      "original_title": "Teenage Mutant Ninja Turtles: Mutant Mayhem 2",
+      "tagline": "",
+      "overview": "Donnie, Raph, Leo, and Mikey are back for their next adventure with Master Splinter, the Mutants, April, and a new villain they have to face: The Shredder.",
+      "poster": "/1dcJRXbyG9cXebgd2UmYGQoqMRg.jpg",
+      "backdrop": "/dYsXhu97sNCQbObZjq3awyrdoaf.jpg",
+      "runtime": null,
+      "genres": [
+        "Action",
+        "Animation",
+        "Comedy",
+        "Family",
+        "Science Fiction"
+      ],
+      "category": "animation",
+      "directors": [
+        "Jeff Rowe"
+      ],
+      "writers": [
+        "Jeff Rowe",
+        "Seth Rogen",
+        "Evan Goldberg"
+      ],
+      "cast": [
+        {
+          "name": "Micah Abbey",
+          "character": "Donatello (voice)",
+          "photo": "/nfQGd7AblQuHloLY3R4Lr46jQhL.jpg"
+        },
+        {
+          "name": "Nicolas Cantu",
+          "character": "Leonardo (voice)",
+          "photo": "/ySFxLOQ9ejiZddviRVf9bhZvDsf.jpg"
+        },
+        {
+          "name": "Brady Noon",
+          "character": "Raphael (voice)",
+          "photo": "/qn7dJS2XxKfSoJdK9BVgFiPEeCJ.jpg"
+        },
+        {
+          "name": "Shamon Brown Jr.",
+          "character": "Michelangelo (voice)",
+          "photo": "/wLg3pI7xqV5swxHnH7IfcSL5wjN.jpg"
+        },
+        {
+          "name": "Jackie Chan",
+          "character": "Splinter (voice)",
+          "photo": "/nraZoTzwJQPHspAVsKfgl3RXKKa.jpg"
+        },
+        {
+          "name": "Ayo Edebiri",
+          "character": "April O'Neil (voice)",
+          "photo": "/wrqYWaAmVPM2yueEEQUtMo6kCp2.jpg"
+        }
+      ],
+      "countries": [
+        "US",
+        "FR"
+      ],
+      "release": {
+        "date": "2027-08-12",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": null,
+      "match": 50,
+      "reasons": [
+        "You like Science Fiction & Action",
+        "Themes: based on comic, sequel"
+      ]
+    },
+    {
+      "tmdb_id": 1554353,
+      "imdb_id": "tt38561132",
+      "title": "The Simpsons vs. the Future: The Movie",
+      "original_title": "The Simpsons vs. the Future: The Movie",
+      "tagline": "Homer's coming back for seconds.",
+      "overview": "Twenty years after their big-screen debut, the Simpsons are back in theaters, and this time they’re taking on their future selves.",
+      "poster": "/rgjhlRfSSPmAN8mtDROw3NZsn1K.jpg",
+      "backdrop": "/moJRnabE13YGQRy5BPIdEOVMCb6.jpg",
+      "runtime": null,
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Science Fiction"
+      ],
+      "category": "animation",
+      "directors": [
+        "Rob Oliver",
+        "Mike B. Anderson"
+      ],
+      "writers": [
+        "Matt Groening",
+        "James L. Brooks",
+        "Matt Selman"
+      ],
+      "cast": [
+        {
+          "name": "Dan Castellaneta",
+          "character": "Homer Simpson (voice)",
+          "photo": "/AmeqWhP4A46AWkM4kVphg6jOTQX.jpg"
+        },
+        {
+          "name": "Julie Kavner",
+          "character": "Marge Simpson (voice)",
+          "photo": "/wpE9UeGx1yJW6oTNMsHiM2vCYdt.jpg"
+        },
+        {
+          "name": "Nancy Cartwright",
+          "character": "Bart Simpson (voice)",
+          "photo": "/vHABhyLL9PkvEU7KqLf5K8AhOlS.jpg"
+        },
+        {
+          "name": "Yeardley Smith",
+          "character": "Lisa Simpson (voice)",
+          "photo": "/9AjPwbb3uz4GfgOPBYsy2ILvwkB.jpg"
+        }
+      ],
+      "countries": [
+        "US"
+      ],
+      "release": {
+        "date": "2027-09-01",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": null,
+      "match": 47,
+      "reasons": [
+        "You like Science Fiction & Animation",
+        "Themes: sequel, family"
+      ]
+    },
+    {
       "tmdb_id": 1458319,
       "imdb_id": "tt36416299",
       "title": "How to Train Your Dragon 2",
@@ -975,68 +1194,6 @@
       "reasons": [
         "You like Adventure & Action",
         "Themes: sequel, battle"
-      ]
-    },
-    {
-      "tmdb_id": 1554353,
-      "imdb_id": "tt38561132",
-      "title": "The Simpsons vs. the Future: The Movie",
-      "original_title": "The Simpsons vs. the Future: The Movie",
-      "tagline": "Homer's coming back for seconds.",
-      "overview": "Twenty years after their big-screen debut, the Simpsons are back in theaters, and this time they’re taking on their future selves.",
-      "poster": "/rgjhlRfSSPmAN8mtDROw3NZsn1K.jpg",
-      "backdrop": "/moJRnabE13YGQRy5BPIdEOVMCb6.jpg",
-      "runtime": null,
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Science Fiction"
-      ],
-      "category": "animation",
-      "directors": [
-        "Rob Oliver",
-        "Mike B. Anderson"
-      ],
-      "writers": [
-        "Matt Groening",
-        "James L. Brooks",
-        "Matt Selman"
-      ],
-      "cast": [
-        {
-          "name": "Dan Castellaneta",
-          "character": "Homer Simpson (voice)",
-          "photo": "/AmeqWhP4A46AWkM4kVphg6jOTQX.jpg"
-        },
-        {
-          "name": "Julie Kavner",
-          "character": "Marge Simpson (voice)",
-          "photo": "/wpE9UeGx1yJW6oTNMsHiM2vCYdt.jpg"
-        },
-        {
-          "name": "Nancy Cartwright",
-          "character": "Bart Simpson (voice)",
-          "photo": "/vHABhyLL9PkvEU7KqLf5K8AhOlS.jpg"
-        },
-        {
-          "name": "Yeardley Smith",
-          "character": "Lisa Simpson (voice)",
-          "photo": "/9AjPwbb3uz4GfgOPBYsy2ILvwkB.jpg"
-        }
-      ],
-      "countries": [
-        "US"
-      ],
-      "release": {
-        "date": "2027-09-01",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": null,
-      "match": 46,
-      "reasons": [
-        "You like Science Fiction & Animation",
-        "Themes: sequel, family"
       ]
     },
     {
@@ -1179,7 +1336,7 @@
         "type": "Release",
         "where": "World"
       },
-      "trailer": "https://www.youtube.com/watch?v=nIw1O3zvOfE",
+      "trailer": "https://www.youtube.com/watch?v=SLiWA0DIMQw",
       "match": 45,
       "reasons": [
         "You like Adventure & Fantasy",
@@ -1556,7 +1713,7 @@
         {
           "name": "Jack O'Connell",
           "character": "",
-          "photo": "/nctU4J8TwlX6vrPuxnL8epmDjWW.jpg"
+          "photo": "/tCzR4clrIkbkijuJBYsNoEuwRDa.jpg"
         },
         {
           "name": "Jason Clarke",
@@ -1900,10 +2057,10 @@
       "title": "Werwulf",
       "original_title": "Werwulf",
       "tagline": "Every nightmare has a beginning.",
-      "overview": "A harrowing tale of devotion, damnation and the devil within.",
+      "overview": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
       "poster": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
       "backdrop": "/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
-      "runtime": 120,
+      "runtime": 121,
       "genres": [
         "Horror"
       ],
@@ -1970,7 +2127,7 @@
       "match": 36,
       "reasons": [
         "You like Horror",
-        "Themes: monster, creature, body horror"
+        "Themes: monster, satanism, creature"
       ]
     },
     {
@@ -2141,14 +2298,93 @@
       ]
     },
     {
+      "tmdb_id": 1439881,
+      "imdb_id": "tt37340919",
+      "title": "Imposters",
+      "original_title": "Imposters",
+      "tagline": "Who came home that night?",
+      "overview": "After their baby mysteriously disappears, Marie and Paul’s lives become a living nightmare. But when Marie discovers a mysterious cave in the woods, she returns home with a baby that Paul suspects may not be their son.",
+      "poster": "/hELYsbzIFP5ECm0RXxMrcz2ZcIc.jpg",
+      "backdrop": "/ekUqspB5SSRXF4Sy2ZC8eSLhMxt.jpg",
+      "runtime": 102,
+      "genres": [
+        "Drama",
+        "Horror",
+        "Science Fiction",
+        "Thriller"
+      ],
+      "category": "horror",
+      "directors": [
+        "Caleb J. Phillips"
+      ],
+      "writers": [
+        "Caleb J. Phillips"
+      ],
+      "cast": [
+        {
+          "name": "Jessica Rothe",
+          "character": "Marie",
+          "photo": "/oItPXy56W0Y5taqIMZilRtnPDMn.jpg"
+        },
+        {
+          "name": "Charlie Barnett",
+          "character": "Paul",
+          "photo": "/hqAk1RLLXzPjo5GK0tQPe91ldRG.jpg"
+        },
+        {
+          "name": "Yul Vazquez",
+          "character": "Chief Ezra Reid",
+          "photo": "/chAxqgeJVoRoQukw7zRYgtlo4KI.jpg"
+        },
+        {
+          "name": "Bates Wilder",
+          "character": "Orson",
+          "photo": "/5wcupz8cXnBQ7iZNjstPhhz5dqZ.jpg"
+        },
+        {
+          "name": "Thomas Parobek",
+          "character": "Young Orson",
+          "photo": "/4R0mgR7m6yRPN1M4xmOJL5wEcKi.jpg"
+        },
+        {
+          "name": "Luisina Quarleri",
+          "character": "Jacky",
+          "photo": "/gMnvznYLeSmxEf93b3WHcGa1yds.jpg"
+        },
+        {
+          "name": "Taylor Karin",
+          "character": "Orson's Mother",
+          "photo": "/6E2sz6h4Z1hUQPHtBMopW98kFn.jpg"
+        },
+        {
+          "name": "Ian Lyons",
+          "character": "Dad",
+          "photo": "/pmX1Bqi2xCFvZGXBatkAjlIH8S5.jpg"
+        }
+      ],
+      "countries": [
+        "US"
+      ],
+      "release": {
+        "date": "2027-01-22",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": "https://www.youtube.com/watch?v=vX5AkAPxO8k",
+      "match": 33,
+      "reasons": [
+        "You like Science Fiction & Horror"
+      ]
+    },
+    {
       "tmdb_id": 1214368,
       "imdb_id": "tt9598520",
       "title": "Golmaal 5",
       "original_title": "गोलमाल ५",
       "tagline": "Five friends. One dream. A whole lot of chaos!",
-      "overview": "Gopal, Madhav, Lucky, Laxman and the boys reunite for a brand-new adventure with their wives and pets.",
-      "poster": "/c6AME5gEwnEyEaoz7rwuMs6N7aN.jpg",
-      "backdrop": null,
+      "overview": "After 20 years of laughter, chaos and unforgettable memories, the iconic Golmaal gang returns with a brand-new adventure.",
+      "poster": "/zOrhIxX3sCENZLuLiHZIXruYZ0v.jpg",
+      "backdrop": "/q1MAIU5EZPgd5qwVef0NmgNiI3y.jpg",
       "runtime": 150,
       "genres": [
         "Action",
@@ -2297,313 +2533,6 @@
       ]
     },
     {
-      "tmdb_id": 920167,
-      "imdb_id": "tt31970593",
-      "title": "Witch on the Holy Night",
-      "original_title": "魔法使いの夜",
-      "tagline": "",
-      "overview": "Aoko Aozaki, an ordinary high school girl, is actually a Magician who lives in the modern world...though she is still only an apprentice. As she spends her days living alongside her housemate, Alice Kuonji, striving to become a full-fledged Magician...she meets a boy, beginning of one young girl's story — the tale of a Witch.",
-      "poster": "/iJtcWNvcTPgfzJP1k0U7fbQ1HDZ.jpg",
-      "backdrop": "/eTs5EnaQtnMDfwawMFDoVZLs7Fp.jpg",
-      "runtime": null,
-      "genres": [
-        "Animation",
-        "Fantasy",
-        "Drama"
-      ],
-      "category": "animation",
-      "directors": [
-        "Hikaru Kondou",
-        "Masaru Takeuchi"
-      ],
-      "writers": [
-        "Kinoko Nasu"
-      ],
-      "cast": [
-        {
-          "name": "Haruka Tomatsu",
-          "character": "Aoko Aozaki (voice)",
-          "photo": "/geVvuA2zMGE5xzfc20aDelJSelu.jpg"
-        },
-        {
-          "name": "Kana Hanazawa",
-          "character": "Alice Kuonji (voice)",
-          "photo": "/mXdG6dBVQPJE7c1bnN72DHigP6F.jpg"
-        },
-        {
-          "name": "Yusuke Kobayashi",
-          "character": "Sojuro Shizuki (voice)",
-          "photo": "/y4ukKDSobZJNuB4H3k89hkrKCDC.jpg"
-        },
-        {
-          "name": "Shohei Kajikawa",
-          "character": "Housuke Kinomi (voice)",
-          "photo": "/yZccGkTo1lgdnDzBAH94B3i6ig5.jpg"
-        },
-        {
-          "name": "Chika Anzai",
-          "character": "Kojika Kumari (voice)",
-          "photo": "/lk3Az9O67qrXR69rctwDDHWqi9d.jpg"
-        },
-        {
-          "name": "Toshinari Fukamachi",
-          "character": "Tobimaru Tsukiji (voice)",
-          "photo": "/o7BCrhWApisvlVSsb9JAVVCNW5M.jpg"
-        }
-      ],
-      "countries": [
-        "JP"
-      ],
-      "release": {
-        "date": "2027-01-26",
-        "type": "Cinema",
-        "where": "CH"
-      },
-      "trailer": "https://www.youtube.com/watch?v=r0YiGg2e15Q",
-      "match": 33,
-      "reasons": [
-        "You like Animation & Fantasy",
-        "Themes: witch, magic, supernatural"
-      ]
-    },
-    {
-      "tmdb_id": 1439881,
-      "imdb_id": "tt37340919",
-      "title": "Imposters",
-      "original_title": "Imposters",
-      "tagline": "Who came home that night?",
-      "overview": "After their baby mysteriously disappears, Marie and Paul’s lives become a living nightmare. But when Marie discovers a mysterious cave in the woods, she returns home with a baby that Paul suspects may not be their son.",
-      "poster": "/alMUBF4Nryh0qI3omnK5qPkciWD.jpg",
-      "backdrop": "/ekUqspB5SSRXF4Sy2ZC8eSLhMxt.jpg",
-      "runtime": 102,
-      "genres": [
-        "Drama",
-        "Horror",
-        "Science Fiction",
-        "Thriller"
-      ],
-      "category": "horror",
-      "directors": [
-        "Caleb J. Phillips"
-      ],
-      "writers": [
-        "Caleb J. Phillips"
-      ],
-      "cast": [
-        {
-          "name": "Jessica Rothe",
-          "character": "Marie",
-          "photo": "/oItPXy56W0Y5taqIMZilRtnPDMn.jpg"
-        },
-        {
-          "name": "Charlie Barnett",
-          "character": "Paul",
-          "photo": "/hqAk1RLLXzPjo5GK0tQPe91ldRG.jpg"
-        },
-        {
-          "name": "Yul Vazquez",
-          "character": "Chief Ezra Reid",
-          "photo": "/chAxqgeJVoRoQukw7zRYgtlo4KI.jpg"
-        },
-        {
-          "name": "Bates Wilder",
-          "character": "Orson",
-          "photo": "/5wcupz8cXnBQ7iZNjstPhhz5dqZ.jpg"
-        },
-        {
-          "name": "Thomas Parobek",
-          "character": "Young Orson",
-          "photo": "/4R0mgR7m6yRPN1M4xmOJL5wEcKi.jpg"
-        },
-        {
-          "name": "Luisina Quarleri",
-          "character": "Jacky",
-          "photo": "/gMnvznYLeSmxEf93b3WHcGa1yds.jpg"
-        },
-        {
-          "name": "Taylor Karin",
-          "character": "Orson's Mother",
-          "photo": "/6E2sz6h4Z1hUQPHtBMopW98kFn.jpg"
-        },
-        {
-          "name": "Ian Lyons",
-          "character": "Dad",
-          "photo": "/pmX1Bqi2xCFvZGXBatkAjlIH8S5.jpg"
-        }
-      ],
-      "countries": [
-        "US"
-      ],
-      "release": {
-        "date": "2027-01-22",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": "https://www.youtube.com/watch?v=vX5AkAPxO8k",
-      "match": 32,
-      "reasons": [
-        "You like Science Fiction & Horror"
-      ]
-    },
-    {
-      "tmdb_id": 1514328,
-      "imdb_id": "tt37599264",
-      "title": "Wishful Thinking",
-      "original_title": "Wishful Thinking",
-      "tagline": "",
-      "overview": "An ambitious game designer and a struggling musician attend a couples-therapy seminar led by mysterious twin healers, only to discover that their volatile relationship has supernatural effects on the world around them, putting entire nations at risk.",
-      "poster": "/36vsIO0FkNNm9CfzDQargqWjktC.jpg",
-      "backdrop": "/4nQzqQ9MSfP7PKOQHViMfZn6HOP.jpg",
-      "runtime": 105,
-      "genres": [
-        "Romance",
-        "Comedy",
-        "Science Fiction"
-      ],
-      "category": "general",
-      "directors": [
-        "Graham Parkes"
-      ],
-      "writers": [
-        "Graham Parkes"
-      ],
-      "cast": [
-        {
-          "name": "Maya Hawke",
-          "character": "Julia",
-          "photo": "/7oihORN6wlSC9qKULcpVq7Kqv1l.jpg"
-        },
-        {
-          "name": "Lewis Pullman",
-          "character": "Charlie",
-          "photo": "/ws3WR1F2DfjtLLbK8XOGHEZbX1A.jpg"
-        },
-        {
-          "name": "Amita Rao",
-          "character": "Ella",
-          "photo": "/qvU3TbxHqhi26hogT7r4QnyYSn8.jpg"
-        },
-        {
-          "name": "Eric Rahill",
-          "character": "Milo",
-          "photo": "/zJGmDvV5avrr9cta8wkdkU7irRu.jpg"
-        },
-        {
-          "name": "Sophie Lachman",
-          "character": "Gracie",
-          "photo": "/t7v2qJZLPXRqlq5vqRM2NvJa2UE.jpg"
-        },
-        {
-          "name": "Randall Park",
-          "character": "Bobby",
-          "photo": "/u1QpbjVIKegk79DJG9HFmg9Ljv4.jpg"
-        },
-        {
-          "name": "Kerri Kenney",
-          "character": "Charlie’s Mom",
-          "photo": "/xamVMZJDIcEuclUNO1E5dVala9e.jpg"
-        },
-        {
-          "name": "Dileep Rao",
-          "character": "",
-          "photo": "/jRNn8SZqFXuI5wOOlHwYsWh0hXs.jpg"
-        }
-      ],
-      "countries": [
-        "US"
-      ],
-      "release": {
-        "date": "2027-02-10",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": "https://www.youtube.com/watch?v=Mkpes656-Hs",
-      "match": 32,
-      "reasons": [
-        "You like Science Fiction & Comedy",
-        "Themes: supernatural"
-      ]
-    },
-    {
-      "tmdb_id": 1442761,
-      "imdb_id": "tt37360759",
-      "title": "Slayground",
-      "original_title": "Slayground",
-      "tagline": "Run like hell.",
-      "overview": "Scare-actor \"Metal Mike\" Graves wakes up in a haunted attraction surrounded by the dead bodies of his co-workers with no memory of how they got there. As a state-wide manhunt closes in, he races to uncover the truth — even if the trail leads straight back to himself.",
-      "poster": "/tddu1x7RGU4GVWCsnGIeo7UHYL.jpg",
-      "backdrop": "/lE9pX6hPaiwsKgomIHn4gFU150o.jpg",
-      "runtime": 130,
-      "genres": [
-        "Action",
-        "Crime",
-        "Thriller"
-      ],
-      "category": "general",
-      "directors": [
-        "Jeremy Saulnier"
-      ],
-      "writers": [
-        "Jeremy Saulnier"
-      ],
-      "cast": [
-        {
-          "name": "Cory Michael Smith",
-          "character": "Michael 'Metal Mike' Graves",
-          "photo": "/g9mXErE0CiFN8TTWaTCnurpcAeS.jpg"
-        },
-        {
-          "name": "Chase Sui Wonders",
-          "character": "Dawn",
-          "photo": "/fGMfx3RZIpwDLRZAFodzsl7XPL7.jpg"
-        },
-        {
-          "name": "Sophie Wilde",
-          "character": "Gutherie Sturm",
-          "photo": "/fMZvMsvTv9MYSC6LTNdIUaMGjIv.jpg"
-        },
-        {
-          "name": "James Badge Dale",
-          "character": "Detective Beggs",
-          "photo": "/lnm8Jm11btONDU7dzPk9liuMibk.jpg"
-        },
-        {
-          "name": "Stanley Simons",
-          "character": "Glenn",
-          "photo": "/nYsSApKAlIjhBOdHZ8wSL89EAIG.jpg"
-        },
-        {
-          "name": "Stephen Root",
-          "character": "Kenneth Adams",
-          "photo": "/2Zwi6AydqQQ9InVdhjYcfJXNzkp.jpg"
-        },
-        {
-          "name": "Chris Sullivan",
-          "character": "",
-          "photo": "/gKZ9xSFrDzUPv27iAkMpH6Qf0Sk.jpg"
-        },
-        {
-          "name": "Young Mazino",
-          "character": "Deputy Scott Friel",
-          "photo": "/cRuVRx1DMe2hBkz5pssVqdpCtaQ.jpg"
-        }
-      ],
-      "countries": [
-        "US"
-      ],
-      "release": {
-        "date": "2027-01-28",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": "https://www.youtube.com/watch?v=J1rximt1bEQ",
-      "match": 32,
-      "reasons": [
-        "You like Action & Thriller",
-        "Themes: detective, halloween"
-      ]
-    },
-    {
       "tmdb_id": 1520592,
       "imdb_id": "tt33085567",
       "title": "River",
@@ -2675,10 +2604,80 @@
         "where": "World"
       },
       "trailer": "https://www.youtube.com/watch?v=KsIH4VIRoB4",
-      "match": 32,
+      "match": 33,
       "reasons": [
         "You like Horror & Thriller",
         "Themes: survival, family, survival horror"
+      ]
+    },
+    {
+      "tmdb_id": 920167,
+      "imdb_id": "tt31970593",
+      "title": "Witch on the Holy Night",
+      "original_title": "魔法使いの夜",
+      "tagline": "",
+      "overview": "Aoko Aozaki, an ordinary high school girl, is actually a Magician who lives in the modern world...though she is still only an apprentice. As she spends her days living alongside her housemate, Alice Kuonji, striving to become a full-fledged Magician...she meets a boy, beginning of one young girl's story — the tale of a Witch.",
+      "poster": "/iJtcWNvcTPgfzJP1k0U7fbQ1HDZ.jpg",
+      "backdrop": "/eTs5EnaQtnMDfwawMFDoVZLs7Fp.jpg",
+      "runtime": null,
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Drama"
+      ],
+      "category": "animation",
+      "directors": [
+        "Hikaru Kondou",
+        "Masaru Takeuchi"
+      ],
+      "writers": [
+        "Kinoko Nasu"
+      ],
+      "cast": [
+        {
+          "name": "Haruka Tomatsu",
+          "character": "Aoko Aozaki (voice)",
+          "photo": "/geVvuA2zMGE5xzfc20aDelJSelu.jpg"
+        },
+        {
+          "name": "Kana Hanazawa",
+          "character": "Alice Kuonji (voice)",
+          "photo": "/mXdG6dBVQPJE7c1bnN72DHigP6F.jpg"
+        },
+        {
+          "name": "Yusuke Kobayashi",
+          "character": "Sojuro Shizuki (voice)",
+          "photo": "/y4ukKDSobZJNuB4H3k89hkrKCDC.jpg"
+        },
+        {
+          "name": "Shohei Kajikawa",
+          "character": "Housuke Kinomi (voice)",
+          "photo": "/yZccGkTo1lgdnDzBAH94B3i6ig5.jpg"
+        },
+        {
+          "name": "Chika Anzai",
+          "character": "Kojika Kumari (voice)",
+          "photo": "/lk3Az9O67qrXR69rctwDDHWqi9d.jpg"
+        },
+        {
+          "name": "Toshinari Fukamachi",
+          "character": "Tobimaru Tsukiji (voice)",
+          "photo": "/o7BCrhWApisvlVSsb9JAVVCNW5M.jpg"
+        }
+      ],
+      "countries": [
+        "JP"
+      ],
+      "release": {
+        "date": "2027-01-26",
+        "type": "Cinema",
+        "where": "CH"
+      },
+      "trailer": "https://www.youtube.com/watch?v=r0YiGg2e15Q",
+      "match": 33,
+      "reasons": [
+        "You like Animation & Fantasy",
+        "Themes: witch, magic, supernatural"
       ]
     },
     {
@@ -2759,6 +2758,85 @@
       "reasons": [
         "You like Horror & Comedy",
         "Themes: supernatural, manipulation, fraud"
+      ]
+    },
+    {
+      "tmdb_id": 1442761,
+      "imdb_id": "tt37360759",
+      "title": "Slayground",
+      "original_title": "Slayground",
+      "tagline": "Run like hell.",
+      "overview": "Scare-actor \"Metal Mike\" Graves wakes up in a haunted attraction surrounded by the dead bodies of his co-workers with no memory of how they got there. As a state-wide manhunt closes in, he races to uncover the truth — even if the trail leads straight back to himself.",
+      "poster": "/tddu1x7RGU4GVWCsnGIeo7UHYL.jpg",
+      "backdrop": "/lE9pX6hPaiwsKgomIHn4gFU150o.jpg",
+      "runtime": 130,
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "category": "general",
+      "directors": [
+        "Jeremy Saulnier"
+      ],
+      "writers": [
+        "Jeremy Saulnier"
+      ],
+      "cast": [
+        {
+          "name": "Cory Michael Smith",
+          "character": "Michael 'Metal Mike' Graves",
+          "photo": "/g9mXErE0CiFN8TTWaTCnurpcAeS.jpg"
+        },
+        {
+          "name": "Chase Sui Wonders",
+          "character": "Dawn",
+          "photo": "/fGMfx3RZIpwDLRZAFodzsl7XPL7.jpg"
+        },
+        {
+          "name": "Sophie Wilde",
+          "character": "Gutherie Sturm",
+          "photo": "/fMZvMsvTv9MYSC6LTNdIUaMGjIv.jpg"
+        },
+        {
+          "name": "James Badge Dale",
+          "character": "Detective Beggs",
+          "photo": "/lnm8Jm11btONDU7dzPk9liuMibk.jpg"
+        },
+        {
+          "name": "Stanley Simons",
+          "character": "Glenn",
+          "photo": "/nYsSApKAlIjhBOdHZ8wSL89EAIG.jpg"
+        },
+        {
+          "name": "Stephen Root",
+          "character": "Kenneth Adams",
+          "photo": "/2Zwi6AydqQQ9InVdhjYcfJXNzkp.jpg"
+        },
+        {
+          "name": "Chris Sullivan",
+          "character": "",
+          "photo": "/gKZ9xSFrDzUPv27iAkMpH6Qf0Sk.jpg"
+        },
+        {
+          "name": "Young Mazino",
+          "character": "Deputy Scott Friel",
+          "photo": "/cRuVRx1DMe2hBkz5pssVqdpCtaQ.jpg"
+        }
+      ],
+      "countries": [
+        "US"
+      ],
+      "release": {
+        "date": "2027-01-28",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": "https://www.youtube.com/watch?v=J1rximt1bEQ",
+      "match": 31,
+      "reasons": [
+        "You like Action & Thriller",
+        "Themes: detective, halloween"
       ]
     },
     {
@@ -2924,6 +3002,47 @@
       ]
     },
     {
+      "tmdb_id": 1804909,
+      "imdb_id": null,
+      "title": "Alone on the Torre",
+      "original_title": "Alone on the Torre",
+      "tagline": "Colin Haley attempts a solo winter ascent of Cerro Torre",
+      "overview": "Elite alpinist Colin Haley lays everything on the line in a legendary winter solo push on Cerro Torre – one of Patagonia’s most iconic and unforgiving peaks",
+      "poster": "/d3RtDRYa5YIpBKvTCSwe1gmZIBm.jpg",
+      "backdrop": "/qO9hdKAxtwQ80cJraFL9LgZi0kE.jpg",
+      "runtime": null,
+      "genres": [
+        "Documentary",
+        "Adventure"
+      ],
+      "category": "general",
+      "directors": [
+        "Ty Lekki"
+      ],
+      "writers": [],
+      "cast": [
+        {
+          "name": "Colin Haley",
+          "character": "self",
+          "photo": "/aqJw5M4qVPmVxVctZGQuZuJb0qB.jpg"
+        }
+      ],
+      "countries": [
+        "US"
+      ],
+      "release": {
+        "date": "2027-01-15",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": "https://www.youtube.com/watch?v=KJ345dGPHJk",
+      "match": 28,
+      "reasons": [
+        "You like Adventure & Documentary",
+        "Themes: snow"
+      ]
+    },
+    {
       "tmdb_id": 1378760,
       "imdb_id": "tt34346117",
       "title": "Painter",
@@ -2999,163 +3118,6 @@
       "reasons": [
         "You like Action & Thriller",
         "Themes: rescue mission"
-      ]
-    },
-    {
-      "tmdb_id": 1534061,
-      "imdb_id": "tt38066158",
-      "title": "The Young People",
-      "original_title": "The Young People",
-      "tagline": "",
-      "overview": "Two school friends drift apart as one starts exhibiting disturbing behavior, turning their relationship sinister.",
-      "poster": "/gIUUujid6FA2knncgdLqftBTvCW.jpg",
-      "backdrop": "/7XaStL45HQ53oScREwqJT5jvadL.jpg",
-      "runtime": null,
-      "genres": [
-        "Horror"
-      ],
-      "category": "horror",
-      "directors": [
-        "Osgood Perkins"
-      ],
-      "writers": [
-        "Osgood Perkins"
-      ],
-      "cast": [
-        {
-          "name": "Lola Tung",
-          "character": "Kitty",
-          "photo": "/gnkrdZniagAbZQcYSoYcADKOQMg.jpg"
-        },
-        {
-          "name": "Nico Parker",
-          "character": "Sue",
-          "photo": "/gt0NJClVSCPCEfcPgcLj3f85uLa.jpg"
-        },
-        {
-          "name": "Lily Collias",
-          "character": "",
-          "photo": "/cy7BAIoU9PVvaADzaHb8Uykelhq.jpg"
-        },
-        {
-          "name": "Heather Graham",
-          "character": "Kitty’s Mom",
-          "photo": "/avYdNkeg1oTvmrNJbFDcTlBCkKs.jpg"
-        },
-        {
-          "name": "Nicole Kidman",
-          "character": "",
-          "photo": "/4KSQDodyBtTDMaREYgMdWD1LbH1.jpg"
-        },
-        {
-          "name": "Johnny Knoxville",
-          "character": "",
-          "photo": "/7XDKsHsLC4uNYaGsuWG1tQXWRnu.jpg"
-        },
-        {
-          "name": "Tatiana Maslany",
-          "character": "",
-          "photo": "/mVdss3kBhKiWYWFFcrdOSAAfwC0.jpg"
-        },
-        {
-          "name": "Lexi Minetree",
-          "character": "Athena",
-          "photo": "/3WtXFA7rV6iU2nms1EY2yjNOhAZ.jpg"
-        }
-      ],
-      "countries": [
-        "US",
-        "CA"
-      ],
-      "release": {
-        "date": "2027-08-19",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": null,
-      "match": 28,
-      "reasons": [
-        "You like Horror",
-        "Themes: friendship, friends"
-      ]
-    },
-    {
-      "tmdb_id": 1145110,
-      "imdb_id": "tt28228084",
-      "title": "King",
-      "original_title": "किंग",
-      "tagline": "",
-      "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
-      "poster": "/74fHULlTBMGGLusfFBVAkMAZbce.jpg",
-      "backdrop": "/v8azR1MSD7f7kzEasyhwXST5DkA.jpg",
-      "runtime": 197,
-      "genres": [
-        "Action",
-        "Thriller"
-      ],
-      "category": "general",
-      "directors": [
-        "Siddharth Anand"
-      ],
-      "writers": [
-        "Sujoy Ghosh",
-        "Sagar Pandya",
-        "Suresh Nair"
-      ],
-      "cast": [
-        {
-          "name": "Shah Rukh Khan",
-          "character": "",
-          "photo": "/tKeQhSyXyzlzxNtxFq24iIvzXrC.jpg"
-        },
-        {
-          "name": "Suhana Khan",
-          "character": "",
-          "photo": "/iOwA7DenXjNqF9CpUnPoKeAZrRm.jpg"
-        },
-        {
-          "name": "Deepika Padukone",
-          "character": "",
-          "photo": "/rzvvBQ0r6oiqDdzcsdTRB7jN4Rx.jpg"
-        },
-        {
-          "name": "Abhishek Bachchan",
-          "character": "",
-          "photo": "/cALtfAvfUtS0Luf8MZaSiLfFRwd.jpg"
-        },
-        {
-          "name": "Rani Mukerji",
-          "character": "",
-          "photo": "/t82PAPb2ZGicWvHco72V2XEh0Lo.jpg"
-        },
-        {
-          "name": "Anil Kapoor",
-          "character": "",
-          "photo": "/dwvnpiwg9m2zj0VHzlgzEotFl0G.jpg"
-        },
-        {
-          "name": "Jaideep Ahlawat",
-          "character": "",
-          "photo": "/uILn4y8EWbMdeu71laMsh8zHY0M.jpg"
-        },
-        {
-          "name": "Raghav Juyal",
-          "character": "",
-          "photo": "/ncJa8IBYfDknQLpjeciaQy6dXkH.jpg"
-        }
-      ],
-      "countries": [
-        "IN"
-      ],
-      "release": {
-        "date": "2026-12-24",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": null,
-      "match": 26,
-      "reasons": [
-        "You like Action & Thriller"
       ]
     }
   ]
