@@ -1,6 +1,6 @@
 {
   "home_country": "CH",
-  "generated": "2026-12-18T10:31:00.942Z",
+  "generated": "2026-12-19T10:00:32.430Z",
   "movies": [
     {
       "imdb_id": "tt1457767",
@@ -113,7 +113,7 @@
       "ratings": {
         "tmdb": {
           "value": 7.543,
-          "votes": 13410
+          "votes": 13413
         },
         "imdb": null,
         "metascore": null,
@@ -3639,7 +3639,7 @@
             27,
             53
           ],
-          "vote": 7.494
+          "vote": 7.493
         },
         {
           "tmdb_id": 49018,
@@ -3705,7 +3705,7 @@
           "genre_ids": [
             27
           ],
-          "vote": 6.41
+          "vote": 6.408
         },
         {
           "tmdb_id": 10331,
@@ -3716,7 +3716,7 @@
             27,
             878
           ],
-          "vote": 7.604
+          "vote": 7.602
         },
         {
           "tmdb_id": 930600,
@@ -3730,7 +3730,7 @@
           "vote": 5.976
         }
       ],
-      "updated": "2026-12-18T10:30:53.453Z"
+      "updated": "2026-12-19T10:00:26.689Z"
     },
     {
       "imdb_id": "tt0245429",
@@ -3843,7 +3843,7 @@
       "ratings": {
         "tmdb": {
           "value": 8.537,
-          "votes": 19431
+          "votes": 19436
         },
         "imdb": null,
         "metascore": null,
@@ -4674,10 +4674,6 @@
           ],
           "buy": [
             {
-              "name": "Amazon Video",
-              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-            },
-            {
               "name": "Apple TV Store",
               "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
             },
@@ -5155,10 +5151,6 @@
             {
               "name": "Apple TV Store",
               "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-            },
-            {
-              "name": "Amazon Video",
-              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
             },
             {
               "name": "YouTube",
@@ -6683,7 +6675,7 @@
             10751,
             35
           ],
-          "vote": 6.463
+          "vote": 6.484
         },
         {
           "tmdb_id": 573683,
@@ -6722,7 +6714,7 @@
             10749,
             10751
           ],
-          "vote": 6.945
+          "vote": 6.9
         },
         {
           "tmdb_id": 683127,
@@ -6739,19 +6731,6 @@
           "vote": 5.926
         },
         {
-          "tmdb_id": 430447,
-          "title": "Mary and The Witch's Flower",
-          "year": "2017",
-          "poster": "/lq3OJQiJ8hlCr23LAdHbeU3eqBF.jpg",
-          "genre_ids": [
-            16,
-            12,
-            10751,
-            14
-          ],
-          "vote": 7.169
-        },
-        {
           "tmdb_id": 1358305,
           "title": "A Tooth Fairy Tale",
           "year": "2025",
@@ -6762,6 +6741,19 @@
             10751
           ],
           "vote": 8.5
+        },
+        {
+          "tmdb_id": 430447,
+          "title": "Mary and The Witch's Flower",
+          "year": "2017",
+          "poster": "/lq3OJQiJ8hlCr23LAdHbeU3eqBF.jpg",
+          "genre_ids": [
+            16,
+            12,
+            10751,
+            14
+          ],
+          "vote": 7.168
         },
         {
           "tmdb_id": 202575,
@@ -6787,7 +6779,7 @@
             10751,
             14
           ],
-          "vote": 6.572
+          "vote": 6.571
         },
         {
           "tmdb_id": 10144,
@@ -6824,10 +6816,10 @@
             14,
             10751
           ],
-          "vote": 7.233
+          "vote": 7.231
         }
       ],
-      "updated": "2026-12-18T10:30:53.829Z"
+      "updated": "2026-12-19T10:00:27.012Z"
     },
     {
       "imdb_id": "tt15239678",
@@ -6876,14 +6868,14 @@
       ],
       "writers": [
         "Denis Villeneuve",
-        "Jon Spaihts",
-        "Frank Herbert"
+        "Frank Herbert",
+        "Jon Spaihts"
       ],
       "cast": [
         {
           "name": "Timothée Chalamet",
           "character": "Paul Atreides",
-          "photo": "/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg"
+          "photo": "/qCAkCMPFFi54o2wJLR4VSFebsuI.jpg"
         },
         {
           "name": "Zendaya",
@@ -6940,8 +6932,8 @@
       "trailer": "https://www.youtube.com/watch?v=U2Qp5pL3ovA",
       "ratings": {
         "tmdb": {
-          "value": 8.143,
-          "votes": 9321
+          "value": 8.144,
+          "votes": 9336
         },
         "imdb": null,
         "metascore": null,
@@ -8851,10 +8843,6 @@
             {
               "name": "Sky Store",
               "logo": "/nNkZ1JKe6vNhzti14KiKEUWHE6H.png"
-            },
-            {
-              "name": "Amazon Video",
-              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
             }
           ]
         },
@@ -9956,10 +9944,6 @@
               "logo": "/872dfVu1biZISJ8rO143CZZutPR.png"
             },
             {
-              "name": "Amazon Video",
-              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-            },
-            {
               "name": "CHILI",
               "logo": "/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
             }
@@ -11011,6 +10995,10 @@
             {
               "name": "Apple TV Store",
               "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            },
+            {
+              "name": "Amazon Video",
+              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
             }
           ],
           "buy": [
@@ -11270,18 +11258,30 @@
             878,
             12
           ],
-          "vote": 7.788
+          "vote": 7.789
         },
         {
           "tmdb_id": 1170608,
           "title": "Dune: Part Three",
           "year": "2026",
-          "poster": "/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
+          "poster": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
           "genre_ids": [
             878,
             12
           ],
-          "vote": 7.244
+          "vote": 7.311
+        },
+        {
+          "tmdb_id": 841,
+          "title": "Dune",
+          "year": "1984",
+          "poster": "/4kJmUCE7mkVJjXa7A0g2rY4IGTm.jpg",
+          "genre_ids": [
+            28,
+            878,
+            12
+          ],
+          "vote": 6.201
         },
         {
           "tmdb_id": 412656,
@@ -11294,6 +11294,18 @@
             12
           ],
           "vote": 6.539
+        },
+        {
+          "tmdb_id": 299687,
+          "title": "The 5th Wave",
+          "year": "2016",
+          "poster": "/4Dd79cz5qxKNoKWg1xsfrpOchEr.jpg",
+          "genre_ids": [
+            878,
+            12,
+            28
+          ],
+          "vote": 5.951
         },
         {
           "tmdb_id": 9543,
@@ -11329,19 +11341,20 @@
             28,
             878
           ],
-          "vote": 7.479
+          "vote": 7.5
         },
         {
-          "tmdb_id": 604,
-          "title": "The Matrix Reloaded",
-          "year": "2003",
-          "poster": "/8xEVAe84zlL9rkfYT6dZXero4KK.jpg",
+          "tmdb_id": 294254,
+          "title": "Maze Runner: The Scorch Trials",
+          "year": "2015",
+          "poster": "/mYw7ZyejqSCPFlrT2jHZOESZDU3.jpg",
           "genre_ids": [
+            878,
             28,
             53,
-            878
+            12
           ],
-          "vote": 7.09
+          "vote": 6.726
         },
         {
           "tmdb_id": 127585,
@@ -11353,7 +11366,7 @@
             12,
             878
           ],
-          "vote": 7.542
+          "vote": 7.541
         },
         {
           "tmdb_id": 695721,
@@ -11365,7 +11378,7 @@
             28,
             12
           ],
-          "vote": 6.94
+          "vote": 6.9
         },
         {
           "tmdb_id": 262504,
@@ -11378,33 +11391,9 @@
             28
           ],
           "vote": 6.097
-        },
-        {
-          "tmdb_id": 447365,
-          "title": "Guardians of the Galaxy Vol. 3",
-          "year": "2023",
-          "poster": "/r2J02Z2OpNTctfOSN1Ydgii51I3.jpg",
-          "genre_ids": [
-            878,
-            12,
-            28
-          ],
-          "vote": 7.9
-        },
-        {
-          "tmdb_id": 81005,
-          "title": "Jack the Giant Slayer",
-          "year": "2013",
-          "poster": "/9jSI7saUX9Qz0JLh19jX2ulEwL7.jpg",
-          "genre_ids": [
-            14,
-            28,
-            12
-          ],
-          "vote": 5.921
         }
       ],
-      "updated": "2026-12-18T10:30:54.211Z"
+      "updated": "2026-12-19T10:00:27.299Z"
     },
     {
       "imdb_id": "tt2056785",
@@ -11520,8 +11509,8 @@
       "trailer": "https://www.youtube.com/watch?v=bJQGtSeLPII",
       "ratings": {
         "tmdb": {
-          "value": 8.269,
-          "votes": 512
+          "value": 8.273,
+          "votes": 521
         },
         "imdb": null,
         "metascore": null,
@@ -12232,6 +12221,17 @@
       },
       "recommendations": [
         {
+          "tmdb_id": 346687,
+          "title": "The Water Man",
+          "year": "2020",
+          "poster": "/krupbFlSTnnKIjpRryrg2CTdeIL.jpg",
+          "genre_ids": [
+            12,
+            14
+          ],
+          "vote": 6.05
+        },
+        {
           "tmdb_id": 1007757,
           "title": "Swapped",
           "year": "2026",
@@ -12242,18 +12242,7 @@
             10751,
             14
           ],
-          "vote": 8.809
-        },
-        {
-          "tmdb_id": 346687,
-          "title": "The Water Man",
-          "year": "2020",
-          "poster": "/krupbFlSTnnKIjpRryrg2CTdeIL.jpg",
-          "genre_ids": [
-            12,
-            14
-          ],
-          "vote": 6.05
+          "vote": 8.81
         },
         {
           "tmdb_id": 59981,
@@ -12268,19 +12257,6 @@
           "vote": 6.253
         },
         {
-          "tmdb_id": 10315,
-          "title": "Fantastic Mr. Fox",
-          "year": "2009",
-          "poster": "/bOVr292mwn3jxr1e0NmUPM1rcjo.jpg",
-          "genre_ids": [
-            12,
-            16,
-            35,
-            10751
-          ],
-          "vote": 7.831
-        },
-        {
           "tmdb_id": 10539,
           "title": "James and the Giant Peach",
           "year": "1996",
@@ -12291,20 +12267,33 @@
             12,
             14
           ],
-          "vote": 6.625
+          "vote": 6.627
         },
         {
-          "tmdb_id": 805051,
-          "title": "Welcome to Smelliville",
-          "year": "2021",
-          "poster": "/ArjU46Pq0TaPVhvjedZ0zfT82qM.jpg",
+          "tmdb_id": 15139,
+          "title": "The Pagemaster",
+          "year": "1994",
+          "poster": "/iIWUuCjN8VND7BDugvf45LveA6p.jpg",
+          "genre_ids": [
+            10751,
+            14,
+            16,
+            12
+          ],
+          "vote": 6.4
+        },
+        {
+          "tmdb_id": 955644,
+          "title": "Mia and Me: The Hero of Centopia",
+          "year": "2022",
+          "poster": "/uHYoyAFffEKWRAH8cNaWI7xClj0.jpg",
           "genre_ids": [
             16,
+            14,
             12,
-            10751,
-            14
+            10751
           ],
-          "vote": 6.699
+          "vote": 6.7
         },
         {
           "tmdb_id": 116711,
@@ -12317,20 +12306,32 @@
             10751,
             14
           ],
-          "vote": 6.572
+          "vote": 6.571
         },
         {
-          "tmdb_id": 21379,
-          "title": "Bionicle 2: Legends of Metru Nui",
-          "year": "2004",
-          "poster": "/z7PwIVnWYjXIRlOaByXMW6CmteV.jpg",
+          "tmdb_id": 805051,
+          "title": "Welcome to Smelliville",
+          "year": "2021",
+          "poster": "/ArjU46Pq0TaPVhvjedZ0zfT82qM.jpg",
           "genre_ids": [
-            28,
             16,
-            14,
-            10751
+            12,
+            10751,
+            14
           ],
-          "vote": 5.917
+          "vote": 6.7
+        },
+        {
+          "tmdb_id": 1140521,
+          "title": "The Magic Faraway Tree",
+          "year": "2026",
+          "poster": "/udXvLxC5gAqN8SinemyFBEcHpTf.jpg",
+          "genre_ids": [
+            12,
+            10751,
+            14
+          ],
+          "vote": 6.976
         },
         {
           "tmdb_id": 10837,
@@ -12347,45 +12348,32 @@
           "vote": 6.701
         },
         {
-          "tmdb_id": 15139,
-          "title": "The Pagemaster",
-          "year": "1994",
-          "poster": "/iIWUuCjN8VND7BDugvf45LveA6p.jpg",
+          "tmdb_id": 739547,
+          "title": "Thelma the Unicorn",
+          "year": "2024",
+          "poster": "/yutiEZ7taGDNau2jGjKIdDwQpDw.jpg",
+          "genre_ids": [
+            16,
+            14,
+            10751
+          ],
+          "vote": 6.823
+        },
+        {
+          "tmdb_id": 13225,
+          "title": "FernGully: The Last Rainforest",
+          "year": "1992",
+          "poster": "/xkJxdeaibcrcsi1XHvT0IuOjdzB.jpg",
           "genre_ids": [
             10751,
             14,
             16,
             12
           ],
-          "vote": 6.4
-        },
-        {
-          "tmdb_id": 11837,
-          "title": "Watership Down",
-          "year": "1978",
-          "poster": "/q9ZcNxfquJbMTd6UfhAlJbmLBts.jpg",
-          "genre_ids": [
-            12,
-            16,
-            18
-          ],
-          "vote": 7.224
-        },
-        {
-          "tmdb_id": 955644,
-          "title": "Mia and Me: The Hero of Centopia",
-          "year": "2022",
-          "poster": "/uHYoyAFffEKWRAH8cNaWI7xClj0.jpg",
-          "genre_ids": [
-            16,
-            14,
-            12,
-            10751
-          ],
-          "vote": 6.7
+          "vote": 6.397
         }
       ],
-      "updated": "2026-12-18T10:30:54.583Z"
+      "updated": "2026-12-19T10:00:27.581Z"
     },
     {
       "imdb_id": "tt22084616",
@@ -12501,8 +12489,8 @@
       "trailer": "https://www.youtube.com/watch?v=P3uI5sLosKU",
       "ratings": {
         "tmdb": {
-          "value": 8.414,
-          "votes": 7663
+          "value": 8.4,
+          "votes": 7689
         },
         "imdb": null,
         "metascore": null,
@@ -13616,6 +13604,10 @@
             }
           ],
           "buy": [
+            {
+              "name": "JustWatch TV Store",
+              "logo": "/aaFIYn2NGPCo0rpLiWokbvNqNJd.png"
+            },
             {
               "name": "Apple TV Store",
               "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
@@ -14862,6 +14854,10 @@
             {
               "name": "Netflix",
               "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            },
+            {
+              "name": "Telia Play",
+              "logo": "/cNOoXFJAxHhuvFzZD3ozinKYg6V.png"
             }
           ],
           "rent": [
@@ -15233,6 +15229,10 @@
             {
               "name": "Apple TV Store",
               "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            },
+            {
+              "name": "JustWatch TV Store",
+              "logo": "/aaFIYn2NGPCo0rpLiWokbvNqNJd.png"
             },
             {
               "name": "Amazon Video",
@@ -15865,7 +15865,7 @@
             12,
             878
           ],
-          "vote": 6.569
+          "vote": 6.568
         },
         {
           "tmdb_id": 640146,
@@ -15878,18 +15878,6 @@
             878
           ],
           "vote": 6.186
-        },
-        {
-          "tmdb_id": 580489,
-          "title": "Venom: Let There Be Carnage",
-          "year": "2021",
-          "poster": "/pzKsRuKLFmYrW5Q0q8E8G78Tcgo.jpg",
-          "genre_ids": [
-            878,
-            28,
-            12
-          ],
-          "vote": 6.711
         },
         {
           "tmdb_id": 271110,
@@ -15973,7 +15961,7 @@
             12,
             878
           ],
-          "vote": 6.1
+          "vote": 6.06
         },
         {
           "tmdb_id": 453395,
@@ -15986,9 +15974,21 @@
             12
           ],
           "vote": 7.213
+        },
+        {
+          "tmdb_id": 10138,
+          "title": "Iron Man 2",
+          "year": "2010",
+          "poster": "/6WBeq4fCfn7AN0o21W9qNcRF2l9.jpg",
+          "genre_ids": [
+            12,
+            28,
+            878
+          ],
+          "vote": 6.857
         }
       ],
-      "updated": "2026-12-18T10:30:54.961Z"
+      "updated": "2026-12-19T10:00:27.896Z"
     },
     {
       "imdb_id": "tt45368240",
@@ -16096,8 +16096,8 @@
       "trailer": "https://www.youtube.com/watch?v=IEx8D1Wb__U",
       "ratings": {
         "tmdb": {
-          "value": 8.335,
-          "votes": 570
+          "value": 8.3,
+          "votes": 585
         },
         "imdb": null,
         "metascore": null,
@@ -16840,7 +16840,7 @@
           "genre_ids": [
             99
           ],
-          "vote": 6.2
+          "vote": 6.201
         },
         {
           "tmdb_id": 653729,
@@ -16953,10 +16953,10 @@
           "genre_ids": [
             99
           ],
-          "vote": 6.7
+          "vote": 6.72
         }
       ],
-      "updated": "2026-12-18T10:30:55.379Z"
+      "updated": "2026-12-19T10:00:28.173Z"
     },
     {
       "imdb_id": "tt21357150",
@@ -16968,7 +16968,7 @@
       "title": "Avengers: Doomsday",
       "original_title": "Avengers: Doomsday",
       "year": "2026",
-      "release_date": "2026-12-16",
+      "release_date": "2026-12-15",
       "status": "Released",
       "runtime": 152,
       "tagline": "Meet your doom.",
@@ -17067,8 +17067,8 @@
       "trailer": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
       "ratings": {
         "tmdb": {
-          "value": 6.754,
-          "votes": 416
+          "value": 6.729,
+          "votes": 568
         },
         "imdb": null,
         "metascore": null,
@@ -17102,7 +17102,7 @@
             {
               "type": "Theatrical",
               "typeId": 3,
-              "date": "2026-12-16"
+              "date": "2026-12-15"
             }
           ],
           "AT": [
@@ -17130,7 +17130,7 @@
             {
               "type": "Theatrical",
               "typeId": 3,
-              "date": "2026-12-16"
+              "date": "2026-12-18"
             }
           ],
           "BE": [
@@ -17490,6 +17490,13 @@
               "date": "2026-12-16"
             }
           ],
+          "RS": [
+            {
+              "type": "Theatrical",
+              "typeId": 3,
+              "date": "2026-12-16"
+            }
+          ],
           "SA": [
             {
               "type": "Theatrical",
@@ -17577,7 +17584,7 @@
             {
               "type": "Theatrical",
               "typeId": 3,
-              "date": "2026-12-17"
+              "date": "2026-12-15"
             }
           ],
           "VN": [
@@ -17609,7 +17616,7 @@
             28,
             878
           ],
-          "vote": 8.246
+          "vote": 8.245
         },
         {
           "tmdb_id": 271110,
@@ -17633,7 +17640,7 @@
             12,
             878
           ],
-          "vote": 6.1
+          "vote": 6.06
         },
         {
           "tmdb_id": 447365,
@@ -17645,7 +17652,7 @@
             12,
             28
           ],
-          "vote": 7.9
+          "vote": 7.93
         },
         {
           "tmdb_id": 320288,
@@ -17693,7 +17700,7 @@
             28,
             878
           ],
-          "vote": 6.856
+          "vote": 6.857
         },
         {
           "tmdb_id": 299534,
@@ -17705,7 +17712,7 @@
             878,
             28
           ],
-          "vote": 8.2
+          "vote": 8.245
         },
         {
           "tmdb_id": 1452,
@@ -17744,7 +17751,7 @@
           "vote": 7.2
         }
       ],
-      "updated": "2026-12-18T10:30:55.825Z"
+      "updated": "2026-12-19T10:00:28.456Z"
     },
     {
       "imdb_id": "tt31378509",
@@ -17781,7 +17788,7 @@
         "messianic",
         "political conspiracy"
       ],
-      "poster": "/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
+      "poster": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "backdrop": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "directors": [
         "Denis Villeneuve"
@@ -17795,7 +17802,7 @@
         {
           "name": "Timothée Chalamet",
           "character": "Paul Atreides",
-          "photo": "/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg"
+          "photo": "/qCAkCMPFFi54o2wJLR4VSFebsuI.jpg"
         },
         {
           "name": "Zendaya",
@@ -17853,8 +17860,8 @@
       "trailer": "https://www.youtube.com/watch?v=uJqaGLmZpGo",
       "ratings": {
         "tmdb": {
-          "value": 7.244,
-          "votes": 221
+          "value": 7.316,
+          "votes": 297
         },
         "imdb": null,
         "metascore": null,
@@ -17874,8 +17881,7 @@
             {
               "type": "Theatrical",
               "typeId": 3,
-              "date": "2026-12-16",
-              "note": "subtitled, 2D"
+              "date": "2026-12-16"
             }
           ],
           "AR": [
@@ -17989,25 +17995,6 @@
               "date": "2026-12-17"
             }
           ],
-          "CN": [
-            {
-              "type": "Theatrical (limited)",
-              "typeId": 2,
-              "date": "2026-12-19",
-              "note": "IMAX / IMAX GT / CINITY "
-            },
-            {
-              "type": "Theatrical (limited)",
-              "typeId": 2,
-              "date": "2026-12-26",
-              "note": "12月26日-12月27日14:00-22:00开启二轮点映"
-            },
-            {
-              "type": "Theatrical",
-              "typeId": 3,
-              "date": "2026-12-31"
-            }
-          ],
           "CO": [
             {
               "type": "Theatrical",
@@ -18097,12 +18084,6 @@
               "note": "London, England"
             },
             {
-              "type": "Theatrical (limited)",
-              "typeId": 2,
-              "date": "2026-12-15",
-              "note": "Preview theatrical screenings"
-            },
-            {
               "type": "Theatrical",
               "typeId": 3,
               "date": "2026-12-18"
@@ -18145,12 +18126,6 @@
           ],
           "ID": [
             {
-              "type": "Theatrical (limited)",
-              "typeId": 2,
-              "date": "2026-12-15",
-              "note": "Sneak Preview"
-            },
-            {
               "type": "Theatrical",
               "typeId": 3,
               "date": "2026-12-16"
@@ -18164,12 +18139,6 @@
             }
           ],
           "IL": [
-            {
-              "type": "Theatrical (limited)",
-              "typeId": 2,
-              "date": "2026-12-15",
-              "note": "Previews"
-            },
             {
               "type": "Theatrical",
               "typeId": 3,
@@ -18333,12 +18302,6 @@
           ],
           "PH": [
             {
-              "type": "Theatrical (limited)",
-              "typeId": 2,
-              "date": "2026-12-15",
-              "note": "Sneak Preview"
-            },
-            {
               "type": "Theatrical",
               "typeId": 3,
               "date": "2026-12-16"
@@ -18421,11 +18384,6 @@
               "type": "Premiere",
               "typeId": 1,
               "date": "2026-12-11"
-            },
-            {
-              "type": "Theatrical (limited)",
-              "typeId": 2,
-              "date": "2026-12-16"
             },
             {
               "type": "Theatrical",
@@ -18557,7 +18515,7 @@
             12,
             28
           ],
-          "vote": 6.548
+          "vote": 6.547
         },
         {
           "tmdb_id": 181812,
@@ -18580,7 +18538,7 @@
             878,
             12
           ],
-          "vote": 7.788
+          "vote": 7.789
         },
         {
           "tmdb_id": 330459,
@@ -18640,7 +18598,7 @@
             28,
             878
           ],
-          "vote": 7.479
+          "vote": 7.5
         },
         {
           "tmdb_id": 559581,
@@ -18652,10 +18610,10 @@
             18,
             53
           ],
-          "vote": 6.026
+          "vote": 6.022
         }
       ],
-      "updated": "2026-12-18T10:30:56.199Z"
+      "updated": "2026-12-19T10:00:28.734Z"
     },
     {
       "imdb_id": "tt16360004",
@@ -18972,7 +18930,7 @@
             12,
             878
           ],
-          "vote": 8.343
+          "vote": 8.3
         },
         {
           "tmdb_id": 225925,
@@ -18986,7 +18944,7 @@
             10770,
             878
           ],
-          "vote": 5.869
+          "vote": 5.871
         },
         {
           "tmdb_id": 558,
@@ -18998,7 +18956,7 @@
             12,
             878
           ],
-          "vote": 7.344
+          "vote": 7.345
         },
         {
           "tmdb_id": 556901,
@@ -19016,6 +18974,19 @@
           "vote": 7.486
         },
         {
+          "tmdb_id": 324857,
+          "title": "Spider-Man: Into the Spider-Verse",
+          "year": "2018",
+          "poster": "/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg",
+          "genre_ids": [
+            16,
+            28,
+            12,
+            878
+          ],
+          "vote": 8.4
+        },
+        {
           "tmdb_id": 284274,
           "title": "Iron Man & Captain America: Heroes United",
           "year": "2014",
@@ -19027,32 +18998,6 @@
             878
           ],
           "vote": 6.431
-        },
-        {
-          "tmdb_id": 324857,
-          "title": "Spider-Man: Into the Spider-Verse",
-          "year": "2018",
-          "poster": "/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg",
-          "genre_ids": [
-            16,
-            28,
-            12,
-            878
-          ],
-          "vote": 8.404
-        },
-        {
-          "tmdb_id": 76589,
-          "title": "Justice League: Doom",
-          "year": "2012",
-          "poster": "/jmEAGjDAIZdQQNASygPsATBgKBC.jpg",
-          "genre_ids": [
-            28,
-            16,
-            878,
-            14
-          ],
-          "vote": 7.422
         },
         {
           "tmdb_id": 270768,
@@ -19067,6 +19012,19 @@
             878
           ],
           "vote": 7.5
+        },
+        {
+          "tmdb_id": 76589,
+          "title": "Justice League: Doom",
+          "year": "2012",
+          "poster": "/jmEAGjDAIZdQQNASygPsATBgKBC.jpg",
+          "genre_ids": [
+            28,
+            16,
+            878,
+            14
+          ],
+          "vote": 7.422
         },
         {
           "tmdb_id": 324849,
@@ -19093,7 +19051,7 @@
             12,
             878
           ],
-          "vote": 7.059
+          "vote": 7.1
         },
         {
           "tmdb_id": 242643,
@@ -19118,10 +19076,10 @@
             12,
             878
           ],
-          "vote": 6.569
+          "vote": 6.568
         }
       ],
-      "updated": "2026-12-18T10:30:56.577Z"
+      "updated": "2026-12-19T10:00:29.016Z"
     },
     {
       "imdb_id": "tt18270542",
@@ -19168,7 +19126,7 @@
         "adult animation"
       ],
       "poster": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-      "backdrop": "/fIasmgdkIAJVMrDsPtjVQJR8DsT.jpg",
+      "backdrop": "/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg",
       "directors": [
         "Brad Bird"
       ],
@@ -19176,22 +19134,22 @@
         "Brad Bird",
         "Matthew Robbins",
         "Clarisse Chua",
-        "Victor Sampaio"
+        "Vitor Sérgio Sampaio"
       ],
       "cast": [
         {
           "name": "Sam Rockwell",
-          "character": "Raymond Gunn (voice)",
+          "character": "Ray Gunn (voice)",
           "photo": "/afYhNpLwpa65Yy0Q0g00FNFhzx5.jpg"
         },
         {
           "name": "Scarlett Johansson",
-          "character": "Venus Nova / Red (voice)",
-          "photo": "/2I2xAQmL87k5YswCnc4vHjpXxE0.jpg"
+          "character": "Venus Nova (voice)",
+          "photo": "/mjReG6rR7NPMEIWb1T4YWtV11ty.jpg"
         },
         {
           "name": "Tom Waits",
-          "character": "Eye-Ra (voice)",
+          "character": "Eye-Ra Kadok (voice)",
           "photo": "/uxDkURjzHnaglIH2YRWUMJjoDx.jpg"
         },
         {
@@ -19206,7 +19164,7 @@
         },
         {
           "name": "Matt Berry",
-          "character": "Francis 'Slugsy' Xavier (voice)",
+          "character": "Francis Xavier (voice)",
           "photo": "/1UCAuXgzQfeANlLnZFVSuq0OFhR.jpg"
         },
         {
@@ -19215,19 +19173,19 @@
           "photo": "/wVcbrae4eRqGMFZz8Eh52Dl1biP.jpg"
         },
         {
-          "name": "Kathryn Hunter",
-          "character": "Vanzine Kaluta (voice)",
-          "photo": "/ni98cNE8kOAj6kcpEVmIfi8iAsw.jpg"
-        },
-        {
-          "name": "Faruq Tauheed",
-          "character": "Lou Blevins (voice)",
-          "photo": "/2sxcnKVozWucSaltY2XF8RYSYUW.jpg"
-        },
-        {
           "name": "Michael Chernus",
           "character": "Sam Stelfreeze (voice)",
           "photo": "/tqtVxv36oQf4LlHpR3nlfUCm6M4.jpg"
+        },
+        {
+          "name": "Buck Chavez",
+          "character": "Floyd Merkerson (voice)",
+          "photo": null
+        },
+        {
+          "name": "Brad Bird",
+          "character": "Gunsel / Musker (voice)",
+          "photo": "/uk7cGqV5MYnbXmR6KDpN8iJ3O1x.jpg"
         }
       ],
       "countries": [
@@ -19240,8 +19198,8 @@
       "trailer": "https://www.youtube.com/watch?v=oAmCTknTA6I",
       "ratings": {
         "tmdb": {
-          "value": 8,
-          "votes": 14
+          "value": 7.7,
+          "votes": 42
         },
         "imdb": null,
         "metascore": null,
@@ -19933,6 +19891,19 @@
       "availability": {},
       "recommendations": [
         {
+          "tmdb_id": 123025,
+          "title": "Batman: The Dark Knight Returns, Part 1",
+          "year": "2012",
+          "poster": "/rVr2Tdp2LcL3DheXUrVN345Myhg.jpg",
+          "genre_ids": [
+            878,
+            28,
+            16,
+            9648
+          ],
+          "vote": 7.749
+        },
+        {
           "tmdb_id": 75612,
           "title": "Oblivion",
           "year": "2013",
@@ -19970,7 +19941,7 @@
             9648,
             878
           ],
-          "vote": 6.313
+          "vote": 6.312
         },
         {
           "tmdb_id": 354857,
@@ -19996,7 +19967,7 @@
             10751,
             878
           ],
-          "vote": 6.514
+          "vote": 6.513
         },
         {
           "tmdb_id": 16577,
@@ -20009,7 +19980,7 @@
             10751,
             878
           ],
-          "vote": 6.3
+          "vote": 6.34
         },
         {
           "tmdb_id": 1003580,
@@ -20048,31 +20019,6 @@
           "vote": 7.525
         },
         {
-          "tmdb_id": 84329,
-          "title": "Robot & Frank",
-          "year": "2012",
-          "poster": "/602vUwe1GPmaRvcrT3OQWqH1Nm1.jpg",
-          "genre_ids": [
-            878,
-            35,
-            80
-          ],
-          "vote": 6.9
-        },
-        {
-          "tmdb_id": 17009,
-          "title": "Jetsons: The Movie",
-          "year": "1990",
-          "poster": "/u7MciwvfyYrvZEua22wz48Puu7O.jpg",
-          "genre_ids": [
-            16,
-            35,
-            10751,
-            878
-          ],
-          "vote": 6.142
-        },
-        {
           "tmdb_id": 1267,
           "title": "Meet the Robinsons",
           "year": "2007",
@@ -20084,10 +20030,22 @@
             878,
             12
           ],
-          "vote": 6.956
+          "vote": 6.955
+        },
+        {
+          "tmdb_id": 84329,
+          "title": "Robot & Frank",
+          "year": "2012",
+          "poster": "/602vUwe1GPmaRvcrT3OQWqH1Nm1.jpg",
+          "genre_ids": [
+            878,
+            35,
+            80
+          ],
+          "vote": 6.9
         }
       ],
-      "updated": "2026-12-18T10:30:56.947Z"
+      "updated": "2026-12-19T10:00:29.323Z"
     },
     {
       "imdb_id": "tt16744566",
@@ -20386,7 +20344,7 @@
             35,
             10751
           ],
-          "vote": 6.6
+          "vote": 6.635
         },
         {
           "tmdb_id": 454626,
@@ -20412,7 +20370,7 @@
             35,
             10751
           ],
-          "vote": 7.585
+          "vote": 7.584
         },
         {
           "tmdb_id": 136793,
@@ -20431,7 +20389,7 @@
           "tmdb_id": 979296,
           "title": "Sonic Drone Home",
           "year": "2022",
-          "poster": "/ifc2YN7eZeHKwaoiT0Xn8LiJCFb.jpg",
+          "poster": "/rnzJdIllWDn5SB1EhGPclSXLRDt.jpg",
           "genre_ids": [
             28,
             10751,
@@ -20518,7 +20476,7 @@
           "vote": 6.097
         }
       ],
-      "updated": "2026-12-18T10:30:57.335Z"
+      "updated": "2026-12-19T10:00:29.605Z"
     },
     {
       "imdb_id": "tt31450459",
@@ -20637,8 +20595,8 @@
       "trailer": "https://www.youtube.com/watch?v=job8V254NAE",
       "ratings": {
         "tmdb": {
-          "value": 7.463,
-          "votes": 575
+          "value": 7.46,
+          "votes": 576
         },
         "imdb": null,
         "metascore": null,
@@ -21421,7 +21379,18 @@
             878,
             10770
           ],
-          "vote": 7.529
+          "vote": 7.537
+        },
+        {
+          "tmdb_id": 13820,
+          "title": "Repo Man",
+          "year": "1984",
+          "poster": "/bjuu5UceuVUNUjnOC2fBzL3hZKC.jpg",
+          "genre_ids": [
+            35,
+            878
+          ],
+          "vote": 6.63
         },
         {
           "tmdb_id": 507244,
@@ -21433,18 +21402,7 @@
             878,
             35
           ],
-          "vote": 6.188
-        },
-        {
-          "tmdb_id": 13820,
-          "title": "Repo Man",
-          "year": "1984",
-          "poster": "/bjuu5UceuVUNUjnOC2fBzL3hZKC.jpg",
-          "genre_ids": [
-            35,
-            878
-          ],
-          "vote": 6.637
+          "vote": 6.2
         },
         {
           "tmdb_id": 26639,
@@ -21467,7 +21425,7 @@
             878,
             35
           ],
-          "vote": 6.151
+          "vote": 6.158
         },
         {
           "tmdb_id": 7512,
@@ -21478,19 +21436,7 @@
             35,
             878
           ],
-          "vote": 6.38
-        },
-        {
-          "tmdb_id": 15664,
-          "title": "Right at Your Door",
-          "year": "2006",
-          "poster": "/sBkCtdpkWRiisQ3vzyNOZ72biCB.jpg",
-          "genre_ids": [
-            18,
-            53,
-            878
-          ],
-          "vote": 5.839
+          "vote": 6.375
         },
         {
           "tmdb_id": 68724,
@@ -21526,9 +21472,21 @@
             18
           ],
           "vote": 6.732
+        },
+        {
+          "tmdb_id": 736769,
+          "title": "They Cloned Tyrone",
+          "year": "2023",
+          "poster": "/hnzXoDaK346U4ByfvQenu2DZnTg.jpg",
+          "genre_ids": [
+            35,
+            878,
+            9648
+          ],
+          "vote": 6.548
         }
       ],
-      "updated": "2026-12-18T10:30:57.761Z"
+      "updated": "2026-12-19T10:00:29.884Z"
     },
     {
       "imdb_id": "tt32820897",
@@ -21639,7 +21597,7 @@
       "ratings": {
         "tmdb": {
           "value": 8.783,
-          "votes": 2438
+          "votes": 2439
         },
         "imdb": null,
         "metascore": null,
@@ -24859,7 +24817,7 @@
             18,
             10749
           ],
-          "vote": 7.078
+          "vote": 7.1
         },
         {
           "tmdb_id": 73245,
@@ -24949,7 +24907,7 @@
           "vote": 7.183
         }
       ],
-      "updated": "2026-12-18T10:30:58.142Z"
+      "updated": "2026-12-19T10:00:30.178Z"
     },
     {
       "imdb_id": "tt34384661",
@@ -25062,7 +25020,7 @@
       "ratings": {
         "tmdb": {
           "value": 7.6,
-          "votes": 371
+          "votes": 372
         },
         "imdb": null,
         "metascore": null,
@@ -25703,20 +25661,7 @@
             27,
             28
           ],
-          "vote": 7.6
-        },
-        {
-          "tmdb_id": 39468,
-          "title": "Godzilla vs. Megaguirus",
-          "year": "2000",
-          "poster": "/2KTmuhq1KJOsBBC0yK22sWZ6IX5.jpg",
-          "genre_ids": [
-            28,
-            878,
-            53,
-            27
-          ],
-          "vote": 6.665
+          "vote": 7.635
         },
         {
           "tmdb_id": 3107,
@@ -25754,6 +25699,18 @@
           "vote": 7.3
         },
         {
+          "tmdb_id": 10643,
+          "title": "Godzilla 2000: Millennium",
+          "year": "1999",
+          "poster": "/7BrjFxV0j5VzZRfVYeYbFXMUweB.jpg",
+          "genre_ids": [
+            28,
+            12,
+            878
+          ],
+          "vote": 6.9
+        },
+        {
           "tmdb_id": 536115,
           "title": "Godzilla: The Planet Eater",
           "year": "2018",
@@ -25765,18 +25722,6 @@
             12
           ],
           "vote": 6.482
-        },
-        {
-          "tmdb_id": 10643,
-          "title": "Godzilla 2000: Millennium",
-          "year": "1999",
-          "poster": "/7BrjFxV0j5VzZRfVYeYbFXMUweB.jpg",
-          "genre_ids": [
-            28,
-            12,
-            878
-          ],
-          "vote": 6.9
         },
         {
           "tmdb_id": 823464,
@@ -25791,6 +25736,18 @@
           "vote": 7.015
         },
         {
+          "tmdb_id": 12636,
+          "title": "Godzilla Against MechaGodzilla",
+          "year": "2002",
+          "poster": "/Kg6J3qyf80cwnKkv1YorSjkNaK.jpg",
+          "genre_ids": [
+            28,
+            878,
+            53
+          ],
+          "vote": 7.5
+        },
+        {
           "tmdb_id": 340382,
           "title": "Attack on Titan II: End of the World",
           "year": "2015",
@@ -25801,6 +25758,18 @@
             28
           ],
           "vote": 6.363
+        },
+        {
+          "tmdb_id": 19336,
+          "title": "Godzilla vs. Gigan",
+          "year": "1972",
+          "poster": "/pNQro37cFrg4Lfz5DUbRFZlMG3y.jpg",
+          "genre_ids": [
+            28,
+            12,
+            878
+          ],
+          "vote": 6.4
         },
         {
           "tmdb_id": 449574,
@@ -25826,21 +25795,9 @@
             28
           ],
           "vote": 7.424
-        },
-        {
-          "tmdb_id": 268896,
-          "title": "Pacific Rim: Uprising",
-          "year": "2018",
-          "poster": "/nFWhttU8PM50t25NPdy7PE7rv3G.jpg",
-          "genre_ids": [
-            28,
-            14,
-            878
-          ],
-          "vote": 6.103
         }
       ],
-      "updated": "2026-12-18T10:30:58.513Z"
+      "updated": "2026-12-19T10:00:30.461Z"
     },
     {
       "imdb_id": "tt35538033",
@@ -25956,8 +25913,8 @@
       "trailer": "https://www.youtube.com/watch?v=mNd1gb19A-c",
       "ratings": {
         "tmdb": {
-          "value": 7.52,
-          "votes": 2987
+          "value": 7.5,
+          "votes": 2999
         },
         "imdb": null,
         "metascore": null,
@@ -26895,6 +26852,10 @@
           ],
           "buy": [
             {
+              "name": "JustWatch TV Store",
+              "logo": "/aaFIYn2NGPCo0rpLiWokbvNqNJd.png"
+            },
+            {
               "name": "Apple TV Store",
               "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
             },
@@ -26956,12 +26917,6 @@
         },
         "BO": {
           "link": "https://www.themoviedb.org/movie/1423191-resident-evil/watch?locale=BO",
-          "rent": [
-            {
-              "name": "Apple TV Store",
-              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-            }
-          ],
           "buy": [
             {
               "name": "Apple TV Store",
@@ -26971,12 +26926,6 @@
         },
         "BR": {
           "link": "https://www.themoviedb.org/movie/1423191-resident-evil/watch?locale=BR",
-          "flatrate": [
-            {
-              "name": "Claro tv+",
-              "logo": "/olzQMHt2SX7iNy8WDMR299hVFcL.png"
-            }
-          ],
           "buy": [
             {
               "name": "Apple TV Store",
@@ -27767,10 +27716,6 @@
               "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
             },
             {
-              "name": "Go3",
-              "logo": "/bWrdc66M5z0FJgznkdRdPueU2S.png"
-            },
-            {
               "name": "Amazon Video",
               "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
             }
@@ -27803,12 +27748,6 @@
         },
         "MX": {
           "link": "https://www.themoviedb.org/movie/1423191-resident-evil/watch?locale=MX",
-          "rent": [
-            {
-              "name": "Apple TV Store",
-              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-            }
-          ],
           "buy": [
             {
               "name": "Apple TV Store",
@@ -27978,6 +27917,10 @@
               "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
             },
             {
+              "name": "JustWatch TV Store",
+              "logo": "/aaFIYn2NGPCo0rpLiWokbvNqNJd.png"
+            },
+            {
               "name": "Amazon Video",
               "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
             }
@@ -28099,12 +28042,6 @@
         },
         "PY": {
           "link": "https://www.themoviedb.org/movie/1423191-resident-evil/watch?locale=PY",
-          "rent": [
-            {
-              "name": "Apple TV Store",
-              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-            }
-          ],
           "buy": [
             {
               "name": "Apple TV Store",
@@ -28397,7 +28334,7 @@
             53,
             878
           ],
-          "vote": 7.2
+          "vote": 7.241
         },
         {
           "tmdb_id": 294254,
@@ -28422,7 +28359,7 @@
             28,
             878
           ],
-          "vote": 6.687
+          "vote": 6.686
         },
         {
           "tmdb_id": 9599,
@@ -28520,7 +28457,7 @@
           "vote": 6.447
         }
       ],
-      "updated": "2026-12-18T10:30:58.882Z"
+      "updated": "2026-12-19T10:00:30.759Z"
     },
     {
       "imdb_id": "tt34890576",
@@ -28635,7 +28572,7 @@
       "ratings": {
         "tmdb": {
           "value": 7.73,
-          "votes": 1131
+          "votes": 1158
         },
         "imdb": null,
         "metascore": null,
@@ -31047,7 +30984,7 @@
             53,
             878
           ],
-          "vote": 7.512
+          "vote": 7.511
         },
         {
           "tmdb_id": 280,
@@ -31073,6 +31010,18 @@
           "vote": 5.954
         },
         {
+          "tmdb_id": 12476,
+          "title": "The Hidden",
+          "year": "1987",
+          "poster": "/pCoFtULUIebq13EU9glcZjfdC1a.jpg",
+          "genre_ids": [
+            28,
+            878,
+            27
+          ],
+          "vote": 6.886
+        },
+        {
           "tmdb_id": 33278,
           "title": "Deadly Friend",
           "year": "1986",
@@ -31084,18 +31033,6 @@
           "vote": 6.121
         },
         {
-          "tmdb_id": 12476,
-          "title": "The Hidden",
-          "year": "1987",
-          "poster": "/pCoFtULUIebq13EU9glcZjfdC1a.jpg",
-          "genre_ids": [
-            28,
-            878,
-            27
-          ],
-          "vote": 6.896
-        },
-        {
           "tmdb_id": 9383,
           "title": "Hollow Man",
           "year": "2000",
@@ -31105,7 +31042,7 @@
             878,
             53
           ],
-          "vote": 5.998
+          "vote": 5.999
         },
         {
           "tmdb_id": 1084199,
@@ -31117,7 +31054,7 @@
             878,
             53
           ],
-          "vote": 7
+          "vote": 6.986
         },
         {
           "tmdb_id": 218,
@@ -31168,19 +31105,19 @@
           "vote": 6.431
         },
         {
-          "tmdb_id": 13059,
-          "title": "The Signal",
-          "year": "2007",
-          "poster": "/qRs8osQJZLItwQER2bzuuK9A0sp.jpg",
+          "tmdb_id": 819876,
+          "title": "Crimes of the Future",
+          "year": "2022",
+          "poster": "/RAFYMC0NgK9In9aGY6k6wsIL8w.jpg",
           "genre_ids": [
-            27,
             878,
+            27,
             53
           ],
-          "vote": 5.918
+          "vote": 6.011
         }
       ],
-      "updated": "2026-12-18T10:30:59.264Z"
+      "updated": "2026-12-19T10:00:31.055Z"
     },
     {
       "imdb_id": "tt32558705",
@@ -31291,8 +31228,8 @@
       "trailer": "https://www.youtube.com/watch?v=Dr060OLTodE",
       "ratings": {
         "tmdb": {
-          "value": 7.579,
-          "votes": 764
+          "value": 7.576,
+          "votes": 767
         },
         "imdb": null,
         "metascore": null,
@@ -31868,7 +31805,7 @@
             28,
             12
           ],
-          "vote": 6.762
+          "vote": 6.726
         },
         {
           "tmdb_id": 262504,
@@ -31932,6 +31869,17 @@
           "vote": 5.834
         },
         {
+          "tmdb_id": 1170608,
+          "title": "Dune: Part Three",
+          "year": "2026",
+          "poster": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+          "genre_ids": [
+            878,
+            12
+          ],
+          "vote": 7.278
+        },
+        {
           "tmdb_id": 141052,
           "title": "Justice League",
           "year": "2017",
@@ -31941,21 +31889,10 @@
             12,
             878
           ],
-          "vote": 6.1
-        },
-        {
-          "tmdb_id": 1170608,
-          "title": "Dune: Part Three",
-          "year": "2026",
-          "poster": "/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
-          "genre_ids": [
-            878,
-            12
-          ],
-          "vote": 7.2
+          "vote": 6.06
         }
       ],
-      "updated": "2026-12-18T10:30:59.629Z"
+      "updated": "2026-12-19T10:00:31.343Z"
     },
     {
       "imdb_id": "tt23289160",
@@ -32069,7 +32006,7 @@
       "trailer": "https://www.youtube.com/watch?v=MSp68m8OJus",
       "ratings": {
         "tmdb": {
-          "value": 7.6,
+          "value": 7.635,
           "votes": 3838
         },
         "imdb": null,
@@ -34339,10 +34276,6 @@
             {
               "name": "Netflix",
               "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
-            },
-            {
-              "name": "RTL+",
-              "logo": "/er0P3HwuVruKgnOqF8CoNdAAPPD.png"
             }
           ],
           "rent": [
@@ -35933,17 +35866,16 @@
           "vote": 7.6
         },
         {
-          "tmdb_id": 39468,
-          "title": "Godzilla vs. Megaguirus",
-          "year": "2000",
-          "poster": "/2KTmuhq1KJOsBBC0yK22sWZ6IX5.jpg",
+          "tmdb_id": 315011,
+          "title": "Shin Godzilla",
+          "year": "2016",
+          "poster": "/jPNShaWZMpVF0iQ7j1dvTuZLD20.jpg",
           "genre_ids": [
             28,
             878,
-            53,
             27
           ],
-          "vote": 6.665
+          "vote": 7.263
         },
         {
           "tmdb_id": 18289,
@@ -35995,28 +35927,28 @@
           "vote": 6.65
         },
         {
-          "tmdb_id": 68726,
-          "title": "Pacific Rim",
-          "year": "2013",
-          "poster": "/mmznhaQDwlHWpUwKuNxtQiubbmM.jpg",
+          "tmdb_id": 449574,
+          "title": "Godzilla: Planet of the Monsters",
+          "year": "2017",
+          "poster": "/hAuZ7g6TqDLv5fOqXIPgYRguOkm.jpg",
           "genre_ids": [
+            16,
             28,
-            878,
-            12
+            878
           ],
-          "vote": 6.952
+          "vote": 6.371
         },
         {
-          "tmdb_id": 39464,
-          "title": "Godzilla vs. Hedorah",
-          "year": "1971",
-          "poster": "/sy9k4VKud71zhY4a7kaq9flptw.jpg",
+          "tmdb_id": 12636,
+          "title": "Godzilla Against MechaGodzilla",
+          "year": "2002",
+          "poster": "/Kg6J3qyf80cwnKkv1YorSjkNaK.jpg",
           "genre_ids": [
-            878,
             28,
-            27
+            878,
+            53
           ],
-          "vote": 6.824
+          "vote": 7.5
         },
         {
           "tmdb_id": 60159,
@@ -36058,18 +35990,18 @@
           "vote": 7.16
         },
         {
-          "tmdb_id": 3107,
-          "title": "Destroy All Monsters",
-          "year": "1968",
-          "poster": "/24r1hsRisfUidwLF67J0iMuWh7p.jpg",
+          "tmdb_id": 443791,
+          "title": "Underwater",
+          "year": "2020",
+          "poster": "/gzlbb3yeVISpQ3REd3Ga1scWGTU.jpg",
           "genre_ids": [
-            878,
-            28
+            27,
+            878
           ],
-          "vote": 6.867
+          "vote": 6.322
         }
       ],
-      "updated": "2026-12-18T10:31:00.067Z"
+      "updated": "2026-12-19T10:00:31.630Z"
     },
     {
       "imdb_id": "tt50591156",
@@ -36207,6 +36139,19 @@
           "media": "tv"
         },
         {
+          "tmdb_id": 120155,
+          "title": "The Greatest Demon Lord Is Reborn as a Typical Nobody",
+          "year": "2022",
+          "poster": "/dtULGP3qRi932NzYGsp7u6q6zAS.jpg",
+          "genre_ids": [
+            16,
+            10759,
+            10765
+          ],
+          "vote": 7.1,
+          "media": "tv"
+        },
+        {
           "tmdb_id": 209604,
           "title": "Tearmoon Empire",
           "year": "2023",
@@ -36218,19 +36163,6 @@
             10765
           ],
           "vote": 7.118,
-          "media": "tv"
-        },
-        {
-          "tmdb_id": 120155,
-          "title": "The Greatest Demon Lord Is Reborn as a Typical Nobody",
-          "year": "2022",
-          "poster": "/dtULGP3qRi932NzYGsp7u6q6zAS.jpg",
-          "genre_ids": [
-            16,
-            10759,
-            10765
-          ],
-          "vote": 7.134,
           "media": "tv"
         },
         {
@@ -36286,19 +36218,7 @@
             10765,
             9648
           ],
-          "vote": 7.6,
-          "media": "tv"
-        },
-        {
-          "tmdb_id": 69500,
-          "title": "Natsume's Book of Friends",
-          "year": "2008",
-          "poster": "/6iIoK9LEM92hBEZD3aVQVCWeaRC.jpg",
-          "genre_ids": [
-            16,
-            10765
-          ],
-          "vote": 8.163,
+          "vote": 7.588,
           "media": "tv"
         },
         {
@@ -36313,6 +36233,18 @@
             10765
           ],
           "vote": 7.534,
+          "media": "tv"
+        },
+        {
+          "tmdb_id": 69500,
+          "title": "Natsume's Book of Friends",
+          "year": "2008",
+          "poster": "/6iIoK9LEM92hBEZD3aVQVCWeaRC.jpg",
+          "genre_ids": [
+            16,
+            10765
+          ],
+          "vote": 8.163,
           "media": "tv"
         },
         {
@@ -36343,21 +36275,21 @@
           "media": "tv"
         },
         {
-          "tmdb_id": 240411,
-          "title": "Dan Da Dan",
-          "year": "2024",
-          "poster": "/6qfZAOEUFIrbUH3JvePclx1nXzz.jpg",
+          "tmdb_id": 54930,
+          "title": "Dusk Maiden of Amnesia",
+          "year": "2012",
+          "poster": "/v2xEALi1U4foXfLUXB2FkAqo4qC.jpg",
           "genre_ids": [
             16,
-            10759,
+            9648,
             35,
             10765
           ],
-          "vote": 8.518,
+          "vote": 8.1,
           "media": "tv"
         }
       ],
-      "updated": "2026-12-18T10:31:00.380Z"
+      "updated": "2026-12-19T10:00:31.912Z"
     },
     {
       "imdb_id": "tt43613803",
@@ -37717,20 +37649,6 @@
           "media": "tv"
         },
         {
-          "tmdb_id": 65712,
-          "title": "Dimension W",
-          "year": "2016",
-          "poster": "/oS5tiW8fpwnBW9pwVvFSQ7pQtAg.jpg",
-          "genre_ids": [
-            16,
-            18,
-            10765,
-            80
-          ],
-          "vote": 6.8,
-          "media": "tv"
-        },
-        {
           "tmdb_id": 91997,
           "title": "PLUTO",
           "year": "2023",
@@ -37745,6 +37663,20 @@
           "media": "tv"
         },
         {
+          "tmdb_id": 65712,
+          "title": "Dimension W",
+          "year": "2016",
+          "poster": "/oS5tiW8fpwnBW9pwVvFSQ7pQtAg.jpg",
+          "genre_ids": [
+            16,
+            18,
+            10765,
+            80
+          ],
+          "vote": 6.8,
+          "media": "tv"
+        },
+        {
           "tmdb_id": 100988,
           "title": "Higurashi: When They Cry - NEW",
           "year": "2020",
@@ -37756,6 +37688,19 @@
             18
           ],
           "vote": 7.1,
+          "media": "tv"
+        },
+        {
+          "tmdb_id": 131992,
+          "title": "The Changeling",
+          "year": "2023",
+          "poster": "/cLUeNjCHs8q4crMTyywflohSD8w.jpg",
+          "genre_ids": [
+            9648,
+            18,
+            10765
+          ],
+          "vote": 6.303,
           "media": "tv"
         },
         {
@@ -37786,19 +37731,6 @@
           "media": "tv"
         },
         {
-          "tmdb_id": 131992,
-          "title": "The Changeling",
-          "year": "2023",
-          "poster": "/cLUeNjCHs8q4crMTyywflohSD8w.jpg",
-          "genre_ids": [
-            9648,
-            18,
-            10765
-          ],
-          "vote": 6.303,
-          "media": "tv"
-        },
-        {
           "tmdb_id": 12634,
           "title": "Blue Seed",
           "year": "1994",
@@ -37809,6 +37741,32 @@
             10765
           ],
           "vote": 7,
+          "media": "tv"
+        },
+        {
+          "tmdb_id": 214587,
+          "title": "Bye Bye, Earth",
+          "year": "2024",
+          "poster": "/iuo2jor1Hya3bT1imNxEScgoh5o.jpg",
+          "genre_ids": [
+            16,
+            10765,
+            10759
+          ],
+          "vote": 6.9,
+          "media": "tv"
+        },
+        {
+          "tmdb_id": 34765,
+          "title": "Bokurano",
+          "year": "2007",
+          "poster": "/nxsG82r30eKyybItqVJjOCPbpwD.jpg",
+          "genre_ids": [
+            16,
+            18,
+            10765
+          ],
+          "vote": 6.5,
           "media": "tv"
         },
         {
@@ -37837,35 +37795,9 @@
           ],
           "vote": 7.5,
           "media": "tv"
-        },
-        {
-          "tmdb_id": 214587,
-          "title": "Bye Bye, Earth",
-          "year": "2024",
-          "poster": "/iuo2jor1Hya3bT1imNxEScgoh5o.jpg",
-          "genre_ids": [
-            16,
-            10765,
-            10759
-          ],
-          "vote": 6.9,
-          "media": "tv"
-        },
-        {
-          "tmdb_id": 34765,
-          "title": "Bokurano",
-          "year": "2007",
-          "poster": "/nxsG82r30eKyybItqVJjOCPbpwD.jpg",
-          "genre_ids": [
-            16,
-            18,
-            10765
-          ],
-          "vote": 6.5,
-          "media": "tv"
         }
       ],
-      "updated": "2026-12-18T10:31:00.692Z"
+      "updated": "2026-12-19T10:00:32.180Z"
     }
   ]
 }
