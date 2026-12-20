@@ -1,6 +1,6 @@
 {
   "home_country": "CH",
-  "generated": "2026-12-19T10:00:32.430Z",
+  "generated": "2026-12-20T10:07:00.909Z",
   "movies": [
     {
       "imdb_id": "tt1457767",
@@ -48,8 +48,8 @@
         "James Wan"
       ],
       "writers": [
-        "Carey Hayes",
-        "Chad Hayes"
+        "Chad Hayes",
+        "Carey Hayes"
       ],
       "cast": [
         {
@@ -113,7 +113,7 @@
       "ratings": {
         "tmdb": {
           "value": 7.543,
-          "votes": 13413
+          "votes": 13415
         },
         "imdb": null,
         "metascore": null,
@@ -1983,6 +1983,12 @@
               "name": "Amazon Video",
               "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
             }
+          ],
+          "buy": [
+            {
+              "name": "Amazon Video",
+              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+            }
           ]
         },
         "GI": {
@@ -2236,6 +2242,10 @@
             {
               "name": "Rakuten TV",
               "logo": "/872dfVu1biZISJ8rO143CZZutPR.png"
+            },
+            {
+              "name": "Amazon Video",
+              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
             }
           ]
         },
@@ -2377,6 +2387,10 @@
               "logo": "/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
             },
             {
+              "name": "Amazon Video",
+              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+            },
+            {
               "name": "CHILI",
               "logo": "/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
             }
@@ -2484,10 +2498,6 @@
             {
               "name": "OSN+",
               "logo": "/3Gfphgh5Uvcvb3IgbwUn79CT8Un.png"
-            },
-            {
-              "name": "Shahid VIP",
-              "logo": "/vmBE15FtFOa5RDcH5LEy5TftBLI.png"
             }
           ]
         },
@@ -2589,15 +2599,6 @@
             {
               "name": "Amazon Video",
               "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-            }
-          ]
-        },
-        "LY": {
-          "link": "https://www.themoviedb.org/movie/138843-the-conjuring/watch?locale=LY",
-          "flatrate": [
-            {
-              "name": "Shahid VIP",
-              "logo": "/vmBE15FtFOa5RDcH5LEy5TftBLI.png"
             }
           ]
         },
@@ -3191,10 +3192,6 @@
             {
               "name": "OSN+",
               "logo": "/3Gfphgh5Uvcvb3IgbwUn79CT8Un.png"
-            },
-            {
-              "name": "Shahid VIP",
-              "logo": "/vmBE15FtFOa5RDcH5LEy5TftBLI.png"
             }
           ],
           "rent": [
@@ -3419,6 +3416,10 @@
             {
               "name": "Apple TV Store",
               "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            },
+            {
+              "name": "Amazon Video",
+              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
             }
           ]
         },
@@ -3606,7 +3607,7 @@
           "genre_ids": [
             27
           ],
-          "vote": 6.948
+          "vote": 6.943
         },
         {
           "tmdb_id": 91586,
@@ -3617,7 +3618,7 @@
             27,
             53
           ],
-          "vote": 6.71
+          "vote": 6.711
         },
         {
           "tmdb_id": 72571,
@@ -3673,7 +3674,7 @@
             53,
             27
           ],
-          "vote": 6.169
+          "vote": 6.171
         },
         {
           "tmdb_id": 345911,
@@ -3695,7 +3696,7 @@
             27,
             53
           ],
-          "vote": 6.027
+          "vote": 6.029
         },
         {
           "tmdb_id": 709631,
@@ -3705,7 +3706,7 @@
           "genre_ids": [
             27
           ],
-          "vote": 6.408
+          "vote": 6.41
         },
         {
           "tmdb_id": 10331,
@@ -3727,10 +3728,10 @@
             27,
             53
           ],
-          "vote": 5.976
+          "vote": 5.978
         }
       ],
-      "updated": "2026-12-19T10:00:26.689Z"
+      "updated": "2026-12-20T10:06:54.664Z"
     },
     {
       "imdb_id": "tt0245429",
@@ -3843,7 +3844,7 @@
       "ratings": {
         "tmdb": {
           "value": 8.537,
-          "votes": 19436
+          "votes": 19437
         },
         "imdb": null,
         "metascore": null,
@@ -4674,6 +4675,10 @@
           ],
           "buy": [
             {
+              "name": "Amazon Video",
+              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+            },
+            {
               "name": "Apple TV Store",
               "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
             },
@@ -5151,6 +5156,10 @@
             {
               "name": "Apple TV Store",
               "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            },
+            {
+              "name": "Amazon Video",
+              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
             },
             {
               "name": "YouTube",
@@ -6731,18 +6740,6 @@
           "vote": 5.926
         },
         {
-          "tmdb_id": 1358305,
-          "title": "A Tooth Fairy Tale",
-          "year": "2025",
-          "poster": "/wZDLyFkI9YtBg1lSL4G9RUtCYIg.jpg",
-          "genre_ids": [
-            16,
-            14,
-            10751
-          ],
-          "vote": 8.5
-        },
-        {
           "tmdb_id": 430447,
           "title": "Mary and The Witch's Flower",
           "year": "2017",
@@ -6754,6 +6751,18 @@
             14
           ],
           "vote": 7.168
+        },
+        {
+          "tmdb_id": 1358305,
+          "title": "A Tooth Fairy Tale",
+          "year": "2025",
+          "poster": "/wZDLyFkI9YtBg1lSL4G9RUtCYIg.jpg",
+          "genre_ids": [
+            16,
+            14,
+            10751
+          ],
+          "vote": 8.5
         },
         {
           "tmdb_id": 202575,
@@ -6791,7 +6800,21 @@
             10751,
             14
           ],
-          "vote": 7.35
+          "vote": 7.351
+        },
+        {
+          "tmdb_id": 21481,
+          "title": "Twitches",
+          "year": "2005",
+          "poster": "/iPt2aBGFEoT6J8msKWQ6wrzEOOb.jpg",
+          "genre_ids": [
+            35,
+            18,
+            10751,
+            14,
+            10770
+          ],
+          "vote": 6.8
         },
         {
           "tmdb_id": 152042,
@@ -6804,22 +6827,9 @@
             14
           ],
           "vote": 7.594
-        },
-        {
-          "tmdb_id": 79707,
-          "title": "Children Who Chase Lost Voices",
-          "year": "2011",
-          "poster": "/8RE7Zz9oTzOeMcahqm74AWkOVpV.jpg",
-          "genre_ids": [
-            16,
-            12,
-            14,
-            10751
-          ],
-          "vote": 7.231
         }
       ],
-      "updated": "2026-12-19T10:00:27.012Z"
+      "updated": "2026-12-20T10:06:54.973Z"
     },
     {
       "imdb_id": "tt15239678",
@@ -6875,12 +6885,12 @@
         {
           "name": "Timothée Chalamet",
           "character": "Paul Atreides",
-          "photo": "/qCAkCMPFFi54o2wJLR4VSFebsuI.jpg"
+          "photo": "/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg"
         },
         {
           "name": "Zendaya",
           "character": "Chani",
-          "photo": "/cc5gOrkI2vO1sAWynTjCJ1S9qIn.jpg"
+          "photo": "/1qup8tSt95HLbcy2c2xrx4iJNxv.jpg"
         },
         {
           "name": "Rebecca Ferguson",
@@ -6932,8 +6942,8 @@
       "trailer": "https://www.youtube.com/watch?v=U2Qp5pL3ovA",
       "ratings": {
         "tmdb": {
-          "value": 8.144,
-          "votes": 9336
+          "value": 8.143,
+          "votes": 9356
         },
         "imdb": null,
         "metascore": null,
@@ -8843,6 +8853,10 @@
             {
               "name": "Sky Store",
               "logo": "/nNkZ1JKe6vNhzti14KiKEUWHE6H.png"
+            },
+            {
+              "name": "Amazon Video",
+              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
             }
           ]
         },
@@ -9292,6 +9306,10 @@
             {
               "name": "Amazon Prime Video",
               "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+            },
+            {
+              "name": "fuboTV",
+              "logo": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
             },
             {
               "name": "HBO Max",
@@ -9944,6 +9962,10 @@
               "logo": "/872dfVu1biZISJ8rO143CZZutPR.png"
             },
             {
+              "name": "Amazon Video",
+              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+            },
+            {
               "name": "CHILI",
               "logo": "/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
             }
@@ -10346,6 +10368,10 @@
         "NL": {
           "link": "https://www.themoviedb.org/movie/693134-dune-part-two/watch?locale=NL",
           "flatrate": [
+            {
+              "name": "NLZIET",
+              "logo": "/jY3kxKfekzgpEDtghtK9elh4G6T.png"
+            },
             {
               "name": "HBO Max",
               "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
@@ -11005,6 +11031,10 @@
             {
               "name": "Apple TV Store",
               "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            },
+            {
+              "name": "Amazon Video",
+              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
             }
           ]
         },
@@ -11269,7 +11299,7 @@
             878,
             12
           ],
-          "vote": 7.311
+          "vote": 7.372
         },
         {
           "tmdb_id": 841,
@@ -11281,7 +11311,7 @@
             878,
             12
           ],
-          "vote": 6.201
+          "vote": 6.2
         },
         {
           "tmdb_id": 412656,
@@ -11305,7 +11335,7 @@
             12,
             28
           ],
-          "vote": 5.951
+          "vote": 5.952
         },
         {
           "tmdb_id": 9543,
@@ -11317,7 +11347,19 @@
             14,
             28
           ],
-          "vote": 6.319
+          "vote": 6.32
+        },
+        {
+          "tmdb_id": 559,
+          "title": "Spider-Man 3",
+          "year": "2007",
+          "poster": "/qFmwhVUoUSXjkKRmca5yGDEXBIj.jpg",
+          "genre_ids": [
+            28,
+            12,
+            878
+          ],
+          "vote": 6.5
         },
         {
           "tmdb_id": 188927,
@@ -11341,7 +11383,7 @@
             28,
             878
           ],
-          "vote": 7.5
+          "vote": 7.48
         },
         {
           "tmdb_id": 294254,
@@ -11378,22 +11420,10 @@
             28,
             12
           ],
-          "vote": 6.9
-        },
-        {
-          "tmdb_id": 262504,
-          "title": "Allegiant",
-          "year": "2016",
-          "poster": "/faq9JlF8znUGQ5p3En1W61Fi5p0.jpg",
-          "genre_ids": [
-            12,
-            878,
-            28
-          ],
-          "vote": 6.097
+          "vote": 6.938
         }
       ],
-      "updated": "2026-12-19T10:00:27.299Z"
+      "updated": "2026-12-20T10:06:55.309Z"
     },
     {
       "imdb_id": "tt2056785",
@@ -11504,13 +11534,14 @@
         "US"
       ],
       "languages": [
-        "English"
+        "English",
+        "Japanese"
       ],
       "trailer": "https://www.youtube.com/watch?v=bJQGtSeLPII",
       "ratings": {
         "tmdb": {
-          "value": 8.273,
-          "votes": 521
+          "value": 8.271,
+          "votes": 530
         },
         "imdb": null,
         "metascore": null,
@@ -12229,7 +12260,7 @@
             12,
             14
           ],
-          "vote": 6.05
+          "vote": 6
         },
         {
           "tmdb_id": 1007757,
@@ -12242,19 +12273,7 @@
             10751,
             14
           ],
-          "vote": 8.81
-        },
-        {
-          "tmdb_id": 59981,
-          "title": "Legends of Oz: Dorothy's Return",
-          "year": "2014",
-          "poster": "/5XiNCjFudNX0Wj5LanPuIb8E9pU.jpg",
-          "genre_ids": [
-            16,
-            10751,
-            14
-          ],
-          "vote": 6.253
+          "vote": 8.809
         },
         {
           "tmdb_id": 10539,
@@ -12270,6 +12289,18 @@
           "vote": 6.627
         },
         {
+          "tmdb_id": 59981,
+          "title": "Legends of Oz: Dorothy's Return",
+          "year": "2014",
+          "poster": "/5XiNCjFudNX0Wj5LanPuIb8E9pU.jpg",
+          "genre_ids": [
+            16,
+            10751,
+            14
+          ],
+          "vote": 6.253
+        },
+        {
           "tmdb_id": 15139,
           "title": "The Pagemaster",
           "year": "1994",
@@ -12281,19 +12312,6 @@
             12
           ],
           "vote": 6.4
-        },
-        {
-          "tmdb_id": 955644,
-          "title": "Mia and Me: The Hero of Centopia",
-          "year": "2022",
-          "poster": "/uHYoyAFffEKWRAH8cNaWI7xClj0.jpg",
-          "genre_ids": [
-            16,
-            14,
-            12,
-            10751
-          ],
-          "vote": 6.7
         },
         {
           "tmdb_id": 116711,
@@ -12309,15 +12327,15 @@
           "vote": 6.571
         },
         {
-          "tmdb_id": 805051,
-          "title": "Welcome to Smelliville",
-          "year": "2021",
-          "poster": "/ArjU46Pq0TaPVhvjedZ0zfT82qM.jpg",
+          "tmdb_id": 955644,
+          "title": "Mia and Me: The Hero of Centopia",
+          "year": "2022",
+          "poster": "/uHYoyAFffEKWRAH8cNaWI7xClj0.jpg",
           "genre_ids": [
             16,
+            14,
             12,
-            10751,
-            14
+            10751
           ],
           "vote": 6.7
         },
@@ -12331,7 +12349,7 @@
             10751,
             14
           ],
-          "vote": 6.976
+          "vote": 6.955
         },
         {
           "tmdb_id": 10837,
@@ -12348,6 +12366,19 @@
           "vote": 6.701
         },
         {
+          "tmdb_id": 13225,
+          "title": "FernGully: The Last Rainforest",
+          "year": "1992",
+          "poster": "/xkJxdeaibcrcsi1XHvT0IuOjdzB.jpg",
+          "genre_ids": [
+            10751,
+            14,
+            16,
+            12
+          ],
+          "vote": 6.397
+        },
+        {
           "tmdb_id": 739547,
           "title": "Thelma the Unicorn",
           "year": "2024",
@@ -12360,20 +12391,20 @@
           "vote": 6.823
         },
         {
-          "tmdb_id": 13225,
-          "title": "FernGully: The Last Rainforest",
-          "year": "1992",
-          "poster": "/xkJxdeaibcrcsi1XHvT0IuOjdzB.jpg",
+          "tmdb_id": 10315,
+          "title": "Fantastic Mr. Fox",
+          "year": "2009",
+          "poster": "/bOVr292mwn3jxr1e0NmUPM1rcjo.jpg",
           "genre_ids": [
-            10751,
-            14,
+            12,
             16,
-            12
+            35,
+            10751
           ],
-          "vote": 6.397
+          "vote": 7.831
         }
       ],
-      "updated": "2026-12-19T10:00:27.581Z"
+      "updated": "2026-12-20T10:06:55.622Z"
     },
     {
       "imdb_id": "tt22084616",
@@ -12447,7 +12478,7 @@
         {
           "name": "Zendaya",
           "character": "MJ",
-          "photo": "/cc5gOrkI2vO1sAWynTjCJ1S9qIn.jpg"
+          "photo": "/1qup8tSt95HLbcy2c2xrx4iJNxv.jpg"
         },
         {
           "name": "Jacob Batalon",
@@ -12490,7 +12521,7 @@
       "ratings": {
         "tmdb": {
           "value": 8.4,
-          "votes": 7689
+          "votes": 7715
         },
         "imdb": null,
         "metascore": null,
@@ -13270,6 +13301,12 @@
               "type": "Theatrical",
               "typeId": 3,
               "date": "2026-07-30"
+            },
+            {
+              "type": "Theatrical",
+              "typeId": 3,
+              "date": "2027-01-14",
+              "note": "Extended version"
             }
           ],
           "SI": [
@@ -15865,7 +15902,7 @@
             12,
             878
           ],
-          "vote": 6.568
+          "vote": 6.6
         },
         {
           "tmdb_id": 640146,
@@ -15878,6 +15915,18 @@
             878
           ],
           "vote": 6.186
+        },
+        {
+          "tmdb_id": 580489,
+          "title": "Venom: Let There Be Carnage",
+          "year": "2021",
+          "poster": "/pzKsRuKLFmYrW5Q0q8E8G78Tcgo.jpg",
+          "genre_ids": [
+            878,
+            28,
+            12
+          ],
+          "vote": 6.711
         },
         {
           "tmdb_id": 271110,
@@ -15901,7 +15950,7 @@
             878,
             12
           ],
-          "vote": 6.59
+          "vote": 6.589
         },
         {
           "tmdb_id": 447365,
@@ -15913,7 +15962,7 @@
             12,
             28
           ],
-          "vote": 7.93
+          "vote": 7.9
         },
         {
           "tmdb_id": 100402,
@@ -15925,7 +15974,7 @@
             12,
             878
           ],
-          "vote": 7.651
+          "vote": 7.65
         },
         {
           "tmdb_id": 1003596,
@@ -15937,7 +15986,7 @@
             28,
             12
           ],
-          "vote": 6.7
+          "vote": 6.709
         },
         {
           "tmdb_id": 283995,
@@ -15974,21 +16023,9 @@
             12
           ],
           "vote": 7.213
-        },
-        {
-          "tmdb_id": 10138,
-          "title": "Iron Man 2",
-          "year": "2010",
-          "poster": "/6WBeq4fCfn7AN0o21W9qNcRF2l9.jpg",
-          "genre_ids": [
-            12,
-            28,
-            878
-          ],
-          "vote": 6.857
         }
       ],
-      "updated": "2026-12-19T10:00:27.896Z"
+      "updated": "2026-12-20T10:06:55.986Z"
     },
     {
       "imdb_id": "tt45368240",
@@ -16097,7 +16134,7 @@
       "ratings": {
         "tmdb": {
           "value": 8.3,
-          "votes": 585
+          "votes": 592
         },
         "imdb": null,
         "metascore": null,
@@ -16833,16 +16870,6 @@
       },
       "recommendations": [
         {
-          "tmdb_id": 1591516,
-          "title": "Evil Influencer: The Jodi Hildebrandt Story",
-          "year": "2025",
-          "poster": "/xCawp08whOaJS434IDlBytX7sSm.jpg",
-          "genre_ids": [
-            99
-          ],
-          "vote": 6.201
-        },
-        {
           "tmdb_id": 653729,
           "title": "Time",
           "year": "2020",
@@ -16851,6 +16878,16 @@
             99
           ],
           "vote": 6.723
+        },
+        {
+          "tmdb_id": 1591516,
+          "title": "Evil Influencer: The Jodi Hildebrandt Story",
+          "year": "2025",
+          "poster": "/xCawp08whOaJS434IDlBytX7sSm.jpg",
+          "genre_ids": [
+            99
+          ],
+          "vote": 6.201
         },
         {
           "tmdb_id": 1550569,
@@ -16871,17 +16908,7 @@
           "genre_ids": [
             99
           ],
-          "vote": 6.5
-        },
-        {
-          "tmdb_id": 42296,
-          "title": "Catfish",
-          "year": "2010",
-          "poster": "/mXNxee2ix6Ke0bSIqFST0UhbVLR.jpg",
-          "genre_ids": [
-            99
-          ],
-          "vote": 6.815
+          "vote": 6.446
         },
         {
           "tmdb_id": 407806,
@@ -16892,6 +16919,16 @@
             99
           ],
           "vote": 7.821
+        },
+        {
+          "tmdb_id": 42296,
+          "title": "Catfish",
+          "year": "2010",
+          "poster": "/mXNxee2ix6Ke0bSIqFST0UhbVLR.jpg",
+          "genre_ids": [
+            99
+          ],
+          "vote": 6.819
         },
         {
           "tmdb_id": 1360610,
@@ -16912,17 +16949,7 @@
             99,
             80
           ],
-          "vote": 7.2
-        },
-        {
-          "tmdb_id": 69480,
-          "title": "Tabloid",
-          "year": "2011",
-          "poster": "/eTjP19ezcIb2fMLOgjWheBVcGV.jpg",
-          "genre_ids": [
-            99
-          ],
-          "vote": 6.4
+          "vote": 7.192
         },
         {
           "tmdb_id": 430830,
@@ -16935,6 +16962,26 @@
           "vote": 6
         },
         {
+          "tmdb_id": 84330,
+          "title": "Room 237",
+          "year": "2012",
+          "poster": "/wPXxJSz36VjAkxa4MZ0C28uOdwA.jpg",
+          "genre_ids": [
+            99
+          ],
+          "vote": 6.106
+        },
+        {
+          "tmdb_id": 788610,
+          "title": "Fake Famous",
+          "year": "2021",
+          "poster": "/eWNK3XH1W8cVDVLeysQ5snCMqxW.jpg",
+          "genre_ids": [
+            99
+          ],
+          "vote": 7
+        },
+        {
           "tmdb_id": 97044,
           "title": "Aileen Wuornos: The Selling of a Serial Killer",
           "year": "1992",
@@ -16944,19 +16991,9 @@
             80
           ],
           "vote": 6.8
-        },
-        {
-          "tmdb_id": 1517772,
-          "title": "Unknown Number: The High School Catfish",
-          "year": "2025",
-          "poster": "/nu3LtgefE2lsgYw1hxHZFoBXk9U.jpg",
-          "genre_ids": [
-            99
-          ],
-          "vote": 6.72
         }
       ],
-      "updated": "2026-12-19T10:00:28.173Z"
+      "updated": "2026-12-20T10:06:56.288Z"
     },
     {
       "imdb_id": "tt21357150",
@@ -17067,8 +17104,8 @@
       "trailer": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
       "ratings": {
         "tmdb": {
-          "value": 6.729,
-          "votes": 568
+          "value": 6.704,
+          "votes": 754
         },
         "imdb": null,
         "metascore": null,
@@ -17652,7 +17689,7 @@
             12,
             28
           ],
-          "vote": 7.93
+          "vote": 7.9
         },
         {
           "tmdb_id": 320288,
@@ -17724,7 +17761,7 @@
             28,
             12
           ],
-          "vote": 5.834
+          "vote": 5.8
         },
         {
           "tmdb_id": 640146,
@@ -17751,7 +17788,7 @@
           "vote": 7.2
         }
       ],
-      "updated": "2026-12-19T10:00:28.456Z"
+      "updated": "2026-12-20T10:06:56.606Z"
     },
     {
       "imdb_id": "tt31378509",
@@ -17802,16 +17839,16 @@
         {
           "name": "Timothée Chalamet",
           "character": "Paul Atreides",
-          "photo": "/qCAkCMPFFi54o2wJLR4VSFebsuI.jpg"
+          "photo": "/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg"
         },
         {
           "name": "Zendaya",
           "character": "Chani",
-          "photo": "/cc5gOrkI2vO1sAWynTjCJ1S9qIn.jpg"
+          "photo": "/1qup8tSt95HLbcy2c2xrx4iJNxv.jpg"
         },
         {
           "name": "Jason Momoa",
-          "character": "Hayt",
+          "character": "Hayt / Duncan Idaho",
           "photo": "/rsdpJXHtKDq4oAlWQyF01N4neBV.jpg"
         },
         {
@@ -17860,8 +17897,8 @@
       "trailer": "https://www.youtube.com/watch?v=uJqaGLmZpGo",
       "ratings": {
         "tmdb": {
-          "value": 7.316,
-          "votes": 297
+          "value": 7.4,
+          "votes": 385
         },
         "imdb": null,
         "metascore": null,
@@ -17909,8 +17946,7 @@
             {
               "type": "Theatrical",
               "typeId": 3,
-              "date": "2026-12-17",
-              "note": "16+"
+              "date": "2026-12-17"
             }
           ],
           "BD": [
@@ -18033,8 +18069,7 @@
             {
               "type": "Theatrical",
               "typeId": 3,
-              "date": "2026-12-17",
-              "note": "+12"
+              "date": "2026-12-17"
             }
           ],
           "EE": [
@@ -18296,8 +18331,7 @@
             {
               "type": "Theatrical",
               "typeId": 3,
-              "date": "2026-12-17",
-              "note": "M14"
+              "date": "2026-12-17"
             }
           ],
           "PH": [
@@ -18340,8 +18374,7 @@
             {
               "type": "Theatrical",
               "typeId": 3,
-              "date": "2026-12-17",
-              "note": "PG15"
+              "date": "2026-12-17"
             }
           ],
           "RS": [
@@ -18468,7 +18501,26 @@
         },
         "earliestDigital": null
       },
-      "availability": {},
+      "availability": {
+        "CA": {
+          "link": "https://www.themoviedb.org/movie/1170608-dune-part-three/watch?locale=CA",
+          "buy": [
+            {
+              "name": "CosmoGo",
+              "logo": "/fyUUKmDdzpJjSwsXPN4Rpi7jTu5.png"
+            }
+          ]
+        },
+        "US": {
+          "link": "https://www.themoviedb.org/movie/1170608-dune-part-three/watch?locale=US",
+          "buy": [
+            {
+              "name": "Fandango At Home",
+              "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+            }
+          ]
+        }
+      },
       "recommendations": [
         {
           "tmdb_id": 693134,
@@ -18527,7 +18579,7 @@
             28,
             878
           ],
-          "vote": 6.229
+          "vote": 6.228
         },
         {
           "tmdb_id": 438631,
@@ -18550,7 +18602,31 @@
             12,
             878
           ],
-          "vote": 7.511
+          "vote": 7.5
+        },
+        {
+          "tmdb_id": 80274,
+          "title": "Ender's Game",
+          "year": "2013",
+          "poster": "/pVcRI5YKnkkgaAD876jBeKb189d.jpg",
+          "genre_ids": [
+            878,
+            28,
+            12
+          ],
+          "vote": 6.595
+        },
+        {
+          "tmdb_id": 848326,
+          "title": "Rebel Moon - Part One: A Child of Fire",
+          "year": "2023",
+          "poster": "/ui4DrH1cKk2vkHshcUcGt2lKxCm.jpg",
+          "genre_ids": [
+            878,
+            28,
+            12
+          ],
+          "vote": 6.202
         },
         {
           "tmdb_id": 339964,
@@ -18587,33 +18663,9 @@
             28
           ],
           "vote": 6.097
-        },
-        {
-          "tmdb_id": 1895,
-          "title": "Star Wars: Episode III - Revenge of the Sith",
-          "year": "2005",
-          "poster": "/xfSAoBEm9MNBjmlNcDYLvLSMlnq.jpg",
-          "genre_ids": [
-            12,
-            28,
-            878
-          ],
-          "vote": 7.5
-        },
-        {
-          "tmdb_id": 559581,
-          "title": "Stowaway",
-          "year": "2021",
-          "poster": "/eFyRjhJfhNgM565U2mwEp5YUUOv.jpg",
-          "genre_ids": [
-            878,
-            18,
-            53
-          ],
-          "vote": 6.022
         }
       ],
-      "updated": "2026-12-19T10:00:28.734Z"
+      "updated": "2026-12-20T10:06:56.940Z"
     },
     {
       "imdb_id": "tt16360004",
@@ -18930,7 +18982,7 @@
             12,
             878
           ],
-          "vote": 8.3
+          "vote": 8.343
         },
         {
           "tmdb_id": 225925,
@@ -18956,7 +19008,7 @@
             12,
             878
           ],
-          "vote": 7.345
+          "vote": 7.3
         },
         {
           "tmdb_id": 556901,
@@ -18984,7 +19036,7 @@
             12,
             878
           ],
-          "vote": 8.4
+          "vote": 8.404
         },
         {
           "tmdb_id": 284274,
@@ -18998,20 +19050,6 @@
             878
           ],
           "vote": 6.431
-        },
-        {
-          "tmdb_id": 270768,
-          "title": "Daredevil vs. Spider-Man",
-          "year": "2003",
-          "poster": "/mEtyZBbVl0sx0y1blYuVDgeNLkr.jpg",
-          "genre_ids": [
-            16,
-            12,
-            28,
-            80,
-            878
-          ],
-          "vote": 7.5
         },
         {
           "tmdb_id": 76589,
@@ -19040,6 +19078,19 @@
           "vote": 7.268
         },
         {
+          "tmdb_id": 242643,
+          "title": "Batman: Assault on Arkham",
+          "year": "2014",
+          "poster": "/b9KxvIAZkl2f57kjObj8Z9z9LhL.jpg",
+          "genre_ids": [
+            53,
+            16,
+            28,
+            80
+          ],
+          "vote": 7.3
+        },
+        {
           "tmdb_id": 14613,
           "title": "Next Avengers: Heroes of Tomorrow",
           "year": "2008",
@@ -19054,19 +19105,6 @@
           "vote": 7.1
         },
         {
-          "tmdb_id": 242643,
-          "title": "Batman: Assault on Arkham",
-          "year": "2014",
-          "poster": "/b9KxvIAZkl2f57kjObj8Z9z9LhL.jpg",
-          "genre_ids": [
-            53,
-            16,
-            28,
-            80
-          ],
-          "vote": 7.3
-        },
-        {
           "tmdb_id": 102382,
           "title": "The Amazing Spider-Man 2",
           "year": "2014",
@@ -19076,10 +19114,23 @@
             12,
             878
           ],
-          "vote": 6.568
+          "vote": 6.6
+        },
+        {
+          "tmdb_id": 1506560,
+          "title": "Clash of the Thundermans",
+          "year": "2026",
+          "poster": "/16oqRrWVzQm6qdGfBxvziZ2UiMT.jpg",
+          "genre_ids": [
+            10770,
+            10751,
+            28,
+            878
+          ],
+          "vote": 6.5
         }
       ],
-      "updated": "2026-12-19T10:00:29.016Z"
+      "updated": "2026-12-20T10:06:57.244Z"
     },
     {
       "imdb_id": "tt18270542",
@@ -19198,8 +19249,8 @@
       "trailer": "https://www.youtube.com/watch?v=oAmCTknTA6I",
       "ratings": {
         "tmdb": {
-          "value": 7.7,
-          "votes": 42
+          "value": 7.853,
+          "votes": 95
         },
         "imdb": null,
         "metascore": null,
@@ -19888,7 +19939,1042 @@
           "note": "Netflix"
         }
       },
-      "availability": {},
+      "availability": {
+        "AD": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=AD",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "AG": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=AG",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "AL": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=AL",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "AO": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=AO",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "AR": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=AR",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "AT": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=AT",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "AU": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=AU",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            },
+            {
+              "name": "Netflix Standard with Ads",
+              "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+            }
+          ]
+        },
+        "AZ": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=AZ",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "BA": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=BA",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "BB": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=BB",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "BE": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=BE",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "BG": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=BG",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "BM": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=BM",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "BO": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=BO",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "BR": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=BR",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            },
+            {
+              "name": "Netflix Standard with Ads",
+              "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+            }
+          ]
+        },
+        "BS": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=BS",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "BY": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=BY",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "BZ": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=BZ",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "CA": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=CA",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            },
+            {
+              "name": "Netflix Standard with Ads",
+              "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+            }
+          ]
+        },
+        "CH": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=CH",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "CI": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=CI",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "CM": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=CM",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "CO": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=CO",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "CR": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=CR",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "CV": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=CV",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "CY": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=CY",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "DE": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=DE",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            },
+            {
+              "name": "Netflix Standard with Ads",
+              "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+            }
+          ]
+        },
+        "DK": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=DK",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "DZ": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=DZ",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "EC": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=EC",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "EG": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=EG",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "ES": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=ES",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            },
+            {
+              "name": "Netflix Standard with Ads",
+              "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+            }
+          ]
+        },
+        "FI": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=FI",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "FR": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=FR",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            },
+            {
+              "name": "Netflix Standard with Ads",
+              "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+            }
+          ]
+        },
+        "GB": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=GB",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            },
+            {
+              "name": "Netflix Standard with Ads",
+              "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+            }
+          ]
+        },
+        "GF": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=GF",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "GG": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=GG",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "GH": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=GH",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "GI": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=GI",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "GQ": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=GQ",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "GR": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=GR",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "GT": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=GT",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "HK": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=HK",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "HN": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=HN",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "HR": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=HR",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "ID": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=ID",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "IL": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=IL",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "IN": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=IN",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "IQ": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=IQ",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "IT": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=IT",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "JM": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=JM",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "JO": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=JO",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "JP": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=JP",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            },
+            {
+              "name": "Netflix Standard with Ads",
+              "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+            }
+          ]
+        },
+        "KE": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=KE",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "KR": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=KR",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            },
+            {
+              "name": "Netflix Standard with Ads",
+              "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+            }
+          ]
+        },
+        "KW": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=KW",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "LB": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=LB",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "LC": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=LC",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "LI": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=LI",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "LU": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=LU",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "LV": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=LV",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "MA": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=MA",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "MC": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=MC",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "ME": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=ME",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "MG": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=MG",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "MT": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=MT",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "MU": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=MU",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "MX": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=MX",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            },
+            {
+              "name": "Netflix Standard with Ads",
+              "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+            }
+          ]
+        },
+        "MY": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=MY",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "MZ": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=MZ",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "NE": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=NE",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "NG": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=NG",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "NI": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=NI",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "NL": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=NL",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "NO": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=NO",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "NZ": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=NZ",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "OM": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=OM",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "PA": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=PA",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "PE": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=PE",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "PF": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=PF",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "PH": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=PH",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "PK": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=PK",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "PL": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=PL",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "PS": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=PS",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "PT": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=PT",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "PY": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=PY",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "QA": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=QA",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "RO": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=RO",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "RS": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=RS",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "SA": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=SA",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "SC": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=SC",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "SE": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=SE",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "SG": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=SG",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "SK": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=SK",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "SN": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=SN",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "SV": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=SV",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "TC": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=TC",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "TD": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=TD",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "TH": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=TH",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "TR": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=TR",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "TT": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=TT",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "TW": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=TW",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "UG": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=UG",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "US": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=US",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            },
+            {
+              "name": "Netflix Standard with Ads",
+              "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+            }
+          ]
+        },
+        "UY": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=UY",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "VE": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=VE",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "YE": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=YE",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "ZA": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=ZA",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "ZM": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=ZM",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        },
+        "ZW": {
+          "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=ZW",
+          "flatrate": [
+            {
+              "name": "Netflix",
+              "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            }
+          ]
+        }
+      },
       "recommendations": [
         {
           "tmdb_id": 123025,
@@ -19901,7 +20987,7 @@
             16,
             9648
           ],
-          "vote": 7.749
+          "vote": 7.75
         },
         {
           "tmdb_id": 75612,
@@ -19928,7 +21014,7 @@
             10751,
             28
           ],
-          "vote": 6.636
+          "vote": 6.6
         },
         {
           "tmdb_id": 158852,
@@ -19954,7 +21040,7 @@
             878,
             12
           ],
-          "vote": 7.923
+          "vote": 7.9
         },
         {
           "tmdb_id": 9928,
@@ -20016,7 +21102,7 @@
             80,
             9648
           ],
-          "vote": 7.525
+          "vote": 7.526
         },
         {
           "tmdb_id": 1267,
@@ -20045,7 +21131,7 @@
           "vote": 6.9
         }
       ],
-      "updated": "2026-12-19T10:00:29.323Z"
+      "updated": "2026-12-20T10:06:57.559Z"
     },
     {
       "imdb_id": "tt16744566",
@@ -20134,7 +21220,7 @@
         {
           "name": "James Marsden",
           "character": "Tom Wachowski",
-          "photo": "/lf7OnfKZnMgNh9b98764tqSocGK.jpg"
+          "photo": "/gmM9kCBzMeSGmkVXJGAkm25i9pe.jpg"
         },
         {
           "name": "Tika Sumpter",
@@ -20357,7 +21443,7 @@
             35,
             10751
           ],
-          "vote": 7.257
+          "vote": 7.3
         },
         {
           "tmdb_id": 939243,
@@ -20373,19 +21459,6 @@
           "vote": 7.584
         },
         {
-          "tmdb_id": 136793,
-          "title": "Dino Time",
-          "year": "2012",
-          "poster": "/pzOkddFfLexWtTozMMvPDUNe0AK.jpg",
-          "genre_ids": [
-            16,
-            12,
-            35,
-            10751
-          ],
-          "vote": 6
-        },
-        {
           "tmdb_id": 979296,
           "title": "Sonic Drone Home",
           "year": "2022",
@@ -20398,6 +21471,19 @@
             16
           ],
           "vote": 7.1
+        },
+        {
+          "tmdb_id": 136793,
+          "title": "Dino Time",
+          "year": "2012",
+          "poster": "/pzOkddFfLexWtTozMMvPDUNe0AK.jpg",
+          "genre_ids": [
+            16,
+            12,
+            35,
+            10751
+          ],
+          "vote": 6
         },
         {
           "tmdb_id": 8355,
@@ -20448,7 +21534,7 @@
             878,
             12
           ],
-          "vote": 7.923
+          "vote": 7.9
         },
         {
           "tmdb_id": 664236,
@@ -20464,19 +21550,20 @@
           "vote": 6.197
         },
         {
-          "tmdb_id": 18890,
-          "title": "We're Back! A Dinosaur's Story",
-          "year": "1993",
-          "poster": "/iyFmhYlioe3PDZjSKWtcIhu5R02.jpg",
+          "tmdb_id": 141528,
+          "title": "Time Travel Mater",
+          "year": "2012",
+          "poster": "/8C8LHHPetmNUGZxMwYwWigAqLo6.jpg",
           "genre_ids": [
             16,
+            10751,
             878,
-            10751
+            35
           ],
-          "vote": 6.097
+          "vote": 6.061
         }
       ],
-      "updated": "2026-12-19T10:00:29.605Z"
+      "updated": "2026-12-20T10:06:57.865Z"
     },
     {
       "imdb_id": "tt31450459",
@@ -20595,8 +21682,8 @@
       "trailer": "https://www.youtube.com/watch?v=job8V254NAE",
       "ratings": {
         "tmdb": {
-          "value": 7.46,
-          "votes": 576
+          "value": 7.462,
+          "votes": 577
         },
         "imdb": null,
         "metascore": null,
@@ -21366,7 +22453,7 @@
             878,
             18
           ],
-          "vote": 7.046
+          "vote": 7.047
         },
         {
           "tmdb_id": 1190012,
@@ -21402,7 +22489,7 @@
             878,
             35
           ],
-          "vote": 6.2
+          "vote": 6.19
         },
         {
           "tmdb_id": 26639,
@@ -21425,7 +22512,7 @@
             878,
             35
           ],
-          "vote": 6.158
+          "vote": 6.159
         },
         {
           "tmdb_id": 7512,
@@ -21460,7 +22547,7 @@
             35,
             18
           ],
-          "vote": 6.998
+          "vote": 7
         },
         {
           "tmdb_id": 28973,
@@ -21471,7 +22558,7 @@
             35,
             18
           ],
-          "vote": 6.732
+          "vote": 6.7
         },
         {
           "tmdb_id": 736769,
@@ -21483,10 +22570,10 @@
             878,
             9648
           ],
-          "vote": 6.548
+          "vote": 6.544
         }
       ],
-      "updated": "2026-12-19T10:00:29.884Z"
+      "updated": "2026-12-20T10:06:58.175Z"
     },
     {
       "imdb_id": "tt32820897",
@@ -21506,12 +22593,16 @@
       "genres": [
         "Animation",
         "Action",
-        "Fantasy"
+        "Fantasy",
+        "Drama",
+        "Horror"
       ],
       "genre_ids": [
         16,
         28,
-        14
+        14,
+        18,
+        27
       ],
       "keywords": [
         "friendship",
@@ -21596,8 +22687,8 @@
       "trailer": "https://www.youtube.com/watch?v=EpAlHmuA2YM",
       "ratings": {
         "tmdb": {
-          "value": 8.783,
-          "votes": 2439
+          "value": 8.784,
+          "votes": 2441
         },
         "imdb": null,
         "metascore": null,
@@ -24769,18 +25860,6 @@
           "vote": 8.229
         },
         {
-          "tmdb_id": 895003,
-          "title": "Demon Slayer: Kimetsu no Yaiba - Asakusa Arc",
-          "year": "2022",
-          "poster": "/t2w332ARBJxy1G65abj8C7VNjeW.jpg",
-          "genre_ids": [
-            16,
-            28,
-            14
-          ],
-          "vote": 7.565
-        },
-        {
           "tmdb_id": 820232,
           "title": "Demon Slayer: Kimetsu no Yaiba - Sibling's Bond",
           "year": "2019",
@@ -24791,7 +25870,72 @@
             14,
             12
           ],
-          "vote": 7.9
+          "vote": 7.848
+        },
+        {
+          "tmdb_id": 567006,
+          "title": "Kabaneri of the Iron Fortress: The Battle of Unato",
+          "year": "2019",
+          "poster": "/1O5jE1w2wYkFInDHnWYa91TemOO.jpg",
+          "genre_ids": [
+            16,
+            18,
+            28,
+            878
+          ],
+          "vote": 7.183
+        },
+        {
+          "tmdb_id": 144288,
+          "title": "Berserk: The Golden Age Arc III - The Advent",
+          "year": "2013",
+          "poster": "/r1jPigbOaR2rkxgFlyk71761odh.jpg",
+          "genre_ids": [
+            16,
+            28,
+            12,
+            18,
+            14
+          ],
+          "vote": 7.667
+        },
+        {
+          "tmdb_id": 895003,
+          "title": "Demon Slayer: Kimetsu no Yaiba - Asakusa Arc",
+          "year": "2022",
+          "poster": "/t2w332ARBJxy1G65abj8C7VNjeW.jpg",
+          "genre_ids": [
+            16,
+            28,
+            14
+          ],
+          "vote": 7.59
+        },
+        {
+          "tmdb_id": 44179,
+          "title": "Demon City Shinjuku",
+          "year": "1988",
+          "poster": "/9O6Mewk4JmM7pLvsHt9Eyq92fWq.jpg",
+          "genre_ids": [
+            28,
+            14,
+            16,
+            27
+          ],
+          "vote": 5.983
+        },
+        {
+          "tmdb_id": 396263,
+          "title": "GANTZ:O",
+          "year": "2016",
+          "poster": "/9yTuw6ddf28lItHwgeqFSNtXsaG.jpg",
+          "genre_ids": [
+            16,
+            878,
+            28,
+            18
+          ],
+          "vote": 7.393
         },
         {
           "tmdb_id": 1322218,
@@ -24806,80 +25950,17 @@
           "vote": 7.513
         },
         {
-          "tmdb_id": 390634,
-          "title": "Fate/stay night: Heaven's Feel II. Lost Butterfly",
-          "year": "2019",
-          "poster": "/4tS0iyKQBDFqVpVcH21MSJwXZdq.jpg",
-          "genre_ids": [
-            16,
-            28,
-            14,
-            18,
-            10749
-          ],
-          "vote": 7.1
-        },
-        {
-          "tmdb_id": 73245,
-          "title": "Bleach the Movie: Hell Verse",
-          "year": "2010",
-          "poster": "/pd7V5iCB19VBPJkihxFXFwSRW2M.jpg",
+          "tmdb_id": 44587,
+          "title": "X",
+          "year": "1996",
+          "poster": "/irv0rrd34VGdxHRjI3AiJiXnAdo.jpg",
           "genre_ids": [
             28,
             16,
             14,
-            12
-          ],
-          "vote": 7.63
-        },
-        {
-          "tmdb_id": 968870,
-          "title": "Pretty Guardian Sailor Moon Cosmos the Movie Part 2",
-          "year": "2023",
-          "poster": "/sHmtdPMhnVtZWHro6f8CuDQuusz.jpg",
-          "genre_ids": [
-            16,
-            12,
-            14,
-            10749
-          ],
-          "vote": 8
-        },
-        {
-          "tmdb_id": 34295,
-          "title": "Inuyasha the Movie 3: Swords of an Honorable Ruler",
-          "year": "2003",
-          "poster": "/cUqC1pHXFhow0kSJbg4e77EcuxQ.jpg",
-          "genre_ids": [
-            16,
-            14,
-            12
-          ],
-          "vote": 7.7
-        },
-        {
-          "tmdb_id": 1539104,
-          "title": "JUJUTSU KAISEN: Execution",
-          "year": "2025",
-          "poster": "/v0s3dx6am0RzfsuK3KdEy8ZoCDs.jpg",
-          "genre_ids": [
-            16,
-            28,
-            14
+            27
           ],
           "vote": 6.2
-        },
-        {
-          "tmdb_id": 811948,
-          "title": "Demon Slayer: Kimetsu no Yaiba - The Hashira Meeting Arc",
-          "year": "2021",
-          "poster": "/j1FpReEQXp8JsgNQZcfGvzeXNoI.jpg",
-          "genre_ids": [
-            16,
-            28,
-            14
-          ],
-          "vote": 7
         },
         {
           "tmdb_id": 802401,
@@ -24894,20 +25975,33 @@
           "vote": 7.739
         },
         {
-          "tmdb_id": 567006,
-          "title": "Kabaneri of the Iron Fortress: The Battle of Unato",
-          "year": "2019",
-          "poster": "/1O5jE1w2wYkFInDHnWYa91TemOO.jpg",
+          "tmdb_id": 118412,
+          "title": "Berserk: The Golden Age Arc II - The Battle for Doldrey",
+          "year": "2012",
+          "poster": "/v7hlvcxxnhwIE2IG08IUwTse1IG.jpg",
           "genre_ids": [
             16,
-            18,
             28,
-            878
+            12,
+            18,
+            14
           ],
-          "vote": 7.183
+          "vote": 7.321
+        },
+        {
+          "tmdb_id": 811948,
+          "title": "Demon Slayer: Kimetsu no Yaiba - The Hashira Meeting Arc",
+          "year": "2021",
+          "poster": "/j1FpReEQXp8JsgNQZcfGvzeXNoI.jpg",
+          "genre_ids": [
+            16,
+            28,
+            14
+          ],
+          "vote": 7
         }
       ],
-      "updated": "2026-12-19T10:00:30.178Z"
+      "updated": "2026-12-20T10:06:58.492Z"
     },
     {
       "imdb_id": "tt34384661",
@@ -25020,7 +26114,7 @@
       "ratings": {
         "tmdb": {
           "value": 7.6,
-          "votes": 372
+          "votes": 373
         },
         "imdb": null,
         "metascore": null,
@@ -25661,7 +26755,20 @@
             27,
             28
           ],
-          "vote": 7.635
+          "vote": 7.637
+        },
+        {
+          "tmdb_id": 39468,
+          "title": "Godzilla vs. Megaguirus",
+          "year": "2000",
+          "poster": "/2KTmuhq1KJOsBBC0yK22sWZ6IX5.jpg",
+          "genre_ids": [
+            28,
+            878,
+            53,
+            27
+          ],
+          "vote": 6.665
         },
         {
           "tmdb_id": 3107,
@@ -25672,7 +26779,7 @@
             878,
             28
           ],
-          "vote": 6.867
+          "vote": 6.9
         },
         {
           "tmdb_id": 315011,
@@ -25699,18 +26806,6 @@
           "vote": 7.3
         },
         {
-          "tmdb_id": 10643,
-          "title": "Godzilla 2000: Millennium",
-          "year": "1999",
-          "poster": "/7BrjFxV0j5VzZRfVYeYbFXMUweB.jpg",
-          "genre_ids": [
-            28,
-            12,
-            878
-          ],
-          "vote": 6.9
-        },
-        {
           "tmdb_id": 536115,
           "title": "Godzilla: The Planet Eater",
           "year": "2018",
@@ -25724,6 +26819,18 @@
           "vote": 6.482
         },
         {
+          "tmdb_id": 10643,
+          "title": "Godzilla 2000: Millennium",
+          "year": "1999",
+          "poster": "/7BrjFxV0j5VzZRfVYeYbFXMUweB.jpg",
+          "genre_ids": [
+            28,
+            12,
+            878
+          ],
+          "vote": 6.9
+        },
+        {
           "tmdb_id": 823464,
           "title": "Godzilla x Kong: The New Empire",
           "year": "2024",
@@ -25733,19 +26840,7 @@
             12,
             878
           ],
-          "vote": 7.015
-        },
-        {
-          "tmdb_id": 12636,
-          "title": "Godzilla Against MechaGodzilla",
-          "year": "2002",
-          "poster": "/Kg6J3qyf80cwnKkv1YorSjkNaK.jpg",
-          "genre_ids": [
-            28,
-            878,
-            53
-          ],
-          "vote": 7.5
+          "vote": 7
         },
         {
           "tmdb_id": 340382,
@@ -25797,7 +26892,7 @@
           "vote": 7.424
         }
       ],
-      "updated": "2026-12-19T10:00:30.461Z"
+      "updated": "2026-12-20T10:06:58.795Z"
     },
     {
       "imdb_id": "tt35538033",
@@ -25913,8 +27008,8 @@
       "trailer": "https://www.youtube.com/watch?v=mNd1gb19A-c",
       "ratings": {
         "tmdb": {
-          "value": 7.5,
-          "votes": 2999
+          "value": 7.517,
+          "votes": 3015
         },
         "imdb": null,
         "metascore": null,
@@ -26772,8 +27867,23 @@
         }
       },
       "availability": {
+        "AG": {
+          "link": "https://www.themoviedb.org/movie/1423191-resident-evil/watch?locale=AG",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            }
+          ]
+        },
         "AR": {
           "link": "https://www.themoviedb.org/movie/1423191-resident-evil/watch?locale=AR",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            }
+          ],
           "rent": [
             {
               "name": "MovistarTV",
@@ -26869,6 +27979,15 @@
             }
           ]
         },
+        "BB": {
+          "link": "https://www.themoviedb.org/movie/1423191-resident-evil/watch?locale=BB",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            }
+          ]
+        },
         "BE": {
           "link": "https://www.themoviedb.org/movie/1423191-resident-evil/watch?locale=BE",
           "rent": [
@@ -26917,6 +28036,12 @@
         },
         "BO": {
           "link": "https://www.themoviedb.org/movie/1423191-resident-evil/watch?locale=BO",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            }
+          ],
           "buy": [
             {
               "name": "Apple TV Store",
@@ -26926,6 +28051,16 @@
         },
         "BR": {
           "link": "https://www.themoviedb.org/movie/1423191-resident-evil/watch?locale=BR",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            },
+            {
+              "name": "HBO Max Amazon Channel",
+              "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+            }
+          ],
           "buy": [
             {
               "name": "Apple TV Store",
@@ -26937,8 +28072,32 @@
             }
           ]
         },
+        "BS": {
+          "link": "https://www.themoviedb.org/movie/1423191-resident-evil/watch?locale=BS",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            }
+          ]
+        },
+        "BZ": {
+          "link": "https://www.themoviedb.org/movie/1423191-resident-evil/watch?locale=BZ",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            }
+          ]
+        },
         "CA": {
           "link": "https://www.themoviedb.org/movie/1423191-resident-evil/watch?locale=CA",
+          "free": [
+            {
+              "name": "Crave",
+              "logo": "/a2o4bE63LR71m8jHrkx9BnBucN0.png"
+            }
+          ],
           "rent": [
             {
               "name": "Apple TV Store",
@@ -26947,10 +28106,6 @@
             {
               "name": "CosmoGo",
               "logo": "/fyUUKmDdzpJjSwsXPN4Rpi7jTu5.png"
-            },
-            {
-              "name": "Amazon Video",
-              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
             }
           ],
           "buy": [
@@ -27001,6 +28156,12 @@
         },
         "CL": {
           "link": "https://www.themoviedb.org/movie/1423191-resident-evil/watch?locale=CL",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            }
+          ],
           "buy": [
             {
               "name": "Apple TV Store",
@@ -27014,6 +28175,16 @@
         },
         "CO": {
           "link": "https://www.themoviedb.org/movie/1423191-resident-evil/watch?locale=CO",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            },
+            {
+              "name": "HBO Max Amazon Channel",
+              "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+            }
+          ],
           "buy": [
             {
               "name": "Apple TV Store",
@@ -27027,6 +28198,12 @@
         },
         "CR": {
           "link": "https://www.themoviedb.org/movie/1423191-resident-evil/watch?locale=CR",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            }
+          ],
           "buy": [
             {
               "name": "Apple TV Store",
@@ -27186,8 +28363,23 @@
             }
           ]
         },
+        "DO": {
+          "link": "https://www.themoviedb.org/movie/1423191-resident-evil/watch?locale=DO",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            }
+          ]
+        },
         "EC": {
           "link": "https://www.themoviedb.org/movie/1423191-resident-evil/watch?locale=EC",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            }
+          ],
           "buy": [
             {
               "name": "Apple TV Store",
@@ -27413,10 +28605,25 @@
         },
         "GT": {
           "link": "https://www.themoviedb.org/movie/1423191-resident-evil/watch?locale=GT",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            }
+          ],
           "buy": [
             {
               "name": "Apple TV Store",
               "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            }
+          ]
+        },
+        "GY": {
+          "link": "https://www.themoviedb.org/movie/1423191-resident-evil/watch?locale=GY",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
             }
           ]
         },
@@ -27437,6 +28644,12 @@
         },
         "HN": {
           "link": "https://www.themoviedb.org/movie/1423191-resident-evil/watch?locale=HN",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            }
+          ],
           "buy": [
             {
               "name": "Apple TV Store",
@@ -27654,6 +28867,15 @@
             }
           ]
         },
+        "JM": {
+          "link": "https://www.themoviedb.org/movie/1423191-resident-evil/watch?locale=JM",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            }
+          ]
+        },
         "JP": {
           "link": "https://www.themoviedb.org/movie/1423191-resident-evil/watch?locale=JP",
           "rent": [
@@ -27682,6 +28904,15 @@
             {
               "name": "Apple TV Store",
               "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            }
+          ]
+        },
+        "LC": {
+          "link": "https://www.themoviedb.org/movie/1423191-resident-evil/watch?locale=LC",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
             }
           ]
         },
@@ -27748,6 +28979,16 @@
         },
         "MX": {
           "link": "https://www.themoviedb.org/movie/1423191-resident-evil/watch?locale=MX",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            },
+            {
+              "name": "HBO Max Amazon Channel",
+              "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+            }
+          ],
           "buy": [
             {
               "name": "Apple TV Store",
@@ -27794,6 +29035,15 @@
             {
               "name": "Apple TV Store",
               "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            }
+          ]
+        },
+        "NI": {
+          "link": "https://www.themoviedb.org/movie/1423191-resident-evil/watch?locale=NI",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
             }
           ]
         },
@@ -27926,8 +29176,23 @@
             }
           ]
         },
+        "PA": {
+          "link": "https://www.themoviedb.org/movie/1423191-resident-evil/watch?locale=PA",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            }
+          ]
+        },
         "PE": {
           "link": "https://www.themoviedb.org/movie/1423191-resident-evil/watch?locale=PE",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            }
+          ],
           "buy": [
             {
               "name": "Apple TV Store",
@@ -28042,6 +29307,12 @@
         },
         "PY": {
           "link": "https://www.themoviedb.org/movie/1423191-resident-evil/watch?locale=PY",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            }
+          ],
           "buy": [
             {
               "name": "Apple TV Store",
@@ -28186,6 +29457,24 @@
             }
           ]
         },
+        "SV": {
+          "link": "https://www.themoviedb.org/movie/1423191-resident-evil/watch?locale=SV",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            }
+          ]
+        },
+        "TC": {
+          "link": "https://www.themoviedb.org/movie/1423191-resident-evil/watch?locale=TC",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            }
+          ]
+        },
         "TH": {
           "link": "https://www.themoviedb.org/movie/1423191-resident-evil/watch?locale=TH",
           "rent": [
@@ -28206,6 +29495,15 @@
             {
               "name": "Amazon Video",
               "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+            }
+          ]
+        },
+        "TT": {
+          "link": "https://www.themoviedb.org/movie/1423191-resident-evil/watch?locale=TT",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
             }
           ]
         },
@@ -28286,8 +29584,23 @@
             }
           ]
         },
+        "UY": {
+          "link": "https://www.themoviedb.org/movie/1423191-resident-evil/watch?locale=UY",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            }
+          ]
+        },
         "VE": {
           "link": "https://www.themoviedb.org/movie/1423191-resident-evil/watch?locale=VE",
+          "flatrate": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            }
+          ],
           "buy": [
             {
               "name": "Apple TV Store",
@@ -28322,7 +29635,7 @@
             53,
             878
           ],
-          "vote": 6.439
+          "vote": 6.433
         },
         {
           "tmdb_id": 170,
@@ -28359,30 +29672,7 @@
             28,
             878
           ],
-          "vote": 6.686
-        },
-        {
-          "tmdb_id": 9599,
-          "title": "The Blob",
-          "year": "1988",
-          "poster": "/n6nT4SMY6fLozm7AuGySpXUmjry.jpg",
-          "genre_ids": [
-            27,
-            878,
-            53
-          ],
-          "vote": 6.874
-        },
-        {
-          "tmdb_id": 106845,
-          "title": "Re-Kill",
-          "year": "2015",
-          "poster": "/iPunx6eRmwxCDuDGB0N0o1jqADP.jpg",
-          "genre_ids": [
-            27,
-            878
-          ],
-          "vote": 5.933
+          "vote": 6.687
         },
         {
           "tmdb_id": 338676,
@@ -28394,7 +29684,7 @@
             878,
             53
           ],
-          "vote": 6.362
+          "vote": 6.4
         },
         {
           "tmdb_id": 123105,
@@ -28406,7 +29696,7 @@
             878,
             53
           ],
-          "vote": 5.835
+          "vote": 5.839
         },
         {
           "tmdb_id": 11683,
@@ -28418,7 +29708,7 @@
             878,
             53
           ],
-          "vote": 6.283
+          "vote": 6.284
         },
         {
           "tmdb_id": 1577,
@@ -28433,6 +29723,17 @@
           "vote": 6.38
         },
         {
+          "tmdb_id": 106845,
+          "title": "Re-Kill",
+          "year": "2015",
+          "poster": "/iPunx6eRmwxCDuDGB0N0o1jqADP.jpg",
+          "genre_ids": [
+            27,
+            878
+          ],
+          "vote": 5.933
+        },
+        {
           "tmdb_id": 7737,
           "title": "Resident Evil: Extinction",
           "year": "2007",
@@ -28445,19 +29746,31 @@
           "vote": 6.31
         },
         {
-          "tmdb_id": 23963,
-          "title": "Pontypool",
-          "year": "2009",
-          "poster": "/4wWMvurzg1AoArX57pqsPWwhps2.jpg",
+          "tmdb_id": 72190,
+          "title": "World War Z",
+          "year": "2013",
+          "poster": "/aCnVdvExw6UWSeQfr0tUH3jr4qG.jpg",
           "genre_ids": [
+            28,
             27,
-            9648,
             878
           ],
-          "vote": 6.447
+          "vote": 6.857
+        },
+        {
+          "tmdb_id": 460458,
+          "title": "Resident Evil: Welcome to Raccoon City",
+          "year": "2021",
+          "poster": "/7uRbWOXxpWDMtnsd2PF3clu65jc.jpg",
+          "genre_ids": [
+            28,
+            27,
+            878
+          ],
+          "vote": 5.941
         }
       ],
-      "updated": "2026-12-19T10:00:30.759Z"
+      "updated": "2026-12-20T10:06:59.119Z"
     },
     {
       "imdb_id": "tt34890576",
@@ -28571,8 +29884,8 @@
       "trailer": "https://www.youtube.com/watch?v=f7jlCqdtwdM",
       "ratings": {
         "tmdb": {
-          "value": 7.73,
-          "votes": 1158
+          "value": 7.733,
+          "votes": 1179
         },
         "imdb": null,
         "metascore": null,
@@ -29445,6 +30758,10 @@
           ],
           "buy": [
             {
+              "name": "Amazon Video",
+              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+            },
+            {
               "name": "Apple TV Store",
               "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
             },
@@ -29789,6 +31106,10 @@
             {
               "name": "Apple TV Store",
               "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            },
+            {
+              "name": "Amazon Video",
+              "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
             },
             {
               "name": "MagentaTV",
@@ -31007,7 +32328,7 @@
             27,
             878
           ],
-          "vote": 5.954
+          "vote": 5.955
         },
         {
           "tmdb_id": 12476,
@@ -31019,7 +32340,7 @@
             878,
             27
           ],
-          "vote": 6.886
+          "vote": 6.887
         },
         {
           "tmdb_id": 33278,
@@ -31042,7 +32363,7 @@
             878,
             53
           ],
-          "vote": 5.999
+          "vote": 6
         },
         {
           "tmdb_id": 1084199,
@@ -31054,7 +32375,7 @@
             878,
             53
           ],
-          "vote": 6.986
+          "vote": 7
         },
         {
           "tmdb_id": 218,
@@ -31078,7 +32399,7 @@
             878,
             53
           ],
-          "vote": 6.362
+          "vote": 6.4
         },
         {
           "tmdb_id": 1001835,
@@ -31114,10 +32435,10 @@
             27,
             53
           ],
-          "vote": 6.011
+          "vote": 6.013
         }
       ],
-      "updated": "2026-12-19T10:00:31.055Z"
+      "updated": "2026-12-20T10:06:59.428Z"
     },
     {
       "imdb_id": "tt32558705",
@@ -31157,7 +32478,7 @@
         "violent revenge"
       ],
       "poster": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-      "backdrop": "/vezToHmUsQApQKHChwz8E9LBfEA.jpg",
+      "backdrop": "/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
       "directors": [
         "Francis Lawrence"
       ],
@@ -31228,8 +32549,8 @@
       "trailer": "https://www.youtube.com/watch?v=Dr060OLTodE",
       "ratings": {
         "tmdb": {
-          "value": 7.576,
-          "votes": 767
+          "value": 7.574,
+          "votes": 776
         },
         "imdb": null,
         "metascore": null,
@@ -31805,7 +33126,7 @@
             28,
             12
           ],
-          "vote": 6.726
+          "vote": 6.7
         },
         {
           "tmdb_id": 262504,
@@ -31845,6 +33166,18 @@
           "vote": 6.293
         },
         {
+          "tmdb_id": 1452,
+          "title": "Superman Returns",
+          "year": "2006",
+          "poster": "/385XwTQZDpRX2d3kxtnpiLrjBXw.jpg",
+          "genre_ids": [
+            878,
+            28,
+            12
+          ],
+          "vote": 5.8
+        },
+        {
           "tmdb_id": 487186,
           "title": "Halo: Nightfall",
           "year": "2014",
@@ -31857,29 +33190,6 @@
           "vote": 6.769
         },
         {
-          "tmdb_id": 1452,
-          "title": "Superman Returns",
-          "year": "2006",
-          "poster": "/385XwTQZDpRX2d3kxtnpiLrjBXw.jpg",
-          "genre_ids": [
-            878,
-            28,
-            12
-          ],
-          "vote": 5.834
-        },
-        {
-          "tmdb_id": 1170608,
-          "title": "Dune: Part Three",
-          "year": "2026",
-          "poster": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-          "genre_ids": [
-            878,
-            12
-          ],
-          "vote": 7.278
-        },
-        {
           "tmdb_id": 141052,
           "title": "Justice League",
           "year": "2017",
@@ -31890,9 +33200,20 @@
             878
           ],
           "vote": 6.06
+        },
+        {
+          "tmdb_id": 1170608,
+          "title": "Dune: Part Three",
+          "year": "2026",
+          "poster": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+          "genre_ids": [
+            878,
+            12
+          ],
+          "vote": 7.38
         }
       ],
-      "updated": "2026-12-19T10:00:31.343Z"
+      "updated": "2026-12-20T10:06:59.775Z"
     },
     {
       "imdb_id": "tt23289160",
@@ -32006,8 +33327,8 @@
       "trailer": "https://www.youtube.com/watch?v=MSp68m8OJus",
       "ratings": {
         "tmdb": {
-          "value": 7.635,
-          "votes": 3838
+          "value": 7.637,
+          "votes": 3842
         },
         "imdb": null,
         "metascore": null,
@@ -35866,6 +37187,19 @@
           "vote": 7.6
         },
         {
+          "tmdb_id": 39468,
+          "title": "Godzilla vs. Megaguirus",
+          "year": "2000",
+          "poster": "/2KTmuhq1KJOsBBC0yK22sWZ6IX5.jpg",
+          "genre_ids": [
+            28,
+            878,
+            53,
+            27
+          ],
+          "vote": 6.665
+        },
+        {
           "tmdb_id": 315011,
           "title": "Shin Godzilla",
           "year": "2016",
@@ -35915,18 +37249,6 @@
           "vote": 6.9
         },
         {
-          "tmdb_id": 3160,
-          "title": "Frankenstein Conquers the World",
-          "year": "1965",
-          "poster": "/wXzG32nsY6i8mMslXGrsHMOZla9.jpg",
-          "genre_ids": [
-            27,
-            878,
-            28
-          ],
-          "vote": 6.65
-        },
-        {
           "tmdb_id": 449574,
           "title": "Godzilla: Planet of the Monsters",
           "year": "2017",
@@ -35939,16 +37261,28 @@
           "vote": 6.371
         },
         {
-          "tmdb_id": 12636,
-          "title": "Godzilla Against MechaGodzilla",
-          "year": "2002",
-          "poster": "/Kg6J3qyf80cwnKkv1YorSjkNaK.jpg",
+          "tmdb_id": 3160,
+          "title": "Frankenstein Conquers the World",
+          "year": "1965",
+          "poster": "/wXzG32nsY6i8mMslXGrsHMOZla9.jpg",
+          "genre_ids": [
+            27,
+            878,
+            28
+          ],
+          "vote": 6.65
+        },
+        {
+          "tmdb_id": 68726,
+          "title": "Pacific Rim",
+          "year": "2013",
+          "poster": "/mmznhaQDwlHWpUwKuNxtQiubbmM.jpg",
           "genre_ids": [
             28,
             878,
-            53
+            12
           ],
-          "vote": 7.5
+          "vote": 6.952
         },
         {
           "tmdb_id": 60159,
@@ -35964,32 +37298,6 @@
           "vote": 7.424
         },
         {
-          "tmdb_id": 35072,
-          "title": "Atragon",
-          "year": "1963",
-          "poster": "/u5fD2mfsovtW1Pn2Umtl2G3280w.jpg",
-          "genre_ids": [
-            878,
-            28,
-            12,
-            14
-          ],
-          "vote": 6.644
-        },
-        {
-          "tmdb_id": 39469,
-          "title": "Godzilla: Tokyo S.O.S.",
-          "year": "2003",
-          "poster": "/iwRJNFY9yvtPdu0DsTXOJ8sAap3.jpg",
-          "genre_ids": [
-            28,
-            14,
-            12,
-            878
-          ],
-          "vote": 7.16
-        },
-        {
           "tmdb_id": 443791,
           "title": "Underwater",
           "year": "2020",
@@ -35998,10 +37306,21 @@
             27,
             878
           ],
-          "vote": 6.322
+          "vote": 6.323
+        },
+        {
+          "tmdb_id": 3107,
+          "title": "Destroy All Monsters",
+          "year": "1968",
+          "poster": "/24r1hsRisfUidwLF67J0iMuWh7p.jpg",
+          "genre_ids": [
+            878,
+            28
+          ],
+          "vote": 6.9
         }
       ],
-      "updated": "2026-12-19T10:00:31.630Z"
+      "updated": "2026-12-20T10:07:00.088Z"
     },
     {
       "imdb_id": "tt50591156",
@@ -36017,7 +37336,7 @@
       "year": "2026",
       "year_end": null,
       "first_air_date": "2026-12-27",
-      "status": "In Production",
+      "status": "Returning Series",
       "in_production": true,
       "seasons": 1,
       "episodes": 8,
@@ -36289,7 +37608,7 @@
           "media": "tv"
         }
       ],
-      "updated": "2026-12-19T10:00:31.912Z"
+      "updated": "2026-12-20T10:07:00.374Z"
     },
     {
       "imdb_id": "tt43613803",
@@ -36399,8 +37718,8 @@
       "trailer": "https://www.youtube.com/watch?v=2Qg_AfPF2sM",
       "ratings": {
         "tmdb": {
-          "value": 8.3,
-          "votes": 56
+          "value": 8.25,
+          "votes": 58
         },
         "imdb": null,
         "metascore": null,
@@ -37691,19 +39010,6 @@
           "media": "tv"
         },
         {
-          "tmdb_id": 131992,
-          "title": "The Changeling",
-          "year": "2023",
-          "poster": "/cLUeNjCHs8q4crMTyywflohSD8w.jpg",
-          "genre_ids": [
-            9648,
-            18,
-            10765
-          ],
-          "vote": 6.303,
-          "media": "tv"
-        },
-        {
           "tmdb_id": 105248,
           "title": "Cyberpunk: Edgerunners",
           "year": "2022",
@@ -37714,7 +39020,20 @@
             10765,
             80
           ],
-          "vote": 8.5,
+          "vote": 8.501,
+          "media": "tv"
+        },
+        {
+          "tmdb_id": 131992,
+          "title": "The Changeling",
+          "year": "2023",
+          "poster": "/cLUeNjCHs8q4crMTyywflohSD8w.jpg",
+          "genre_ids": [
+            9648,
+            18,
+            10765
+          ],
+          "vote": 6.303,
           "media": "tv"
         },
         {
@@ -37744,19 +39063,6 @@
           "media": "tv"
         },
         {
-          "tmdb_id": 214587,
-          "title": "Bye Bye, Earth",
-          "year": "2024",
-          "poster": "/iuo2jor1Hya3bT1imNxEScgoh5o.jpg",
-          "genre_ids": [
-            16,
-            10765,
-            10759
-          ],
-          "vote": 6.9,
-          "media": "tv"
-        },
-        {
           "tmdb_id": 34765,
           "title": "Bokurano",
           "year": "2007",
@@ -37770,34 +39076,48 @@
           "media": "tv"
         },
         {
-          "tmdb_id": 8838,
-          "title": "Texhnolyze",
-          "year": "2003",
-          "poster": "/9SMf3BS3cpz8qFXyLtgNZCSOD7i.jpg",
+          "tmdb_id": 214587,
+          "title": "Bye Bye, Earth",
+          "year": "2024",
+          "poster": "/iuo2jor1Hya3bT1imNxEScgoh5o.jpg",
           "genre_ids": [
             16,
-            18,
-            10765
+            10765,
+            10759
           ],
-          "vote": 6.994,
+          "vote": 6.87,
           "media": "tv"
         },
         {
-          "tmdb_id": 103409,
-          "title": "World's End Harem",
-          "year": "2022",
-          "poster": "/h3OE30FudEPEhNMpbmcHt0ELD6s.jpg",
+          "tmdb_id": 25499,
+          "title": "Umineko: When They Cry",
+          "year": "2009",
+          "poster": "/jSXaOtStb2vyNoGQSSXLT5EG0g7.jpg",
           "genre_ids": [
             16,
-            18,
             10765,
-            9648
+            18,
+            9648,
+            80
+          ],
+          "vote": 6.9,
+          "media": "tv"
+        },
+        {
+          "tmdb_id": 231003,
+          "title": "Lazarus",
+          "year": "2025",
+          "poster": "/8ViqUWPWh6aPZGQA57FMRVmaXZ1.jpg",
+          "genre_ids": [
+            10765,
+            10759,
+            16
           ],
           "vote": 7.5,
           "media": "tv"
         }
       ],
-      "updated": "2026-12-19T10:00:32.180Z"
+      "updated": "2026-12-20T10:07:00.659Z"
     }
   ]
 }

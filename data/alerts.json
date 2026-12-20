@@ -2,6 +2,32 @@
   "alerts": [
     {
       "kind": "home",
+      "text": "🇨🇭 \"Dune: Part Two\" new in CH: Amazon Video (buy)",
+      "link": "https://www.themoviedb.org/movie/693134-dune-part-two/watch?locale=CH",
+      "imdb_id": "tt15239678",
+      "date": "2026-12-20T10:06:55.309Z"
+    },
+    {
+      "kind": "first-anywhere",
+      "text": "🎬 \"Dune: Part Three\" is now legally available in 2 countries (CA, US)",
+      "imdb_id": "tt31378509",
+      "date": "2026-12-20T10:06:56.940Z"
+    },
+    {
+      "kind": "first-anywhere",
+      "text": "🎬 \"Ray Gunn\" is now legally available in 110 countries (AD, AG, AL, AO, AR, AT, AU, AZ)",
+      "imdb_id": "tt18270542",
+      "date": "2026-12-20T10:06:57.559Z"
+    },
+    {
+      "kind": "netflix",
+      "text": "🔴 On Netflix! \"Ray Gunn\" new in CH: Netflix (stream)",
+      "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=CH",
+      "imdb_id": "tt18270542",
+      "date": "2026-12-20T10:06:57.559Z"
+    },
+    {
+      "kind": "home",
       "text": "🇨🇭 \"Dune: Part Two\" new in CH: Amazon Prime Video (stream)",
       "link": "https://www.themoviedb.org/movie/693134-dune-part-two/watch?locale=CH",
       "imdb_id": "tt15239678",
