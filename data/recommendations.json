@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T08:42:29.276Z",
+  "generated": "2026-12-23T08:43:21.569Z",
   "horror": [
     {
       "tmdb_id": 60159,
@@ -360,22 +360,6 @@
       ]
     },
     {
-      "tmdb_id": 1358305,
-      "title": "A Tooth Fairy Tale",
-      "year": "2025",
-      "poster": "/wZDLyFkI9YtBg1lSL4G9RUtCYIg.jpg",
-      "genre_ids": [
-        16,
-        14,
-        10751
-      ],
-      "vote": 8.5,
-      "score": 1.85,
-      "because": [
-        "Spirited Away"
-      ]
-    },
-    {
       "tmdb_id": 324857,
       "title": "Spider-Man: Into the Spider-Verse",
       "year": "2018",
@@ -410,22 +394,6 @@
       ]
     },
     {
-      "tmdb_id": 635302,
-      "title": "Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train",
-      "year": "2020",
-      "poster": "/h8Rb9gBr48ODIwYUttZNYeMWeUU.jpg",
-      "genre_ids": [
-        16,
-        28,
-        14
-      ],
-      "vote": 8.229,
-      "score": 1.8229,
-      "because": [
-        "Demon Slayer: Kimetsu no Yaiba Infinity Castle"
-      ]
-    },
-    {
       "tmdb_id": 354857,
       "title": "Regular Show: The Movie",
       "year": "2015",
@@ -440,89 +408,6 @@
       "score": 1.79,
       "because": [
         "Sonic the Hedgehog 4"
-      ]
-    },
-    {
-      "tmdb_id": 820232,
-      "title": "Demon Slayer: Kimetsu no Yaiba - Sibling's Bond",
-      "year": "2019",
-      "poster": "/vJUDoYNNKvBqbEPUskgvzPXGEFz.jpg",
-      "genre_ids": [
-        16,
-        28,
-        14,
-        12
-      ],
-      "vote": 7.848,
-      "score": 1.7848,
-      "because": [
-        "Demon Slayer: Kimetsu no Yaiba Infinity Castle"
-      ]
-    },
-    {
-      "tmdb_id": 802401,
-      "title": "Demon Slayer: Kimetsu no Yaiba Mt. Natagumo Arc",
-      "year": "2021",
-      "poster": "/wq1UG5lPCKpOJgmgpKJszKvoMUe.jpg",
-      "genre_ids": [
-        16,
-        28,
-        14
-      ],
-      "vote": 7.739,
-      "score": 1.7739,
-      "because": [
-        "Demon Slayer: Kimetsu no Yaiba Infinity Castle"
-      ]
-    },
-    {
-      "tmdb_id": 144288,
-      "title": "Berserk: The Golden Age Arc III - The Advent",
-      "year": "2013",
-      "poster": "/r1jPigbOaR2rkxgFlyk71761odh.jpg",
-      "genre_ids": [
-        16,
-        28,
-        12,
-        18,
-        14
-      ],
-      "vote": 7.672,
-      "score": 1.7671999999999999,
-      "because": [
-        "Demon Slayer: Kimetsu no Yaiba Infinity Castle"
-      ]
-    },
-    {
-      "tmdb_id": 152042,
-      "title": "Puella Magi Madoka Magica the Movie Part I: Beginnings",
-      "year": "2012",
-      "poster": "/kJjtXLRR1mV7kEUuSnCKDEmN94G.jpg",
-      "genre_ids": [
-        53,
-        16,
-        14
-      ],
-      "vote": 7.594,
-      "score": 1.7594,
-      "because": [
-        "Spirited Away"
-      ]
-    },
-    {
-      "tmdb_id": 895003,
-      "title": "Demon Slayer: Kimetsu no Yaiba - Asakusa Arc",
-      "year": "2022",
-      "poster": "/t2w332ARBJxy1G65abj8C7VNjeW.jpg",
-      "genre_ids": [
-        16,
-        28,
-        14
-      ],
-      "vote": 7.59,
-      "score": 1.759,
-      "because": [
-        "Demon Slayer: Kimetsu no Yaiba Infinity Castle"
       ]
     },
     {
@@ -543,22 +428,6 @@
       ]
     },
     {
-      "tmdb_id": 1322218,
-      "title": "Mononoke the Movie: Chapter II - The Ashes of Rage",
-      "year": "2025",
-      "poster": "/tPExtAM958Gx07itJ7nWqSddBQ9.jpg",
-      "genre_ids": [
-        16,
-        14,
-        9648
-      ],
-      "vote": 7.513,
-      "score": 1.7513,
-      "because": [
-        "Demon Slayer: Kimetsu no Yaiba Infinity Castle"
-      ]
-    },
-    {
       "tmdb_id": 76589,
       "title": "Justice League: Doom",
       "year": "2012",
@@ -573,75 +442,6 @@
       "score": 1.74,
       "because": [
         "Spider-Man: Beyond the Spider-Verse"
-      ]
-    },
-    {
-      "tmdb_id": 396263,
-      "title": "GANTZ:O",
-      "year": "2016",
-      "poster": "/9yTuw6ddf28lItHwgeqFSNtXsaG.jpg",
-      "genre_ids": [
-        16,
-        878,
-        28,
-        18
-      ],
-      "vote": 7.383,
-      "score": 1.7383,
-      "because": [
-        "Demon Slayer: Kimetsu no Yaiba Infinity Castle"
-      ]
-    },
-    {
-      "tmdb_id": 10144,
-      "title": "The Little Mermaid",
-      "year": "1989",
-      "poster": "/plcZXvI310FkbwIptvd6rqk63LP.jpg",
-      "genre_ids": [
-        16,
-        10751,
-        14
-      ],
-      "vote": 7.35,
-      "score": 1.7349999999999999,
-      "because": [
-        "Spirited Away"
-      ]
-    },
-    {
-      "tmdb_id": 118412,
-      "title": "Berserk: The Golden Age Arc II - The Battle for Doldrey",
-      "year": "2012",
-      "poster": "/v7hlvcxxnhwIE2IG08IUwTse1IG.jpg",
-      "genre_ids": [
-        16,
-        28,
-        12,
-        18,
-        14
-      ],
-      "vote": 7.327,
-      "score": 1.7327,
-      "because": [
-        "Demon Slayer: Kimetsu no Yaiba Infinity Castle"
-      ]
-    },
-    {
-      "tmdb_id": 100271,
-      "title": "A Letter to Momo",
-      "year": "2012",
-      "poster": "/uH4c5t3Wzzv41Wq9ws2Q47N1Dzo.jpg",
-      "genre_ids": [
-        35,
-        14,
-        16,
-        18,
-        10751
-      ],
-      "vote": 7.3,
-      "score": 1.73,
-      "because": [
-        "Spirited Away"
       ]
     },
     {
@@ -660,6 +460,211 @@
       "because": [
         "Spider-Man: Beyond the Spider-Verse"
       ]
+    },
+    {
+      "tmdb_id": 324849,
+      "title": "The Lego Batman Movie",
+      "year": "2017",
+      "poster": "/e1TliRWOdXQ73pRunbpFiGst6Kd.jpg",
+      "genre_ids": [
+        16,
+        28,
+        35,
+        10751
+      ],
+      "vote": 7.268,
+      "score": 1.7268,
+      "because": [
+        "Spider-Man: Beyond the Spider-Verse"
+      ]
+    },
+    {
+      "tmdb_id": 1209290,
+      "title": "Justice League: Crisis on Infinite Earths Part Three",
+      "year": "2024",
+      "poster": "/a3q8NkM8uTh9E23VsbUOdDSbBeN.jpg",
+      "genre_ids": [
+        16,
+        878,
+        28
+      ],
+      "vote": 7.119,
+      "score": 1.7119,
+      "because": [
+        "Avengers: Doomsday"
+      ]
+    },
+    {
+      "tmdb_id": 979296,
+      "title": "Sonic Drone Home",
+      "year": "2022",
+      "poster": "/rnzJdIllWDn5SB1EhGPclSXLRDt.jpg",
+      "genre_ids": [
+        28,
+        10751,
+        35,
+        878,
+        16
+      ],
+      "vote": 7.1,
+      "score": 1.71,
+      "because": [
+        "Sonic the Hedgehog 4"
+      ]
+    },
+    {
+      "tmdb_id": 14613,
+      "title": "Next Avengers: Heroes of Tomorrow",
+      "year": "2008",
+      "poster": "/1y4J9HZJoTIMdt77wCq80uXaQJ.jpg",
+      "genre_ids": [
+        16,
+        10751,
+        28,
+        12,
+        878
+      ],
+      "vote": 7.049,
+      "score": 1.7049,
+      "because": [
+        "Spider-Man: Beyond the Spider-Verse"
+      ]
+    },
+    {
+      "tmdb_id": 8355,
+      "title": "Ice Age: Dawn of the Dinosaurs",
+      "year": "2009",
+      "poster": "/cXOLaxcNjNAYmEx1trZxOTKhK3Q.jpg",
+      "genre_ids": [
+        16,
+        35,
+        10751,
+        12
+      ],
+      "vote": 6.784,
+      "score": 1.6784,
+      "because": [
+        "Sonic the Hedgehog 4"
+      ]
+    },
+    {
+      "tmdb_id": 280217,
+      "title": "The Lego Movie 2: The Second Part",
+      "year": "2019",
+      "poster": "/QTESAsBVZwjtGJNDP7utiGV37z.jpg",
+      "genre_ids": [
+        28,
+        12,
+        16,
+        35,
+        10751
+      ],
+      "vote": 6.635,
+      "score": 1.6635,
+      "because": [
+        "Sonic the Hedgehog 4"
+      ]
+    },
+    {
+      "tmdb_id": 123,
+      "title": "The Lord of the Rings",
+      "year": "1978",
+      "poster": "/9DWamUNW6OV5U4iGvbXmAD1SHCS.jpg",
+      "genre_ids": [
+        12,
+        16,
+        14
+      ],
+      "vote": 6.6,
+      "score": 1.66,
+      "because": [
+        "Wildwood"
+      ]
+    },
+    {
+      "tmdb_id": 284274,
+      "title": "Iron Man & Captain America: Heroes United",
+      "year": "2014",
+      "poster": "/CX7eRlaxFXiW3UGQBdQUoSVZRi.jpg",
+      "genre_ids": [
+        12,
+        16,
+        28,
+        878
+      ],
+      "vote": 6.431,
+      "score": 1.6431,
+      "because": [
+        "Spider-Man: Beyond the Spider-Verse"
+      ]
+    },
+    {
+      "tmdb_id": 19164,
+      "title": "The Land Before Time IV: Journey Through the Mists",
+      "year": "1996",
+      "poster": "/sqBhPAvSwPCZq4Kg79CvxGrU7nj.jpg",
+      "genre_ids": [
+        12,
+        16,
+        35,
+        10751
+      ],
+      "vote": 6.2,
+      "score": 1.62,
+      "because": [
+        "Sonic the Hedgehog 4"
+      ]
+    },
+    {
+      "tmdb_id": 664236,
+      "title": "Extinct",
+      "year": "2021",
+      "poster": "/9cnHvJPXNNxhnxHdDWHIEmxoilF.jpg",
+      "genre_ids": [
+        16,
+        35,
+        10751,
+        12
+      ],
+      "vote": 6.197,
+      "score": 1.6197,
+      "because": [
+        "Sonic the Hedgehog 4"
+      ]
+    },
+    {
+      "tmdb_id": 141528,
+      "title": "Time Travel Mater",
+      "year": "2012",
+      "poster": "/8C8LHHPetmNUGZxMwYwWigAqLo6.jpg",
+      "genre_ids": [
+        16,
+        10751,
+        878,
+        35
+      ],
+      "vote": 6.079,
+      "score": 1.6078999999999999,
+      "because": [
+        "Sonic the Hedgehog 4"
+      ]
+    },
+    {
+      "tmdb_id": 136793,
+      "title": "Dino Time",
+      "year": "2012",
+      "poster": "/pzOkddFfLexWtTozMMvPDUNe0AK.jpg",
+      "genre_ids": [
+        16,
+        12,
+        35,
+        10751
+      ],
+      "vote": 6,
+      "score": 1.6,
+      "because": [
+        "Sonic the Hedgehog 4"
+      ]
     }
   ],
   "general": [
@@ -674,46 +679,10 @@
         28
       ],
       "vote": 7.929,
-      "score": 5.3787,
+      "score": 3.5858,
       "because": [
-        "Dune: Part Two",
         "Spider-Man: Brand New Day",
         "Avengers: Doomsday"
-      ]
-    },
-    {
-      "tmdb_id": 262504,
-      "title": "Allegiant",
-      "year": "2016",
-      "poster": "/faq9JlF8znUGQ5p3En1W61Fi5p0.jpg",
-      "genre_ids": [
-        12,
-        878,
-        28
-      ],
-      "vote": 6.097,
-      "score": 4.8291,
-      "because": [
-        "Dune: Part Two",
-        "Dune: Part Three",
-        "The Hunger Games: Sunrise on the Reaping"
-      ]
-    },
-    {
-      "tmdb_id": 1895,
-      "title": "Star Wars: Episode III - Revenge of the Sith",
-      "year": "2005",
-      "poster": "/xfSAoBEm9MNBjmlNcDYLvLSMlnq.jpg",
-      "genre_ids": [
-        12,
-        28,
-        878
-      ],
-      "vote": 7.5,
-      "score": 3.5,
-      "because": [
-        "Dune: Part Two",
-        "Dune: Part Three"
       ]
     },
     {
@@ -784,23 +753,6 @@
       ]
     },
     {
-      "tmdb_id": 188927,
-      "title": "Star Trek Beyond",
-      "year": "2016",
-      "poster": "/wI5VghYNYLktDRPUa5rrVcVA1h7.jpg",
-      "genre_ids": [
-        28,
-        12,
-        878
-      ],
-      "vote": 6.791,
-      "score": 3.3582,
-      "because": [
-        "Dune: Part Two",
-        "Dune: Part Three"
-      ]
-    },
-    {
       "tmdb_id": 102382,
       "title": "The Amazing Spider-Man 2",
       "year": "2014",
@@ -829,6 +781,23 @@
       ],
       "vote": 6.228,
       "score": 3.2456,
+      "because": [
+        "Dune: Part Three",
+        "The Hunger Games: Sunrise on the Reaping"
+      ]
+    },
+    {
+      "tmdb_id": 262504,
+      "title": "Allegiant",
+      "year": "2016",
+      "poster": "/faq9JlF8znUGQ5p3En1W61Fi5p0.jpg",
+      "genre_ids": [
+        12,
+        878,
+        28
+      ],
+      "vote": 6.097,
+      "score": 3.2194000000000003,
       "because": [
         "Dune: Part Three",
         "The Hunger Games: Sunrise on the Reaping"
@@ -963,21 +932,6 @@
       ]
     },
     {
-      "tmdb_id": 438631,
-      "title": "Dune",
-      "year": "2021",
-      "poster": "/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
-      "genre_ids": [
-        878,
-        12
-      ],
-      "vote": 7.8,
-      "score": 1.78,
-      "because": [
-        "Dune: Part Two"
-      ]
-    },
-    {
       "tmdb_id": 2493,
       "title": "The Princess Bride",
       "year": "1987",
@@ -992,6 +946,54 @@
       "score": 1.7713,
       "because": [
         "Wildwood"
+      ]
+    },
+    {
+      "tmdb_id": 218,
+      "title": "The Terminator",
+      "year": "1984",
+      "poster": "/qvktm0BHcnmDpul4Hz01GIazWPr.jpg",
+      "genre_ids": [
+        28,
+        53,
+        878
+      ],
+      "vote": 7.702,
+      "score": 1.7702,
+      "because": [
+        "Clayface"
+      ]
+    },
+    {
+      "tmdb_id": 100402,
+      "title": "Captain America: The Winter Soldier",
+      "year": "2014",
+      "poster": "/tVFRpFw3xTedgPGqxW0AOI8Qhh0.jpg",
+      "genre_ids": [
+        28,
+        12,
+        878
+      ],
+      "vote": 7.65,
+      "score": 1.7650000000000001,
+      "because": [
+        "Spider-Man: Brand New Day"
+      ]
+    },
+    {
+      "tmdb_id": 283995,
+      "title": "Guardians of the Galaxy Vol. 2",
+      "year": "2017",
+      "poster": "/y4MBh0EjBlMuOzv9axM4qJlmhzz.jpg",
+      "genre_ids": [
+        878,
+        12,
+        28
+      ],
+      "vote": 7.606,
+      "score": 1.7606,
+      "because": [
+        "Spider-Man: Brand New Day"
       ]
     }
   ],
