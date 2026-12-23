@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T08:43:21.569Z",
+  "generated": "2026-12-23T11:27:54.710Z",
   "horror": [
     {
       "tmdb_id": 60159,
@@ -31,6 +31,41 @@
       ],
       "vote": 7.316,
       "score": 3.4632,
+      "because": [
+        "Godzilla Minus Zero",
+        "Godzilla Minus One"
+      ]
+    },
+    {
+      "tmdb_id": 315011,
+      "title": "Shin Godzilla",
+      "year": "2016",
+      "poster": "/jPNShaWZMpVF0iQ7j1dvTuZLD20.jpg",
+      "genre_ids": [
+        28,
+        878,
+        27
+      ],
+      "vote": 7.264,
+      "score": 3.4528,
+      "because": [
+        "Godzilla Minus Zero",
+        "Godzilla Minus One"
+      ]
+    },
+    {
+      "tmdb_id": 39468,
+      "title": "Godzilla vs. Megaguirus",
+      "year": "2000",
+      "poster": "/2KTmuhq1KJOsBBC0yK22sWZ6IX5.jpg",
+      "genre_ids": [
+        28,
+        878,
+        53,
+        27
+      ],
+      "vote": 6.665,
+      "score": 3.333,
       "because": [
         "Godzilla Minus Zero",
         "Godzilla Minus One"
@@ -78,8 +113,8 @@
       "genre_ids": [
         27
       ],
-      "vote": 7.749,
-      "score": 1.7749,
+      "vote": 7.7,
+      "score": 1.77,
       "because": [
         "The Conjuring"
       ]
@@ -128,22 +163,6 @@
       "score": 1.73,
       "because": [
         "The Conjuring"
-      ]
-    },
-    {
-      "tmdb_id": 315011,
-      "title": "Shin Godzilla",
-      "year": "2016",
-      "poster": "/jPNShaWZMpVF0iQ7j1dvTuZLD20.jpg",
-      "genre_ids": [
-        28,
-        878,
-        27
-      ],
-      "vote": 7.264,
-      "score": 1.7264,
-      "because": [
-        "Godzilla Minus One"
       ]
     },
     {
@@ -287,23 +306,6 @@
       ]
     },
     {
-      "tmdb_id": 39468,
-      "title": "Godzilla vs. Megaguirus",
-      "year": "2000",
-      "poster": "/2KTmuhq1KJOsBBC0yK22sWZ6IX5.jpg",
-      "genre_ids": [
-        28,
-        878,
-        53,
-        27
-      ],
-      "vote": 6.665,
-      "score": 1.6665,
-      "because": [
-        "Godzilla Minus One"
-      ]
-    },
-    {
       "tmdb_id": 3160,
       "title": "Frankenstein Conquers the World",
       "year": "1965",
@@ -321,26 +323,6 @@
     }
   ],
   "animation": [
-    {
-      "tmdb_id": 556901,
-      "title": "Teen Titans Go! vs. Teen Titans",
-      "year": "2019",
-      "poster": "/GWJEdzVC9aOBSOMF9NHodYxSsE.jpg",
-      "genre_ids": [
-        28,
-        16,
-        35,
-        10751,
-        14,
-        878
-      ],
-      "vote": 7.486,
-      "score": 3.4972,
-      "because": [
-        "Avengers: Doomsday",
-        "Spider-Man: Beyond the Spider-Verse"
-      ]
-    },
     {
       "tmdb_id": 536115,
       "title": "Godzilla: The Planet Eater",
@@ -421,10 +403,29 @@
         878,
         10770
       ],
-      "vote": 7.53,
-      "score": 1.7530000000000001,
+      "vote": 7.529,
+      "score": 1.7529,
       "because": [
         "Digger"
+      ]
+    },
+    {
+      "tmdb_id": 556901,
+      "title": "Teen Titans Go! vs. Teen Titans",
+      "year": "2019",
+      "poster": "/GWJEdzVC9aOBSOMF9NHodYxSsE.jpg",
+      "genre_ids": [
+        28,
+        16,
+        35,
+        10751,
+        14,
+        878
+      ],
+      "vote": 7.486,
+      "score": 1.7486,
+      "because": [
+        "Spider-Man: Beyond the Spider-Verse"
       ]
     },
     {
@@ -476,6 +477,22 @@
       "score": 1.7268,
       "because": [
         "Spider-Man: Beyond the Spider-Verse"
+      ]
+    },
+    {
+      "tmdb_id": 1155089,
+      "title": "Justice League: Crisis on Infinite Earths Part One",
+      "year": "2024",
+      "poster": "/zR6C66EDklgTPLHRSmmMt5878MR.jpg",
+      "genre_ids": [
+        16,
+        878,
+        28
+      ],
+      "vote": 7.2,
+      "score": 1.72,
+      "because": [
+        "Avengers: Doomsday"
       ]
     },
     {
@@ -648,23 +665,6 @@
       "because": [
         "Sonic the Hedgehog 4"
       ]
-    },
-    {
-      "tmdb_id": 136793,
-      "title": "Dino Time",
-      "year": "2012",
-      "poster": "/pzOkddFfLexWtTozMMvPDUNe0AK.jpg",
-      "genre_ids": [
-        16,
-        12,
-        35,
-        10751
-      ],
-      "vote": 6,
-      "score": 1.6,
-      "because": [
-        "Sonic the Hedgehog 4"
-      ]
     }
   ],
   "general": [
@@ -686,6 +686,23 @@
       ]
     },
     {
+      "tmdb_id": 101299,
+      "title": "The Hunger Games: Catching Fire",
+      "year": "2013",
+      "poster": "/vrQHDXjVmbYzadOXQ0UaObunoy2.jpg",
+      "genre_ids": [
+        12,
+        28,
+        878
+      ],
+      "vote": 7.431,
+      "score": 3.4862,
+      "because": [
+        "Dune: Part Three",
+        "The Hunger Games: Sunrise on the Reaping"
+      ]
+    },
+    {
       "tmdb_id": 453395,
       "title": "Doctor Strange in the Multiverse of Madness",
       "year": "2022",
@@ -697,6 +714,23 @@
       ],
       "vote": 7.212,
       "score": 3.4424,
+      "because": [
+        "Spider-Man: Brand New Day",
+        "Avengers: Doomsday"
+      ]
+    },
+    {
+      "tmdb_id": 10138,
+      "title": "Iron Man 2",
+      "year": "2010",
+      "poster": "/6WBeq4fCfn7AN0o21W9qNcRF2l9.jpg",
+      "genre_ids": [
+        12,
+        28,
+        878
+      ],
+      "vote": 6.857,
+      "score": 3.3757,
       "because": [
         "Spider-Man: Brand New Day",
         "Avengers: Doomsday"
@@ -716,23 +750,6 @@
       "because": [
         "Godzilla Minus Zero",
         "Godzilla Minus One"
-      ]
-    },
-    {
-      "tmdb_id": 10138,
-      "title": "Iron Man 2",
-      "year": "2010",
-      "poster": "/6WBeq4fCfn7AN0o21W9qNcRF2l9.jpg",
-      "genre_ids": [
-        12,
-        28,
-        878
-      ],
-      "vote": 6.857,
-      "score": 3.3714,
-      "because": [
-        "Spider-Man: Brand New Day",
-        "Avengers: Doomsday"
       ]
     },
     {
@@ -800,23 +817,6 @@
       "score": 3.2194000000000003,
       "because": [
         "Dune: Part Three",
-        "The Hunger Games: Sunrise on the Reaping"
-      ]
-    },
-    {
-      "tmdb_id": 141052,
-      "title": "Justice League",
-      "year": "2017",
-      "poster": "/eifGNCSDuxJeS1loAXil5bIGgvC.jpg",
-      "genre_ids": [
-        28,
-        12,
-        878
-      ],
-      "vote": 6.059,
-      "score": 3.2118,
-      "because": [
-        "Avengers: Doomsday",
         "The Hunger Games: Sunrise on the Reaping"
       ]
     },

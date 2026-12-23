@@ -1,6 +1,6 @@
 {
   "home_country": "CH",
-  "generated": "2026-12-23T08:43:36.199Z",
+  "generated": "2026-12-23T11:28:09.001Z",
   "movies": [
     {
       "tmdb_id": 1417668,
@@ -2848,9 +2848,9 @@
         "IN"
       ],
       "release": {
-        "date": "2026-12-23",
-        "type": "Release",
-        "where": "World"
+        "date": "2026-12-24",
+        "type": "Cinema",
+        "where": "CH"
       },
       "trailer": "https://www.youtube.com/watch?v=6AEju7_sZxg",
       "match": 28,

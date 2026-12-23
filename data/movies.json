@@ -1,6 +1,6 @@
 {
   "home_country": "CH",
-  "generated": "2026-12-23T08:43:21.560Z",
+  "generated": "2026-12-23T11:27:54.698Z",
   "movies": [
     {
       "imdb_id": "tt1457767",
@@ -3666,17 +3666,6 @@
           "vote": 7.3
         },
         {
-          "tmdb_id": 18781,
-          "title": "The Haunting in Connecticut",
-          "year": "2009",
-          "poster": "/dTfL0YbTa7S59vZYmWbk6UofHkI.jpg",
-          "genre_ids": [
-            53,
-            27
-          ],
-          "vote": 6.168
-        },
-        {
           "tmdb_id": 345911,
           "title": "Lights Out",
           "year": "2016",
@@ -3686,6 +3675,17 @@
             9648
           ],
           "vote": 6.388
+        },
+        {
+          "tmdb_id": 18781,
+          "title": "The Haunting in Connecticut",
+          "year": "2009",
+          "poster": "/dTfL0YbTa7S59vZYmWbk6UofHkI.jpg",
+          "genre_ids": [
+            53,
+            27
+          ],
+          "vote": 6.168
         },
         {
           "tmdb_id": 77883,
@@ -3727,10 +3727,10 @@
           "genre_ids": [
             27
           ],
-          "vote": 7.749
+          "vote": 7.7
         }
       ],
-      "updated": "2026-12-23T08:43:13.576Z"
+      "updated": "2026-12-23T11:27:46.914Z"
     },
     {
       "imdb_id": "tt0245429",
@@ -6827,7 +6827,7 @@
           "vote": 7.231
         }
       ],
-      "updated": "2026-12-23T08:43:13.995Z"
+      "updated": "2026-12-23T11:27:47.324Z"
     },
     {
       "imdb_id": "tt15239678",
@@ -11421,7 +11421,7 @@
           "vote": 5.923
         }
       ],
-      "updated": "2026-12-23T08:43:14.405Z"
+      "updated": "2026-12-23T11:27:47.730Z"
     },
     {
       "imdb_id": "tt2056785",
@@ -11537,8 +11537,8 @@
       "trailer": "https://www.youtube.com/watch?v=bJQGtSeLPII",
       "ratings": {
         "tmdb": {
-          "value": 8.279,
-          "votes": 562
+          "value": 8.26,
+          "votes": 565
         },
         "imdb": null,
         "metascore": null,
@@ -12398,7 +12398,7 @@
           "vote": 6.6
         }
       ],
-      "updated": "2026-12-23T08:43:14.822Z"
+      "updated": "2026-12-23T11:27:48.143Z"
     },
     {
       "imdb_id": "tt22084616",
@@ -12514,8 +12514,8 @@
       "trailer": "https://www.youtube.com/watch?v=P3uI5sLosKU",
       "ratings": {
         "tmdb": {
-          "value": 8.404,
-          "votes": 7818
+          "value": 8.4,
+          "votes": 7825
         },
         "imdb": null,
         "metascore": null,
@@ -16024,7 +16024,7 @@
           "vote": 8.089
         }
       ],
-      "updated": "2026-12-23T08:43:15.251Z"
+      "updated": "2026-12-23T11:27:48.592Z"
     },
     {
       "imdb_id": "tt45368240",
@@ -17085,7 +17085,7 @@
           "vote": 6
         }
       ],
-      "updated": "2026-12-23T08:43:15.674Z"
+      "updated": "2026-12-23T11:27:49.018Z"
     },
     {
       "imdb_id": "tt21357150",
@@ -17134,8 +17134,8 @@
       ],
       "writers": [
         "Stephen McFeely",
-        "Stan Lee",
         "Jack Kirby",
+        "Stan Lee",
         "Michael Waldron"
       ],
       "cast": [
@@ -17793,21 +17793,6 @@
           "vote": 8.246
         },
         {
-          "tmdb_id": 556901,
-          "title": "Teen Titans Go! vs. Teen Titans",
-          "year": "2019",
-          "poster": "/GWJEdzVC9aOBSOMF9NHodYxSsE.jpg",
-          "genre_ids": [
-            28,
-            16,
-            35,
-            10751,
-            14,
-            878
-          ],
-          "vote": 7.486
-        },
-        {
           "tmdb_id": 320288,
           "title": "Dark Phoenix",
           "year": "2019",
@@ -17820,16 +17805,16 @@
           "vote": 5.956
         },
         {
-          "tmdb_id": 141052,
-          "title": "Justice League",
-          "year": "2017",
-          "poster": "/eifGNCSDuxJeS1loAXil5bIGgvC.jpg",
+          "tmdb_id": 1155089,
+          "title": "Justice League: Crisis on Infinite Earths Part One",
+          "year": "2024",
+          "poster": "/zR6C66EDklgTPLHRSmmMt5878MR.jpg",
           "genre_ids": [
-            28,
-            12,
-            878
+            16,
+            878,
+            28
           ],
-          "vote": 6.059
+          "vote": 7.2
         },
         {
           "tmdb_id": 1452,
@@ -17925,10 +17910,22 @@
             28,
             878
           ],
-          "vote": 6.857
+          "vote": 6.9
+        },
+        {
+          "tmdb_id": 49521,
+          "title": "Man of Steel",
+          "year": "2013",
+          "poster": "/8GFtkImmK0K1VaUChR0n9O61CFU.jpg",
+          "genre_ids": [
+            28,
+            12,
+            878
+          ],
+          "vote": 6.666
         }
       ],
-      "updated": "2026-12-23T08:43:16.080Z"
+      "updated": "2026-12-23T11:27:49.418Z"
     },
     {
       "imdb_id": "tt31378509",
@@ -18040,8 +18037,8 @@
       "trailer": "https://www.youtube.com/watch?v=uJqaGLmZpGo",
       "ratings": {
         "tmdb": {
-          "value": 7.452,
-          "votes": 608
+          "value": 7.448,
+          "votes": 621
         },
         "imdb": null,
         "metascore": null,
@@ -18736,18 +18733,6 @@
           "vote": 7.322
         },
         {
-          "tmdb_id": 154,
-          "title": "Star Trek II: The Wrath of Khan",
-          "year": "1982",
-          "poster": "/uPyLsKl8Z0LOoxeaFXsY5MxhR5s.jpg",
-          "genre_ids": [
-            28,
-            12,
-            878
-          ],
-          "vote": 7.5
-        },
-        {
           "tmdb_id": 339964,
           "title": "Valerian and the City of a Thousand Planets",
           "year": "2017",
@@ -18760,6 +18745,18 @@
           "vote": 6.652
         },
         {
+          "tmdb_id": 848326,
+          "title": "Rebel Moon - Part One: A Child of Fire",
+          "year": "2023",
+          "poster": "/ui4DrH1cKk2vkHshcUcGt2lKxCm.jpg",
+          "genre_ids": [
+            878,
+            28,
+            12
+          ],
+          "vote": 6.201
+        },
+        {
           "tmdb_id": 262504,
           "title": "Allegiant",
           "year": "2016",
@@ -18770,18 +18767,6 @@
             28
           ],
           "vote": 6.097
-        },
-        {
-          "tmdb_id": 80274,
-          "title": "Ender's Game",
-          "year": "2013",
-          "poster": "/pVcRI5YKnkkgaAD876jBeKb189d.jpg",
-          "genre_ids": [
-            878,
-            28,
-            12
-          ],
-          "vote": 6.595
         },
         {
           "tmdb_id": 1895,
@@ -18806,9 +18791,21 @@
             53
           ],
           "vote": 6.019
+        },
+        {
+          "tmdb_id": 101299,
+          "title": "The Hunger Games: Catching Fire",
+          "year": "2013",
+          "poster": "/vrQHDXjVmbYzadOXQ0UaObunoy2.jpg",
+          "genre_ids": [
+            12,
+            28,
+            878
+          ],
+          "vote": 7.431
         }
       ],
-      "updated": "2026-12-23T08:43:16.499Z"
+      "updated": "2026-12-23T11:27:49.812Z"
     },
     {
       "imdb_id": "tt16360004",
@@ -19272,7 +19269,7 @@
           "vote": 6.5
         }
       ],
-      "updated": "2026-12-23T08:43:16.914Z"
+      "updated": "2026-12-23T11:27:50.211Z"
     },
     {
       "imdb_id": "tt18270542",
@@ -19389,8 +19386,8 @@
       "trailer": "https://www.youtube.com/watch?v=oAmCTknTA6I",
       "ratings": {
         "tmdb": {
-          "value": 7.86,
-          "votes": 258
+          "value": 7.882,
+          "votes": 267
         },
         "imdb": null,
         "metascore": null,
@@ -21473,7 +21470,7 @@
           "vote": 6.142
         }
       ],
-      "updated": "2026-12-23T08:43:17.328Z"
+      "updated": "2026-12-23T11:27:50.613Z"
     },
     {
       "imdb_id": "tt16744566",
@@ -21905,7 +21902,7 @@
           "vote": 7.1
         }
       ],
-      "updated": "2026-12-23T08:43:17.740Z"
+      "updated": "2026-12-23T11:27:51.002Z"
     },
     {
       "imdb_id": "tt31450459",
@@ -22807,7 +22804,7 @@
             878,
             10770
           ],
-          "vote": 7.53
+          "vote": 7.529
         },
         {
           "tmdb_id": 13820,
@@ -22892,15 +22889,16 @@
           "vote": 6.548
         },
         {
-          "tmdb_id": 26639,
-          "title": "Britannia Hospital",
-          "year": "1982",
-          "poster": "/jbqfoco8nzpaPEHSxQIBTgGpAed.jpg",
+          "tmdb_id": 424781,
+          "title": "Sorry to Bother You",
+          "year": "2018",
+          "poster": "/peTl1V04E9ppvhgvNmSX0r2ALqO.jpg",
           "genre_ids": [
-            35,
-            878
+            14,
+            878,
+            35
           ],
-          "vote": 6.217
+          "vote": 6.79
         },
         {
           "tmdb_id": 28973,
@@ -22914,7 +22912,7 @@
           "vote": 6.7
         }
       ],
-      "updated": "2026-12-23T08:43:18.152Z"
+      "updated": "2026-12-23T11:27:51.401Z"
     },
     {
       "imdb_id": "tt32820897",
@@ -26291,6 +26289,18 @@
           "vote": 7.513
         },
         {
+          "tmdb_id": 802401,
+          "title": "Demon Slayer: Kimetsu no Yaiba Mt. Natagumo Arc",
+          "year": "2021",
+          "poster": "/wq1UG5lPCKpOJgmgpKJszKvoMUe.jpg",
+          "genre_ids": [
+            16,
+            28,
+            14
+          ],
+          "vote": 7.739
+        },
+        {
           "tmdb_id": 44587,
           "title": "X",
           "year": "1996",
@@ -26302,6 +26312,18 @@
             27
           ],
           "vote": 6.2
+        },
+        {
+          "tmdb_id": 811948,
+          "title": "Demon Slayer: Kimetsu no Yaiba - The Hashira Meeting Arc",
+          "year": "2021",
+          "poster": "/j1FpReEQXp8JsgNQZcfGvzeXNoI.jpg",
+          "genre_ids": [
+            16,
+            28,
+            14
+          ],
+          "vote": 7
         },
         {
           "tmdb_id": 118412,
@@ -26316,35 +26338,9 @@
             14
           ],
           "vote": 7.327
-        },
-        {
-          "tmdb_id": 113082,
-          "title": "Berserk: The Golden Age Arc I - The Egg of the King",
-          "year": "2012",
-          "poster": "/bIOHfyVo1mU2dGrn4hZHELsRe41.jpg",
-          "genre_ids": [
-            16,
-            28,
-            12,
-            14,
-            18
-          ],
-          "vote": 7.262
-        },
-        {
-          "tmdb_id": 802401,
-          "title": "Demon Slayer: Kimetsu no Yaiba Mt. Natagumo Arc",
-          "year": "2021",
-          "poster": "/wq1UG5lPCKpOJgmgpKJszKvoMUe.jpg",
-          "genre_ids": [
-            16,
-            28,
-            14
-          ],
-          "vote": 7.739
         }
       ],
-      "updated": "2026-12-23T08:43:18.577Z"
+      "updated": "2026-12-23T11:27:51.802Z"
     },
     {
       "imdb_id": "tt34384661",
@@ -26456,7 +26452,7 @@
       "trailer": "https://www.youtube.com/watch?v=XbWoyfA44qA",
       "ratings": {
         "tmdb": {
-          "value": 7.651,
+          "value": 7.7,
           "votes": 377
         },
         "imdb": null,
@@ -27101,6 +27097,19 @@
           "vote": 7.635
         },
         {
+          "tmdb_id": 39468,
+          "title": "Godzilla vs. Megaguirus",
+          "year": "2000",
+          "poster": "/2KTmuhq1KJOsBBC0yK22sWZ6IX5.jpg",
+          "genre_ids": [
+            28,
+            878,
+            53,
+            27
+          ],
+          "vote": 6.665
+        },
+        {
           "tmdb_id": 3107,
           "title": "Destroy All Monsters",
           "year": "1968",
@@ -27110,6 +27119,18 @@
             28
           ],
           "vote": 6.858
+        },
+        {
+          "tmdb_id": 315011,
+          "title": "Shin Godzilla",
+          "year": "2016",
+          "poster": "/jPNShaWZMpVF0iQ7j1dvTuZLD20.jpg",
+          "genre_ids": [
+            28,
+            878,
+            27
+          ],
+          "vote": 7.264
         },
         {
           "tmdb_id": 18289,
@@ -27158,19 +27179,7 @@
             12,
             878
           ],
-          "vote": 7.014
-        },
-        {
-          "tmdb_id": 12636,
-          "title": "Godzilla Against MechaGodzilla",
-          "year": "2002",
-          "poster": "/Kg6J3qyf80cwnKkv1YorSjkNaK.jpg",
-          "genre_ids": [
-            28,
-            878,
-            53
-          ],
-          "vote": 7.449
+          "vote": 7
         },
         {
           "tmdb_id": 340382,
@@ -27183,6 +27192,18 @@
             28
           ],
           "vote": 6.363
+        },
+        {
+          "tmdb_id": 19336,
+          "title": "Godzilla vs. Gigan",
+          "year": "1972",
+          "poster": "/pNQro37cFrg4Lfz5DUbRFZlMG3y.jpg",
+          "genre_ids": [
+            28,
+            12,
+            878
+          ],
+          "vote": 6.4
         },
         {
           "tmdb_id": 60159,
@@ -27198,41 +27219,19 @@
           "vote": 7.424
         },
         {
-          "tmdb_id": 268896,
-          "title": "Pacific Rim: Uprising",
-          "year": "2018",
-          "poster": "/nFWhttU8PM50t25NPdy7PE7rv3G.jpg",
+          "tmdb_id": 3146,
+          "title": "The War of the Gargantuas",
+          "year": "1966",
+          "poster": "/q8EH0y601mhYJmchoTRoo92Q0FS.jpg",
           "genre_ids": [
             28,
-            14,
-            878
-          ],
-          "vote": 6.101
-        },
-        {
-          "tmdb_id": 373571,
-          "title": "Godzilla: King of the Monsters",
-          "year": "2019",
-          "poster": "/mzOHg7Q5q9yUmY0b9Esu8Qe6Nnm.jpg",
-          "genre_ids": [
-            878,
-            28
-          ],
-          "vote": 6.677
-        },
-        {
-          "tmdb_id": 19742,
-          "title": "Rodan",
-          "year": "1956",
-          "poster": "/mSrpaNrAIH2u0tiYvjca8yakj28.jpg",
-          "genre_ids": [
             27,
             878
           ],
-          "vote": 6.5
+          "vote": 6.3
         }
       ],
-      "updated": "2026-12-23T08:43:19.006Z"
+      "updated": "2026-12-23T11:27:52.203Z"
     },
     {
       "imdb_id": "tt35538033",
@@ -27348,8 +27347,8 @@
       "trailer": "https://www.youtube.com/watch?v=mNd1gb19A-c",
       "ratings": {
         "tmdb": {
-          "value": 7.5,
-          "votes": 3071
+          "value": 7.504,
+          "votes": 3078
         },
         "imdb": null,
         "metascore": null,
@@ -29962,18 +29961,6 @@
       },
       "recommendations": [
         {
-          "tmdb_id": 1141182,
-          "title": "Die Alone",
-          "year": "2024",
-          "poster": "/dQdIj2OYELhLzECWONY932wGRxA.jpg",
-          "genre_ids": [
-            27,
-            53,
-            878
-          ],
-          "vote": 6.433
-        },
-        {
           "tmdb_id": 170,
           "title": "28 Days Later",
           "year": "2002",
@@ -30021,6 +30008,18 @@
             53
           ],
           "vote": 6.875
+        },
+        {
+          "tmdb_id": 1141182,
+          "title": "Die Alone",
+          "year": "2024",
+          "poster": "/dQdIj2OYELhLzECWONY932wGRxA.jpg",
+          "genre_ids": [
+            27,
+            53,
+            878
+          ],
+          "vote": 6.4
         },
         {
           "tmdb_id": 338676,
@@ -30107,7 +30106,7 @@
           "vote": 5.94
         }
       ],
-      "updated": "2026-12-23T08:43:19.417Z"
+      "updated": "2026-12-23T11:27:52.599Z"
     },
     {
       "imdb_id": "tt34890576",
@@ -30221,8 +30220,8 @@
       "trailer": "https://www.youtube.com/watch?v=f7jlCqdtwdM",
       "ratings": {
         "tmdb": {
-          "value": 7.731,
-          "votes": 1249
+          "value": 7.735,
+          "votes": 1251
         },
         "imdb": null,
         "metascore": null,
@@ -32769,7 +32768,7 @@
           "vote": 6.013
         }
       ],
-      "updated": "2026-12-23T08:43:19.830Z"
+      "updated": "2026-12-23T11:27:53.011Z"
     },
     {
       "imdb_id": "tt32558705",
@@ -33555,7 +33554,7 @@
           "vote": 6.228
         }
       ],
-      "updated": "2026-12-23T08:43:20.234Z"
+      "updated": "2026-12-23T11:27:53.408Z"
     },
     {
       "imdb_id": "tt23289160",
@@ -37662,7 +37661,7 @@
           "vote": 6.363
         }
       ],
-      "updated": "2026-12-23T08:43:20.648Z"
+      "updated": "2026-12-23T11:27:53.799Z"
     },
     {
       "imdb_id": "tt50591156",
@@ -37949,7 +37948,7 @@
           "media": "tv"
         }
       ],
-      "updated": "2026-12-23T08:43:20.976Z"
+      "updated": "2026-12-23T11:27:54.121Z"
     },
     {
       "imdb_id": "tt43613803",
@@ -39458,7 +39457,7 @@
           "media": "tv"
         }
       ],
-      "updated": "2026-12-23T08:43:21.311Z"
+      "updated": "2026-12-23T11:27:54.448Z"
     }
   ]
 }
