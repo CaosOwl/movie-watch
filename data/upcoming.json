@@ -1,6 +1,6 @@
 {
   "home_country": "CH",
-  "generated": "2026-12-22T11:33:47.568Z",
+  "generated": "2026-12-23T08:42:41.004Z",
   "movies": [
     {
       "tmdb_id": 1417668,
@@ -350,7 +350,6 @@
       ],
       "writers": [
         "Thurop Van Orman",
-        "Vadim Bazhanov",
         "Jon Vitti"
       ],
       "cast": [
@@ -546,7 +545,7 @@
         {
           "name": "Alycia Debnam-Carey",
           "character": "",
-          "photo": "/upeSfJVt6IW0H8RzJ39iVHDh09d.jpg"
+          "photo": "/Awcn5iv2Rwke3tXXFV67wIsFgXG.jpg"
         },
         {
           "name": "Ryan Panizza",
@@ -576,7 +575,7 @@
       "original_title": "Not Alone",
       "tagline": "Some connections are out of this world.",
       "overview": "While preparing for a revolutionary space launch, Joe, an introverted rocket mechanic, and Fran, a brilliant astro-botanist, spark an unexpected romance—only for three runaway aliens to crash-land in Joe’s home, looking for a ride back to the stars.",
-      "poster": "/9HqA8Hxwd7KNs6ttYqRbXtYHLpv.jpg",
+      "poster": "/rcTPOhSlqNd30fdVJPjfc6X6nx1.jpg",
       "backdrop": "/pu9qQUWDfWdp50Cy6sz9Apd9K7P.jpg",
       "runtime": null,
       "genres": [
@@ -737,6 +736,168 @@
       ]
     },
     {
+      "tmdb_id": 1260649,
+      "imdb_id": "tt26735127",
+      "title": "Jumanji: Open World",
+      "original_title": "Jumanji: Open World",
+      "tagline": "Two worlds collide. One final game.",
+      "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+      "poster": "/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
+      "backdrop": "/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
+      "runtime": 121,
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Action"
+      ],
+      "category": "general",
+      "directors": [
+        "Jake Kasdan"
+      ],
+      "writers": [
+        "Chris Van Allsburg",
+        "Jeff Pinkner",
+        "Scott Rosenberg"
+      ],
+      "cast": [
+        {
+          "name": "Dwayne Johnson",
+          "character": "Dr. Smolder Bravestone",
+          "photo": "/5QApZVV8FUFlVxQpIK3Ew6cqotq.jpg"
+        },
+        {
+          "name": "Kevin Hart",
+          "character": "Franklin 'Mouse' Finbar",
+          "photo": "/byiNydUlM6oP8diA7WMvYbNM7a1.jpg"
+        },
+        {
+          "name": "Jack Black",
+          "character": "Professor Sheldon 'Shelly' Oberon",
+          "photo": "/rtCx0fiYxJVhzXXdwZE2XRTfIKE.jpg"
+        },
+        {
+          "name": "Karen Gillan",
+          "character": "Ruby Roundhouse",
+          "photo": "/qYx8CflXVq48nGKX1IJsDrAj0sT.jpg"
+        },
+        {
+          "name": "Alex Wolff",
+          "character": "Spencer Gilpin",
+          "photo": "/7PMu5zFOEH7PqFDzrKThgKD4Ndf.jpg"
+        },
+        {
+          "name": "Morgan Turner",
+          "character": "Martha Kaply",
+          "photo": "/oIpJr6lOOwixCGfpcTT42n7VKsO.jpg"
+        },
+        {
+          "name": "Madison Iseman",
+          "character": "Bethany",
+          "photo": "/AfFSYlXXbcXnRj6k8Mheffw7HiF.jpg"
+        },
+        {
+          "name": "Ser'Darius Blain",
+          "character": "Anthony 'Fridge' Johnson",
+          "photo": "/4INvD4RYdjGCznboNgdyfWA6dpG.jpg"
+        }
+      ],
+      "countries": [
+        "US"
+      ],
+      "release": {
+        "date": "2026-12-23",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": "https://www.youtube.com/watch?v=SLiWA0DIMQw",
+      "match": 55,
+      "reasons": [
+        "You like Action & Adventure",
+        "Themes: based on novel or book, sequel, snow"
+      ]
+    },
+    {
+      "tmdb_id": 1177369,
+      "imdb_id": "tt29873948",
+      "title": "The Legend of Zelda",
+      "original_title": "The Legend of Zelda",
+      "tagline": "Wisdom. Power. Courage.",
+      "overview": "A live-action adaptation of Nintendo's Legend of Zelda video game series.",
+      "poster": "/9qA9JEwEKbnkLuy03uPiRUpdHZ.jpg",
+      "backdrop": "/gzbrMVQqpDjkAbuea8tTVpoBMjH.jpg",
+      "runtime": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "category": "general",
+      "directors": [
+        "Wes Ball"
+      ],
+      "writers": [
+        "T.S. Nowlin"
+      ],
+      "cast": [
+        {
+          "name": "Benjamin Evan Ainsworth",
+          "character": "Link",
+          "photo": "/y3AxpGZ2RkBIZmguo3DUH9jh64i.jpg"
+        },
+        {
+          "name": "Bo Bragason",
+          "character": "Princess Zelda",
+          "photo": "/vJzgeYUitRuSigGVs4adJuoYaV2.jpg"
+        },
+        {
+          "name": "Uli Latukefu",
+          "character": "Ganondorf",
+          "photo": "/m0wqEqbNrWkZ5vh6EZKliu86wgY.jpg"
+        },
+        {
+          "name": "Dichen Lachman",
+          "character": "Impa",
+          "photo": "/ySRHqthzU1gcEhV5rt7awZCzcwd.jpg"
+        },
+        {
+          "name": "Simon Helberg",
+          "character": "Beedle",
+          "photo": "/zGrQSfQEw0vO6otWdSXiBHfwv7S.jpg"
+        },
+        {
+          "name": "Sam Neill",
+          "character": "King Rhoam",
+          "photo": "/iIfuxalf37xUayuGyK0zG7z6WEZ.jpg"
+        },
+        {
+          "name": "Yvonne Strahovski",
+          "character": "",
+          "photo": "/giUmbTd2Kw5BSWHHSFLgVjJqIGl.jpg"
+        },
+        {
+          "name": "Lydia Peckham",
+          "character": "Zora",
+          "photo": "/tcBJklZSsP2JuQIYataJHW3pJXE.jpg"
+        }
+      ],
+      "countries": [
+        "JP",
+        "US"
+      ],
+      "release": {
+        "date": "2027-04-28",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": "https://www.youtube.com/watch?v=yW3DHx51x-o",
+      "match": 55,
+      "reasons": [
+        "You like Action & Adventure",
+        "Themes: hero, magic, villain"
+      ]
+    },
+    {
       "tmdb_id": 1306322,
       "imdb_id": "tt32659463",
       "title": "Spaceballs: The New One",
@@ -815,87 +976,6 @@
       "reasons": [
         "You like Science Fiction & Adventure",
         "Themes: satire, sequel"
-      ]
-    },
-    {
-      "tmdb_id": 1177369,
-      "imdb_id": "tt29873948",
-      "title": "The Legend of Zelda",
-      "original_title": "The Legend of Zelda",
-      "tagline": "",
-      "overview": "A live-action adaptation of Nintendo's Legend of Zelda video game series.",
-      "poster": "/4XuaHHQ5eR9czPZPHcaaUjekx5w.jpg",
-      "backdrop": "/7iHZruybsGB7g9vrm9eeypzmpV1.jpg",
-      "runtime": null,
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy"
-      ],
-      "category": "general",
-      "directors": [
-        "Wes Ball"
-      ],
-      "writers": [
-        "T.S. Nowlin",
-        "Derek Connolly"
-      ],
-      "cast": [
-        {
-          "name": "Benjamin Evan Ainsworth",
-          "character": "Link",
-          "photo": "/y3AxpGZ2RkBIZmguo3DUH9jh64i.jpg"
-        },
-        {
-          "name": "Bo Bragason",
-          "character": "Princess Zelda",
-          "photo": "/rokw2EUwUfQWuDbVGwIeQZBIQQc.jpg"
-        },
-        {
-          "name": "Uli Latukefu",
-          "character": "Ganondorf",
-          "photo": "/m0wqEqbNrWkZ5vh6EZKliu86wgY.jpg"
-        },
-        {
-          "name": "Dichen Lachman",
-          "character": "Impa",
-          "photo": "/ySRHqthzU1gcEhV5rt7awZCzcwd.jpg"
-        },
-        {
-          "name": "Sam Neill",
-          "character": "",
-          "photo": "/iIfuxalf37xUayuGyK0zG7z6WEZ.jpg"
-        },
-        {
-          "name": "Yvonne Strahovski",
-          "character": "",
-          "photo": "/giUmbTd2Kw5BSWHHSFLgVjJqIGl.jpg"
-        },
-        {
-          "name": "Lydia Peckham",
-          "character": "",
-          "photo": "/tcBJklZSsP2JuQIYataJHW3pJXE.jpg"
-        },
-        {
-          "name": "Samara Weaving",
-          "character": "",
-          "photo": "/ngVKl0sxrut5PPMAIDsfXrVjA1R.jpg"
-        }
-      ],
-      "countries": [
-        "JP",
-        "US"
-      ],
-      "release": {
-        "date": "2027-04-28",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": null,
-      "match": 51,
-      "reasons": [
-        "You like Action & Adventure",
-        "Themes: hero, magic, villain"
       ]
     },
     {
@@ -1119,87 +1199,6 @@
       "reasons": [
         "You like Action & Adventure",
         "Themes: sequel, battle"
-      ]
-    },
-    {
-      "tmdb_id": 1260649,
-      "imdb_id": "tt26735127",
-      "title": "Jumanji: Open World",
-      "original_title": "Jumanji: Open World",
-      "tagline": "Two worlds collide. One final game.",
-      "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
-      "poster": "/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
-      "backdrop": "/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
-      "runtime": 121,
-      "genres": [
-        "Adventure",
-        "Comedy",
-        "Fantasy"
-      ],
-      "category": "general",
-      "directors": [
-        "Jake Kasdan"
-      ],
-      "writers": [
-        "Chris Van Allsburg",
-        "Jeff Pinkner",
-        "Scott Rosenberg"
-      ],
-      "cast": [
-        {
-          "name": "Dwayne Johnson",
-          "character": "Dr. Smolder Bravestone",
-          "photo": "/5QApZVV8FUFlVxQpIK3Ew6cqotq.jpg"
-        },
-        {
-          "name": "Kevin Hart",
-          "character": "Franklin 'Mouse' Finbar",
-          "photo": "/byiNydUlM6oP8diA7WMvYbNM7a1.jpg"
-        },
-        {
-          "name": "Jack Black",
-          "character": "Professor Sheldon 'Shelly' Oberon",
-          "photo": "/rtCx0fiYxJVhzXXdwZE2XRTfIKE.jpg"
-        },
-        {
-          "name": "Karen Gillan",
-          "character": "Ruby Roundhouse",
-          "photo": "/qYx8CflXVq48nGKX1IJsDrAj0sT.jpg"
-        },
-        {
-          "name": "Alex Wolff",
-          "character": "Spencer Gilpin",
-          "photo": "/7PMu5zFOEH7PqFDzrKThgKD4Ndf.jpg"
-        },
-        {
-          "name": "Morgan Turner",
-          "character": "Martha Kaply",
-          "photo": "/oIpJr6lOOwixCGfpcTT42n7VKsO.jpg"
-        },
-        {
-          "name": "Madison Iseman",
-          "character": "Bethany",
-          "photo": "/AfFSYlXXbcXnRj6k8Mheffw7HiF.jpg"
-        },
-        {
-          "name": "Ser'Darius Blain",
-          "character": "Anthony 'Fridge' Johnson",
-          "photo": "/4INvD4RYdjGCznboNgdyfWA6dpG.jpg"
-        }
-      ],
-      "countries": [
-        "US"
-      ],
-      "release": {
-        "date": "2026-12-23",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": "https://www.youtube.com/watch?v=SLiWA0DIMQw",
-      "match": 45,
-      "reasons": [
-        "You like Adventure & Fantasy",
-        "Themes: based on novel or book, sequel, snow"
       ]
     },
     {
@@ -1448,7 +1447,7 @@
       "original_title": "Werwulf",
       "tagline": "Every nightmare has a beginning.",
       "overview": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
-      "poster": "/5hHGs8alszO7jNBnYed0jpqNZaL.jpg",
+      "poster": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
       "backdrop": "/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
       "runtime": 121,
       "genres": [
@@ -1894,6 +1893,86 @@
       ]
     },
     {
+      "tmdb_id": 1540936,
+      "imdb_id": "tt38120758",
+      "title": "Anything but Ghosts",
+      "original_title": "Anything but Ghosts",
+      "tagline": "Not exactly as advertised.",
+      "overview": "When a group of fame-seeking wannabe \"ghosthunters\" find themselves in over their heads, things spiral wildly and terrifyingly out of control.",
+      "poster": "/ill90rr3SaA27xZBwHvFLeLMzSa.jpg",
+      "backdrop": "/6fgiG1e8zu7FHG7Wckp8I8syDtC.jpg",
+      "runtime": null,
+      "genres": [
+        "Horror",
+        "Comedy"
+      ],
+      "category": "horror",
+      "directors": [
+        "Curry Barker"
+      ],
+      "writers": [
+        "Curry Barker",
+        "Cooper Tomlinson"
+      ],
+      "cast": [
+        {
+          "name": "Cooper Tomlinson",
+          "character": "Eddy",
+          "photo": "/vBMQbYT1DyWPCUp11dIiqZR9zhd.jpg"
+        },
+        {
+          "name": "Curry Barker",
+          "character": "Mouse",
+          "photo": "/A16CxGKlkQYryoxGpxzKj4Wxk83.jpg"
+        },
+        {
+          "name": "Chris Reinacher",
+          "character": "",
+          "photo": "/u0Rr9rEI8thUp9GE5OYZH7toagf.jpg"
+        },
+        {
+          "name": "Aaron Paul",
+          "character": "",
+          "photo": "/8Ac9uuoYwZoYVAIJfRLzzLsGGJn.jpg"
+        },
+        {
+          "name": "Bryce Dallas Howard",
+          "character": "",
+          "photo": "/6yhDkPXythZavS6Wk57XQ2sg5AW.jpg"
+        },
+        {
+          "name": "Violet McGraw",
+          "character": "",
+          "photo": "/dvErrHU0FVNP5GFkxJxZbNayC1x.jpg"
+        },
+        {
+          "name": "Matthew Lillard",
+          "character": "",
+          "photo": "/mIEKAfe0iC41RDXibbTy48LtNOi.jpg"
+        },
+        {
+          "name": "David Harbour",
+          "character": "",
+          "photo": "/qMFtMWlYVtFVyBoBhX5IoA5sN5a.jpg"
+        }
+      ],
+      "countries": [
+        "US",
+        "AE"
+      ],
+      "release": {
+        "date": "2027-05-05",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": null,
+      "match": 35,
+      "reasons": [
+        "You like Horror & Comedy",
+        "Themes: supernatural, manipulation, fraud"
+      ]
+    },
+    {
       "tmdb_id": 1520592,
       "imdb_id": "tt33085567",
       "title": "River",
@@ -2141,86 +2220,6 @@
       ]
     },
     {
-      "tmdb_id": 1540936,
-      "imdb_id": "tt38120758",
-      "title": "Anything but Ghosts",
-      "original_title": "Anything but Ghosts",
-      "tagline": "",
-      "overview": "When a group of fame-seeking wannabe \"ghosthunters\" find themselves in over their heads, things spiral wildly and terrifyingly out of control.",
-      "poster": "/xOIlWYYR3lOJWuMTjAU5U1MDlpS.jpg",
-      "backdrop": "/6fgiG1e8zu7FHG7Wckp8I8syDtC.jpg",
-      "runtime": null,
-      "genres": [
-        "Horror",
-        "Comedy"
-      ],
-      "category": "horror",
-      "directors": [
-        "Curry Barker"
-      ],
-      "writers": [
-        "Curry Barker",
-        "Cooper Tomlinson"
-      ],
-      "cast": [
-        {
-          "name": "Curry Barker",
-          "character": "Mouse",
-          "photo": "/A16CxGKlkQYryoxGpxzKj4Wxk83.jpg"
-        },
-        {
-          "name": "Cooper Tomlinson",
-          "character": "Eddy",
-          "photo": "/vBMQbYT1DyWPCUp11dIiqZR9zhd.jpg"
-        },
-        {
-          "name": "Aaron Paul",
-          "character": "",
-          "photo": "/8Ac9uuoYwZoYVAIJfRLzzLsGGJn.jpg"
-        },
-        {
-          "name": "Bryce Dallas Howard",
-          "character": "",
-          "photo": "/6yhDkPXythZavS6Wk57XQ2sg5AW.jpg"
-        },
-        {
-          "name": "Violet McGraw",
-          "character": "",
-          "photo": "/dvErrHU0FVNP5GFkxJxZbNayC1x.jpg"
-        },
-        {
-          "name": "Matthew Lillard",
-          "character": "",
-          "photo": "/mIEKAfe0iC41RDXibbTy48LtNOi.jpg"
-        },
-        {
-          "name": "David Harbour",
-          "character": "",
-          "photo": "/qMFtMWlYVtFVyBoBhX5IoA5sN5a.jpg"
-        },
-        {
-          "name": "Chris Reinacher",
-          "character": "",
-          "photo": "/u0Rr9rEI8thUp9GE5OYZH7toagf.jpg"
-        }
-      ],
-      "countries": [
-        "US",
-        "AE"
-      ],
-      "release": {
-        "date": "2027-05-05",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": null,
-      "match": 34,
-      "reasons": [
-        "You like Horror & Comedy",
-        "Themes: supernatural, manipulation, fraud"
-      ]
-    },
-    {
       "tmdb_id": 1480503,
       "imdb_id": "tt31339071",
       "title": "CoComelon: The Movie",
@@ -2297,7 +2296,7 @@
         "where": "World"
       },
       "trailer": "https://www.youtube.com/watch?v=JciwN7x6mB8",
-      "match": 33,
+      "match": 34,
       "reasons": [
         "You like Adventure & Animation",
         "Themes: magic"
@@ -2312,7 +2311,7 @@
       "overview": "Scare-actor \"Metal Mike\" Graves wakes up in a haunted attraction surrounded by the dead bodies of his co-workers with no memory of how they got there. As a state-wide manhunt closes in, he races to uncover the truth — even if the trail leads straight back to himself.",
       "poster": "/tddu1x7RGU4GVWCsnGIeo7UHYL.jpg",
       "backdrop": "/lE9pX6hPaiwsKgomIHn4gFU150o.jpg",
-      "runtime": null,
+      "runtime": 130,
       "genres": [
         "Action",
         "Crime",
@@ -2485,7 +2484,7 @@
         {
           "name": "Andrew Garfield",
           "character": "Sam Altman",
-          "photo": "/5ydZ6TluPtxlz5G8nlWMB7SGmow.jpg"
+          "photo": "/beO5YvbTjrr5yy8hW26KVDMSr35.jpg"
         },
         {
           "name": "Yura Borisov",
@@ -2626,7 +2625,7 @@
       "imdb_id": "tt38066158",
       "title": "The Young People",
       "original_title": "The Young People",
-      "tagline": "",
+      "tagline": "The kids are not alright.",
       "overview": "Two school friends drift apart as one starts exhibiting disturbing behavior, turning their relationship sinister.",
       "poster": "/gIUUujid6FA2knncgdLqftBTvCW.jpg",
       "backdrop": "/7XaStL45HQ53oScREwqJT5jvadL.jpg",
@@ -2789,7 +2788,7 @@
       "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
       "poster": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
       "backdrop": "/tInyP783MTHruydmJMSo7mfag1U.jpg",
-      "runtime": 197,
+      "runtime": 198,
       "genres": [
         "Action",
         "Thriller"
@@ -2849,11 +2848,11 @@
         "IN"
       ],
       "release": {
-        "date": "2026-12-24",
+        "date": "2026-12-23",
         "type": "Release",
         "where": "World"
       },
-      "trailer": null,
+      "trailer": "https://www.youtube.com/watch?v=6AEju7_sZxg",
       "match": 28,
       "reasons": [
         "You like Action & Thriller"
@@ -3099,9 +3098,9 @@
           "photo": "/tDASDMyIZQFooUQimqrVCd4rN5I.jpg"
         },
         {
-          "name": "Agung Bagus",
-          "character": "Guard",
-          "photo": "/iVD3sXOTrpvH8EbajI3gPTtEAJt.jpg"
+          "name": "Yasuhiro Nakatsuka",
+          "character": "Preceptor",
+          "photo": null
         }
       ],
       "countries": [

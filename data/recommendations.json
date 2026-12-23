@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T11:33:31.760Z",
+  "generated": "2026-12-23T08:42:29.276Z",
   "horror": [
     {
       "tmdb_id": 60159,
@@ -108,8 +108,8 @@
         27,
         53
       ],
-      "vote": 7.493,
-      "score": 1.7493,
+      "vote": 7.494,
+      "score": 1.7494,
       "because": [
         "The Conjuring"
       ]
@@ -124,10 +124,26 @@
         9648,
         53
       ],
-      "vote": 7.314,
-      "score": 1.7314,
+      "vote": 7.3,
+      "score": 1.73,
       "because": [
         "The Conjuring"
+      ]
+    },
+    {
+      "tmdb_id": 315011,
+      "title": "Shin Godzilla",
+      "year": "2016",
+      "poster": "/jPNShaWZMpVF0iQ7j1dvTuZLD20.jpg",
+      "genre_ids": [
+        28,
+        878,
+        27
+      ],
+      "vote": 7.264,
+      "score": 1.7264,
+      "because": [
+        "Godzilla Minus One"
       ]
     },
     {
@@ -140,8 +156,8 @@
         53,
         878
       ],
-      "vote": 7.24,
-      "score": 1.724,
+      "vote": 7.241,
+      "score": 1.7241,
       "because": [
         "Resident Evil"
       ]
@@ -171,8 +187,8 @@
         27,
         53
       ],
-      "vote": 6.957,
-      "score": 1.6957,
+      "vote": 6.956,
+      "score": 1.6956,
       "because": [
         "The Conjuring"
       ]
@@ -201,8 +217,8 @@
         878,
         27
       ],
-      "vote": 6.9,
-      "score": 1.69,
+      "vote": 6.876,
+      "score": 1.6876,
       "because": [
         "Clayface"
       ]
@@ -248,8 +264,8 @@
         27,
         53
       ],
-      "vote": 6.708,
-      "score": 1.6708,
+      "vote": 6.707,
+      "score": 1.6707,
       "because": [
         "The Conjuring"
       ]
@@ -271,6 +287,23 @@
       ]
     },
     {
+      "tmdb_id": 39468,
+      "title": "Godzilla vs. Megaguirus",
+      "year": "2000",
+      "poster": "/2KTmuhq1KJOsBBC0yK22sWZ6IX5.jpg",
+      "genre_ids": [
+        28,
+        878,
+        53,
+        27
+      ],
+      "vote": 6.665,
+      "score": 1.6665,
+      "because": [
+        "Godzilla Minus One"
+      ]
+    },
+    {
       "tmdb_id": 3160,
       "title": "Frankenstein Conquers the World",
       "year": "1965",
@@ -285,56 +318,27 @@
       "because": [
         "Godzilla Minus One"
       ]
-    },
-    {
-      "tmdb_id": 19742,
-      "title": "Rodan",
-      "year": "1956",
-      "poster": "/mSrpaNrAIH2u0tiYvjca8yakj28.jpg",
-      "genre_ids": [
-        27,
-        878
-      ],
-      "vote": 6.5,
-      "score": 1.65,
-      "because": [
-        "Godzilla Minus Zero"
-      ]
-    },
-    {
-      "tmdb_id": 1141182,
-      "title": "Die Alone",
-      "year": "2024",
-      "poster": "/dQdIj2OYELhLzECWONY932wGRxA.jpg",
-      "genre_ids": [
-        27,
-        53,
-        878
-      ],
-      "vote": 6.433,
-      "score": 1.6433,
-      "because": [
-        "Resident Evil"
-      ]
     }
   ],
   "animation": [
     {
-      "tmdb_id": 354857,
-      "title": "Regular Show: The Movie",
-      "year": "2015",
-      "poster": "/p44RoW4naoE1nlSGOqqT0J2pc09.jpg",
+      "tmdb_id": 556901,
+      "title": "Teen Titans Go! vs. Teen Titans",
+      "year": "2019",
+      "poster": "/GWJEdzVC9aOBSOMF9NHodYxSsE.jpg",
       "genre_ids": [
+        28,
         16,
         35,
-        878,
-        12
+        10751,
+        14,
+        878
       ],
-      "vote": 7.9,
-      "score": 3.58,
+      "vote": 7.486,
+      "score": 3.4972,
       "because": [
-        "Ray Gunn",
-        "Sonic the Hedgehog 4"
+        "Avengers: Doomsday",
+        "Spider-Man: Beyond the Spider-Verse"
       ]
     },
     {
@@ -399,8 +403,8 @@
         12,
         878
       ],
-      "vote": 8.342,
-      "score": 1.8342,
+      "vote": 8.343,
+      "score": 1.8343,
       "because": [
         "Spider-Man: Beyond the Spider-Verse"
       ]
@@ -422,18 +426,18 @@
       ]
     },
     {
-      "tmdb_id": 698687,
-      "title": "Transformers One",
-      "year": "2024",
-      "poster": "/iRCgqpdVE4wyLQvGYU3ZP7pAtUc.jpg",
+      "tmdb_id": 354857,
+      "title": "Regular Show: The Movie",
+      "year": "2015",
+      "poster": "/p44RoW4naoE1nlSGOqqT0J2pc09.jpg",
       "genre_ids": [
         16,
+        35,
         878,
-        12,
-        10751
+        12
       ],
-      "vote": 7.974,
-      "score": 1.7974,
+      "vote": 7.9,
+      "score": 1.79,
       "because": [
         "Sonic the Hedgehog 4"
       ]
@@ -483,8 +487,8 @@
         18,
         14
       ],
-      "vote": 7.7,
-      "score": 1.77,
+      "vote": 7.672,
+      "score": 1.7671999999999999,
       "because": [
         "Demon Slayer: Kimetsu no Yaiba Infinity Castle"
       ]
@@ -539,22 +543,6 @@
       ]
     },
     {
-      "tmdb_id": 14919,
-      "title": "Batman: Mask of the Phantasm",
-      "year": "1993",
-      "poster": "/hT4ehUteagUrhUOHAtmYiY7mp5l.jpg",
-      "genre_ids": [
-        16,
-        80,
-        9648
-      ],
-      "vote": 7.522,
-      "score": 1.7522,
-      "because": [
-        "Ray Gunn"
-      ]
-    },
-    {
       "tmdb_id": 1322218,
       "title": "Mononoke the Movie: Chapter II - The Ashes of Rage",
       "year": "2025",
@@ -568,25 +556,6 @@
       "score": 1.7513,
       "because": [
         "Demon Slayer: Kimetsu no Yaiba Infinity Castle"
-      ]
-    },
-    {
-      "tmdb_id": 556901,
-      "title": "Teen Titans Go! vs. Teen Titans",
-      "year": "2019",
-      "poster": "/GWJEdzVC9aOBSOMF9NHodYxSsE.jpg",
-      "genre_ids": [
-        28,
-        16,
-        35,
-        10751,
-        14,
-        878
-      ],
-      "vote": 7.486,
-      "score": 1.7486,
-      "because": [
-        "Spider-Man: Beyond the Spider-Verse"
       ]
     },
     {
@@ -617,8 +586,8 @@
         28,
         18
       ],
-      "vote": 7.39,
-      "score": 1.7389999999999999,
+      "vote": 7.383,
+      "score": 1.7383,
       "because": [
         "Demon Slayer: Kimetsu no Yaiba Infinity Castle"
       ]
@@ -633,10 +602,28 @@
         10751,
         14
       ],
-      "vote": 7.351,
-      "score": 1.7351,
+      "vote": 7.35,
+      "score": 1.7349999999999999,
       "because": [
         "Spirited Away"
+      ]
+    },
+    {
+      "tmdb_id": 118412,
+      "title": "Berserk: The Golden Age Arc II - The Battle for Doldrey",
+      "year": "2012",
+      "poster": "/v7hlvcxxnhwIE2IG08IUwTse1IG.jpg",
+      "genre_ids": [
+        16,
+        28,
+        12,
+        18,
+        14
+      ],
+      "vote": 7.327,
+      "score": 1.7327,
+      "because": [
+        "Demon Slayer: Kimetsu no Yaiba Infinity Castle"
       ]
     },
     {
@@ -651,10 +638,27 @@
         18,
         10751
       ],
-      "vote": 7.345,
-      "score": 1.7345,
+      "vote": 7.3,
+      "score": 1.73,
       "because": [
         "Spirited Away"
+      ]
+    },
+    {
+      "tmdb_id": 242643,
+      "title": "Batman: Assault on Arkham",
+      "year": "2014",
+      "poster": "/b9KxvIAZkl2f57kjObj8Z9z9LhL.jpg",
+      "genre_ids": [
+        53,
+        16,
+        28,
+        80
+      ],
+      "vote": 7.3,
+      "score": 1.73,
+      "because": [
+        "Spider-Man: Beyond the Spider-Verse"
       ]
     }
   ],
@@ -675,24 +679,6 @@
         "Dune: Part Two",
         "Spider-Man: Brand New Day",
         "Avengers: Doomsday"
-      ]
-    },
-    {
-      "tmdb_id": 141052,
-      "title": "Justice League",
-      "year": "2017",
-      "poster": "/eifGNCSDuxJeS1loAXil5bIGgvC.jpg",
-      "genre_ids": [
-        28,
-        12,
-        878
-      ],
-      "vote": 6.1,
-      "score": 4.83,
-      "because": [
-        "Spider-Man: Brand New Day",
-        "Avengers: Doomsday",
-        "The Hunger Games: Sunrise on the Reaping"
       ]
     },
     {
@@ -723,28 +709,11 @@
         28,
         878
       ],
-      "vote": 7.48,
-      "score": 3.496,
+      "vote": 7.5,
+      "score": 3.5,
       "because": [
         "Dune: Part Two",
         "Dune: Part Three"
-      ]
-    },
-    {
-      "tmdb_id": 12636,
-      "title": "Godzilla Against MechaGodzilla",
-      "year": "2002",
-      "poster": "/Kg6J3qyf80cwnKkv1YorSjkNaK.jpg",
-      "genre_ids": [
-        28,
-        878,
-        53
-      ],
-      "vote": 7.449,
-      "score": 3.4898,
-      "because": [
-        "Godzilla Minus Zero",
-        "Godzilla Minus One"
       ]
     },
     {
@@ -757,8 +726,8 @@
         28,
         12
       ],
-      "vote": 7.213,
-      "score": 3.4426,
+      "vote": 7.212,
+      "score": 3.4424,
       "because": [
         "Spider-Man: Brand New Day",
         "Avengers: Doomsday"
@@ -790,8 +759,8 @@
         28,
         878
       ],
-      "vote": 6.856,
-      "score": 3.3712,
+      "vote": 6.857,
+      "score": 3.3714,
       "because": [
         "Spider-Man: Brand New Day",
         "Avengers: Doomsday"
@@ -832,23 +801,6 @@
       ]
     },
     {
-      "tmdb_id": 80274,
-      "title": "Ender's Game",
-      "year": "2013",
-      "poster": "/pVcRI5YKnkkgaAD876jBeKb189d.jpg",
-      "genre_ids": [
-        878,
-        28,
-        12
-      ],
-      "vote": 6.595,
-      "score": 3.319,
-      "because": [
-        "Dune: Part Two",
-        "Dune: Part Three"
-      ]
-    },
-    {
       "tmdb_id": 102382,
       "title": "The Amazing Spider-Man 2",
       "year": "2014",
@@ -858,8 +810,8 @@
         12,
         878
       ],
-      "vote": 6.569,
-      "score": 3.3138,
+      "vote": 6.6,
+      "score": 3.3169,
       "because": [
         "Spider-Man: Brand New Day",
         "Spider-Man: Beyond the Spider-Verse"
@@ -883,6 +835,23 @@
       ]
     },
     {
+      "tmdb_id": 141052,
+      "title": "Justice League",
+      "year": "2017",
+      "poster": "/eifGNCSDuxJeS1loAXil5bIGgvC.jpg",
+      "genre_ids": [
+        28,
+        12,
+        878
+      ],
+      "vote": 6.059,
+      "score": 3.2118,
+      "because": [
+        "Avengers: Doomsday",
+        "The Hunger Games: Sunrise on the Reaping"
+      ]
+    },
+    {
       "tmdb_id": 1452,
       "title": "Superman Returns",
       "year": "2006",
@@ -897,6 +866,22 @@
       "because": [
         "Avengers: Doomsday",
         "The Hunger Games: Sunrise on the Reaping"
+      ]
+    },
+    {
+      "tmdb_id": 299536,
+      "title": "Avengers: Infinity War",
+      "year": "2018",
+      "poster": "/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
+      "genre_ids": [
+        12,
+        28,
+        878
+      ],
+      "vote": 8.246,
+      "score": 1.8246,
+      "because": [
+        "Avengers: Doomsday"
       ]
     },
     {
@@ -916,22 +901,6 @@
       ]
     },
     {
-      "tmdb_id": 299536,
-      "title": "Avengers: Infinity War",
-      "year": "2018",
-      "poster": "/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
-      "genre_ids": [
-        12,
-        28,
-        878
-      ],
-      "vote": 8.2,
-      "score": 1.8199999999999998,
-      "because": [
-        "Avengers: Doomsday"
-      ]
-    },
-    {
       "tmdb_id": 280,
       "title": "Terminator 2: Judgment Day",
       "year": "1991",
@@ -941,8 +910,8 @@
         53,
         878
       ],
-      "vote": 8.181,
-      "score": 1.8180999999999998,
+      "vote": 8.2,
+      "score": 1.8199999999999998,
       "because": [
         "Clayface"
       ]
@@ -992,6 +961,38 @@
       "because": [
         "You Can See Everything"
       ]
+    },
+    {
+      "tmdb_id": 438631,
+      "title": "Dune",
+      "year": "2021",
+      "poster": "/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
+      "genre_ids": [
+        878,
+        12
+      ],
+      "vote": 7.8,
+      "score": 1.78,
+      "because": [
+        "Dune: Part Two"
+      ]
+    },
+    {
+      "tmdb_id": 2493,
+      "title": "The Princess Bride",
+      "year": "1987",
+      "poster": "/2FC9L9MrjBoGHYjYZjdWQdopVYb.jpg",
+      "genre_ids": [
+        14,
+        35,
+        10749,
+        12
+      ],
+      "vote": 7.713,
+      "score": 1.7713,
+      "because": [
+        "Wildwood"
+      ]
     }
   ],
   "series": [
@@ -1023,9 +1024,9 @@
         35,
         10765
       ],
-      "vote": 8.518,
+      "vote": 8.51,
       "media": "tv",
-      "score": 1.8518000000000001,
+      "score": 1.851,
       "because": [
         "Spirit Circle"
       ]
@@ -1041,9 +1042,9 @@
         10765,
         80
       ],
-      "vote": 8.501,
+      "vote": 8.499,
       "media": "tv",
-      "score": 1.8500999999999999,
+      "score": 1.8499,
       "because": [
         "Fool Night"
       ]
@@ -1075,9 +1076,9 @@
         16,
         10765
       ],
-      "vote": 8.163,
+      "vote": 8.161,
       "media": "tv",
-      "score": 1.8163,
+      "score": 1.8161,
       "because": [
         "Spirit Circle"
       ]
@@ -1330,20 +1331,18 @@
       ]
     },
     {
-      "tmdb_id": 25499,
-      "title": "Umineko: When They Cry",
-      "year": "2009",
-      "poster": "/jSXaOtStb2vyNoGQSSXLT5EG0g7.jpg",
+      "tmdb_id": 214587,
+      "title": "Bye Bye, Earth",
+      "year": "2024",
+      "poster": "/iuo2jor1Hya3bT1imNxEScgoh5o.jpg",
       "genre_ids": [
         16,
         10765,
-        18,
-        9648,
-        80
+        10759
       ],
-      "vote": 6.9,
+      "vote": 6.87,
       "media": "tv",
-      "score": 1.69,
+      "score": 1.687,
       "because": [
         "Fool Night"
       ]
