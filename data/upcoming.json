@@ -1,6 +1,6 @@
 {
   "home_country": "CH",
-  "generated": "2026-12-23T11:28:09.001Z",
+  "generated": "2026-12-24T11:27:24.740Z",
   "movies": [
     {
       "tmdb_id": 1417668,
@@ -239,7 +239,7 @@
         "where": "World"
       },
       "trailer": null,
-      "match": 66,
+      "match": 65,
       "reasons": [
         "You like Science Fiction & Action",
         "Starring Akira Ishida (Demon Slayer: Kimetsu no Yaiba Infinity Castle)",
@@ -403,9 +403,9 @@
         "GB"
       ],
       "release": {
-        "date": "2026-12-23",
-        "type": "Release",
-        "where": "World"
+        "date": "2026-12-25",
+        "type": "Cinema",
+        "where": "CH"
       },
       "trailer": "https://www.youtube.com/watch?v=FjYzudbOzlY",
       "match": 60,
@@ -673,8 +673,8 @@
         "Conrad Vernon"
       ],
       "writers": [
-        "Michael McCullers",
         "William Steig",
+        "Michael McCullers",
         "Chris Meledandri"
       ],
       "cast": [
@@ -736,88 +736,6 @@
       ]
     },
     {
-      "tmdb_id": 1260649,
-      "imdb_id": "tt26735127",
-      "title": "Jumanji: Open World",
-      "original_title": "Jumanji: Open World",
-      "tagline": "Two worlds collide. One final game.",
-      "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
-      "poster": "/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
-      "backdrop": "/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
-      "runtime": 121,
-      "genres": [
-        "Adventure",
-        "Comedy",
-        "Fantasy",
-        "Action"
-      ],
-      "category": "general",
-      "directors": [
-        "Jake Kasdan"
-      ],
-      "writers": [
-        "Chris Van Allsburg",
-        "Jeff Pinkner",
-        "Scott Rosenberg"
-      ],
-      "cast": [
-        {
-          "name": "Dwayne Johnson",
-          "character": "Dr. Smolder Bravestone",
-          "photo": "/5QApZVV8FUFlVxQpIK3Ew6cqotq.jpg"
-        },
-        {
-          "name": "Kevin Hart",
-          "character": "Franklin 'Mouse' Finbar",
-          "photo": "/byiNydUlM6oP8diA7WMvYbNM7a1.jpg"
-        },
-        {
-          "name": "Jack Black",
-          "character": "Professor Sheldon 'Shelly' Oberon",
-          "photo": "/rtCx0fiYxJVhzXXdwZE2XRTfIKE.jpg"
-        },
-        {
-          "name": "Karen Gillan",
-          "character": "Ruby Roundhouse",
-          "photo": "/qYx8CflXVq48nGKX1IJsDrAj0sT.jpg"
-        },
-        {
-          "name": "Alex Wolff",
-          "character": "Spencer Gilpin",
-          "photo": "/7PMu5zFOEH7PqFDzrKThgKD4Ndf.jpg"
-        },
-        {
-          "name": "Morgan Turner",
-          "character": "Martha Kaply",
-          "photo": "/oIpJr6lOOwixCGfpcTT42n7VKsO.jpg"
-        },
-        {
-          "name": "Madison Iseman",
-          "character": "Bethany",
-          "photo": "/AfFSYlXXbcXnRj6k8Mheffw7HiF.jpg"
-        },
-        {
-          "name": "Ser'Darius Blain",
-          "character": "Anthony 'Fridge' Johnson",
-          "photo": "/4INvD4RYdjGCznboNgdyfWA6dpG.jpg"
-        }
-      ],
-      "countries": [
-        "US"
-      ],
-      "release": {
-        "date": "2026-12-23",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": "https://www.youtube.com/watch?v=SLiWA0DIMQw",
-      "match": 55,
-      "reasons": [
-        "You like Action & Adventure",
-        "Themes: based on novel or book, sequel, snow"
-      ]
-    },
-    {
       "tmdb_id": 1177369,
       "imdb_id": "tt29873948",
       "title": "The Legend of Zelda",
@@ -825,7 +743,7 @@
       "tagline": "Wisdom. Power. Courage.",
       "overview": "A live-action adaptation of Nintendo's Legend of Zelda video game series.",
       "poster": "/9qA9JEwEKbnkLuy03uPiRUpdHZ.jpg",
-      "backdrop": "/gzbrMVQqpDjkAbuea8tTVpoBMjH.jpg",
+      "backdrop": "/zaW5nQLEloW4SHlaOjvZsxaJRzD.jpg",
       "runtime": null,
       "genres": [
         "Action",
@@ -837,18 +755,19 @@
         "Wes Ball"
       ],
       "writers": [
-        "T.S. Nowlin"
+        "T.S. Nowlin",
+        "Derek Connolly"
       ],
       "cast": [
-        {
-          "name": "Benjamin Evan Ainsworth",
-          "character": "Link",
-          "photo": "/y3AxpGZ2RkBIZmguo3DUH9jh64i.jpg"
-        },
         {
           "name": "Bo Bragason",
           "character": "Princess Zelda",
           "photo": "/vJzgeYUitRuSigGVs4adJuoYaV2.jpg"
+        },
+        {
+          "name": "Benjamin Evan Ainsworth",
+          "character": "Link",
+          "photo": "/y3AxpGZ2RkBIZmguo3DUH9jh64i.jpg"
         },
         {
           "name": "Uli Latukefu",
@@ -877,7 +796,7 @@
         },
         {
           "name": "Lydia Peckham",
-          "character": "Zora",
+          "character": "",
           "photo": "/tcBJklZSsP2JuQIYataJHW3pJXE.jpg"
         }
       ],
@@ -1034,7 +953,7 @@
         "where": "World"
       },
       "trailer": null,
-      "match": 47,
+      "match": 46,
       "reasons": [
         "You like Science Fiction & Animation",
         "Themes: sequel, family"
@@ -1276,7 +1195,7 @@
         "where": "World"
       },
       "trailer": "https://www.youtube.com/watch?v=rUDxKRL2MPU",
-      "match": 44,
+      "match": 43,
       "reasons": [
         "You like Action & Fantasy",
         "Starring Carey Mulligan (Wildwood)",
@@ -1363,6 +1282,85 @@
       ]
     },
     {
+      "tmdb_id": 1421903,
+      "imdb_id": "tt35514120",
+      "title": "Werwulf",
+      "original_title": "Werwulf",
+      "tagline": "Devoureth all mankynde.",
+      "overview": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
+      "poster": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
+      "backdrop": "/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
+      "runtime": 121,
+      "genres": [
+        "Horror"
+      ],
+      "category": "horror",
+      "directors": [
+        "Robert Eggers"
+      ],
+      "writers": [
+        "Robert Eggers",
+        "Sjón"
+      ],
+      "cast": [
+        {
+          "name": "Aaron Taylor-Johnson",
+          "character": "The Man",
+          "photo": "/pFtHhih2XEaFaD3qOFyQW6q83br.jpg"
+        },
+        {
+          "name": "Lily-Rose Depp",
+          "character": "The Woman",
+          "photo": "/fulxfCO2UjDTVX3lhy4mup4wXqM.jpg"
+        },
+        {
+          "name": "Willem Dafoe",
+          "character": "The Old Hunter",
+          "photo": "/ui8e4sgZAwMPi3hzEO53jyBJF9B.jpg"
+        },
+        {
+          "name": "Vidal Arzoni",
+          "character": "Young Man",
+          "photo": "/dKyVt8FvccmqrMcP19aKGlnZykI.jpg"
+        },
+        {
+          "name": "Bodhi Rae Breathnach",
+          "character": "Girl",
+          "photo": "/v4PXpYOKUQtcUCp85KAW2bIiS51.jpg"
+        },
+        {
+          "name": "Ralph Ineson",
+          "character": "Tall Hunter",
+          "photo": "/sn3ONJw2pJxMHiCqPwvkaiWr5mc.jpg"
+        },
+        {
+          "name": "Ned Dennehy",
+          "character": "Cave-Dwelling Friar",
+          "photo": "/gSEtkD9YwYnIPbnagDc797kMVJ2.jpg"
+        },
+        {
+          "name": "Jack Morris",
+          "character": "Young Hunter",
+          "photo": "/dQbK7ZBX1ERN2zxMnyWAkBmYAfX.jpg"
+        }
+      ],
+      "countries": [
+        "GB",
+        "US"
+      ],
+      "release": {
+        "date": "2026-12-24",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": "https://www.youtube.com/watch?v=CL1EFACsWag",
+      "match": 40,
+      "reasons": [
+        "You like Horror",
+        "Themes: monster, satanism, creature"
+      ]
+    },
+    {
       "tmdb_id": 1384758,
       "imdb_id": "tt34512981",
       "title": "Ice Age: Boiling Point",
@@ -1405,7 +1403,7 @@
           "photo": "/jw8bEEoTOithyNf0qxu4Zt1yaKp.jpg"
         },
         {
-          "name": "Queen Latifah",
+          "name": "Dana Owens",
           "character": "Ellie (voice)",
           "photo": "/AeNoPcSWTsl1mOxiyXAKjVnzrwl.jpg"
         },
@@ -1441,82 +1439,84 @@
       ]
     },
     {
-      "tmdb_id": 1421903,
-      "imdb_id": "tt35514120",
-      "title": "Werwulf",
-      "original_title": "Werwulf",
-      "tagline": "Every nightmare has a beginning.",
-      "overview": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
-      "poster": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
-      "backdrop": "/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
-      "runtime": 121,
+      "tmdb_id": 1540936,
+      "imdb_id": "tt38120758",
+      "title": "Anything but Ghosts",
+      "original_title": "Anything but Ghosts",
+      "tagline": "Not exactly as advertised.",
+      "overview": "When a group of fame-seeking wannabe \"ghosthunters\" find themselves in over their heads, things spiral wildly and terrifyingly out of control.",
+      "poster": "/ill90rr3SaA27xZBwHvFLeLMzSa.jpg",
+      "backdrop": "/A7XKNgNmPqcPqy46hPnwkmRaXyE.jpg",
+      "runtime": null,
       "genres": [
-        "Horror"
+        "Horror",
+        "Comedy",
+        "Fantasy"
       ],
       "category": "horror",
       "directors": [
-        "Robert Eggers"
+        "Curry Barker"
       ],
       "writers": [
-        "Robert Eggers",
-        "Sjón"
+        "Curry Barker",
+        "Cooper Tomlinson"
       ],
       "cast": [
         {
-          "name": "Aaron Taylor-Johnson",
-          "character": "Man",
-          "photo": "/pFtHhih2XEaFaD3qOFyQW6q83br.jpg"
+          "name": "Curry Barker",
+          "character": "Mouse",
+          "photo": "/A16CxGKlkQYryoxGpxzKj4Wxk83.jpg"
         },
         {
-          "name": "Lily-Rose Depp",
-          "character": "Woman",
-          "photo": "/fulxfCO2UjDTVX3lhy4mup4wXqM.jpg"
+          "name": "Cooper Tomlinson",
+          "character": "Eddy",
+          "photo": "/vBMQbYT1DyWPCUp11dIiqZR9zhd.jpg"
         },
         {
-          "name": "Willem Dafoe",
-          "character": "Old Hunter",
-          "photo": "/ui8e4sgZAwMPi3hzEO53jyBJF9B.jpg"
+          "name": "Chris Reinacher",
+          "character": "Clyde",
+          "photo": "/u0Rr9rEI8thUp9GE5OYZH7toagf.jpg"
         },
         {
-          "name": "Vidal Arzoni",
-          "character": "Young Man",
-          "photo": "/dKyVt8FvccmqrMcP19aKGlnZykI.jpg"
+          "name": "Aaron Paul",
+          "character": "",
+          "photo": "/8Ac9uuoYwZoYVAIJfRLzzLsGGJn.jpg"
         },
         {
-          "name": "Bodhi Rae Breathnach",
-          "character": "Girl",
-          "photo": "/v4PXpYOKUQtcUCp85KAW2bIiS51.jpg"
+          "name": "Bryce Dallas Howard",
+          "character": "",
+          "photo": "/6yhDkPXythZavS6Wk57XQ2sg5AW.jpg"
         },
         {
-          "name": "Ralph Ineson",
-          "character": "Tall Hunter",
-          "photo": "/sn3ONJw2pJxMHiCqPwvkaiWr5mc.jpg"
+          "name": "Violet McGraw",
+          "character": "Piper",
+          "photo": "/dvErrHU0FVNP5GFkxJxZbNayC1x.jpg"
         },
         {
-          "name": "Ned Dennehy",
-          "character": "Cave-Dwelling Friar",
-          "photo": "/gSEtkD9YwYnIPbnagDc797kMVJ2.jpg"
+          "name": "Matthew Lillard",
+          "character": "",
+          "photo": "/mIEKAfe0iC41RDXibbTy48LtNOi.jpg"
         },
         {
-          "name": "Jack Morris",
-          "character": "Young Hunter",
-          "photo": "/dQbK7ZBX1ERN2zxMnyWAkBmYAfX.jpg"
+          "name": "David Harbour",
+          "character": "",
+          "photo": "/qMFtMWlYVtFVyBoBhX5IoA5sN5a.jpg"
         }
       ],
       "countries": [
-        "GB",
-        "US"
+        "US",
+        "AE"
       ],
       "release": {
-        "date": "2026-12-24",
+        "date": "2027-05-05",
         "type": "Release",
         "where": "World"
       },
-      "trailer": "https://www.youtube.com/watch?v=CL1EFACsWag",
+      "trailer": "https://www.youtube.com/watch?v=4uzj1c_PFMM",
       "match": 39,
       "reasons": [
-        "You like Horror",
-        "Themes: monster, satanism, creature"
+        "You like Horror & Fantasy",
+        "Themes: supernatural, manipulation, fraud"
       ]
     },
     {
@@ -1538,7 +1538,9 @@
       "directors": [
         "Rohit Shetty"
       ],
-      "writers": [],
+      "writers": [
+        "Rohit Shetty"
+      ],
       "cast": [
         {
           "name": "Ajay Devgn",
@@ -1594,153 +1596,6 @@
       "reasons": [
         "You like Action & Horror",
         "Themes: haunted house"
-      ]
-    },
-    {
-      "tmdb_id": 1439881,
-      "imdb_id": "tt37340919",
-      "title": "Imposters",
-      "original_title": "Imposters",
-      "tagline": "Who came home that night?",
-      "overview": "After their baby mysteriously disappears, Marie and Paul’s lives become a living nightmare. But when Marie discovers a mysterious cave in the woods, she returns home with a baby that Paul suspects may not be their son.",
-      "poster": "/hELYsbzIFP5ECm0RXxMrcz2ZcIc.jpg",
-      "backdrop": "/ekUqspB5SSRXF4Sy2ZC8eSLhMxt.jpg",
-      "runtime": 102,
-      "genres": [
-        "Drama",
-        "Horror",
-        "Science Fiction",
-        "Thriller"
-      ],
-      "category": "horror",
-      "directors": [
-        "Caleb J. Phillips"
-      ],
-      "writers": [
-        "Caleb J. Phillips"
-      ],
-      "cast": [
-        {
-          "name": "Jessica Rothe",
-          "character": "Marie",
-          "photo": "/oItPXy56W0Y5taqIMZilRtnPDMn.jpg"
-        },
-        {
-          "name": "Charlie Barnett",
-          "character": "Paul",
-          "photo": "/hqAk1RLLXzPjo5GK0tQPe91ldRG.jpg"
-        },
-        {
-          "name": "Yul Vazquez",
-          "character": "Chief Ezra Reid",
-          "photo": "/chAxqgeJVoRoQukw7zRYgtlo4KI.jpg"
-        },
-        {
-          "name": "Bates Wilder",
-          "character": "Orson",
-          "photo": "/5wcupz8cXnBQ7iZNjstPhhz5dqZ.jpg"
-        },
-        {
-          "name": "Thomas Parobek",
-          "character": "Young Orson",
-          "photo": "/4R0mgR7m6yRPN1M4xmOJL5wEcKi.jpg"
-        },
-        {
-          "name": "Luisina Quarleri",
-          "character": "Jacky",
-          "photo": "/gMnvznYLeSmxEf93b3WHcGa1yds.jpg"
-        },
-        {
-          "name": "Taylor Karin",
-          "character": "Orson's Mother",
-          "photo": "/6E2sz6h4Z1hUQPHtBMopW98kFn.jpg"
-        },
-        {
-          "name": "Ian Lyons",
-          "character": "Dad",
-          "photo": "/pmX1Bqi2xCFvZGXBatkAjlIH8S5.jpg"
-        }
-      ],
-      "countries": [
-        "US"
-      ],
-      "release": {
-        "date": "2027-01-22",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": "https://www.youtube.com/watch?v=vX5AkAPxO8k",
-      "match": 37,
-      "reasons": [
-        "You like Science Fiction & Horror"
-      ]
-    },
-    {
-      "tmdb_id": 1805281,
-      "imdb_id": "tt51914144",
-      "title": "Kamen Rider Shinobi: Final NinPOW!!!",
-      "original_title": "仮面ライダーシノビ　最終忍POW！！！",
-      "tagline": "Cut through destiny. The Saint power awakens here!",
-      "overview": "Seven years after his debut, Kamen Rider Shinobi returns with his final episode!",
-      "poster": "/smD8dZlwxrfjp1kcbNOspU6qUC7.jpg",
-      "backdrop": "/tHRXZ9ktKXi7BecKT3vLusfQOgo.jpg",
-      "runtime": null,
-      "genres": [
-        "Action",
-        "Adventure"
-      ],
-      "category": "general",
-      "directors": [
-        "Koichi Sakamoto"
-      ],
-      "writers": [
-        "Shotaro Ishinomori",
-        "Kaori Kaneko"
-      ],
-      "cast": [
-        {
-          "name": "Hideya Tawada",
-          "character": "Rentaro Kagura / Kamen Rider Shinobi",
-          "photo": "/vT8UBxHlxSOgu4kJjMciQulChXI.jpg"
-        },
-        {
-          "name": "Takuma Zaiki",
-          "character": "Isamichi Konjo / Kamen Rider Hattari",
-          "photo": "/uto7uC0DcJ0Ky1kuvY86ETiuCfs.jpg"
-        },
-        {
-          "name": "Shohei Hashimoto",
-          "character": "Amakusa Shiro Tokisada / Geronimo",
-          "photo": "/ck2GTxhpdlYiNavoYMtYwrVznzH.jpg"
-        },
-        {
-          "name": "Karen Aizome",
-          "character": "Tamazusa",
-          "photo": "/eG6SGirAPvthi2utBUfsuVLYt3C.jpg"
-        },
-        {
-          "name": "Riho Takada",
-          "character": "Ayame",
-          "photo": "/co5XH0IzPEsY5pnPptDkw5t0Iwg.jpg"
-        },
-        {
-          "name": "Nobuo Kyô",
-          "character": "Master Gamano",
-          "photo": "/sun2g1RJTv61iHRi85enpy95btf.jpg"
-        }
-      ],
-      "countries": [
-        "JP"
-      ],
-      "release": {
-        "date": "2026-12-27",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": null,
-      "match": 37,
-      "reasons": [
-        "You like Action & Adventure"
       ]
     },
     {
@@ -1890,86 +1745,6 @@
       "reasons": [
         "You like Animation & Fantasy",
         "Themes: witch, magic, supernatural"
-      ]
-    },
-    {
-      "tmdb_id": 1540936,
-      "imdb_id": "tt38120758",
-      "title": "Anything but Ghosts",
-      "original_title": "Anything but Ghosts",
-      "tagline": "Not exactly as advertised.",
-      "overview": "When a group of fame-seeking wannabe \"ghosthunters\" find themselves in over their heads, things spiral wildly and terrifyingly out of control.",
-      "poster": "/ill90rr3SaA27xZBwHvFLeLMzSa.jpg",
-      "backdrop": "/6fgiG1e8zu7FHG7Wckp8I8syDtC.jpg",
-      "runtime": null,
-      "genres": [
-        "Horror",
-        "Comedy"
-      ],
-      "category": "horror",
-      "directors": [
-        "Curry Barker"
-      ],
-      "writers": [
-        "Curry Barker",
-        "Cooper Tomlinson"
-      ],
-      "cast": [
-        {
-          "name": "Cooper Tomlinson",
-          "character": "Eddy",
-          "photo": "/vBMQbYT1DyWPCUp11dIiqZR9zhd.jpg"
-        },
-        {
-          "name": "Curry Barker",
-          "character": "Mouse",
-          "photo": "/A16CxGKlkQYryoxGpxzKj4Wxk83.jpg"
-        },
-        {
-          "name": "Chris Reinacher",
-          "character": "",
-          "photo": "/u0Rr9rEI8thUp9GE5OYZH7toagf.jpg"
-        },
-        {
-          "name": "Aaron Paul",
-          "character": "",
-          "photo": "/8Ac9uuoYwZoYVAIJfRLzzLsGGJn.jpg"
-        },
-        {
-          "name": "Bryce Dallas Howard",
-          "character": "",
-          "photo": "/6yhDkPXythZavS6Wk57XQ2sg5AW.jpg"
-        },
-        {
-          "name": "Violet McGraw",
-          "character": "",
-          "photo": "/dvErrHU0FVNP5GFkxJxZbNayC1x.jpg"
-        },
-        {
-          "name": "Matthew Lillard",
-          "character": "",
-          "photo": "/mIEKAfe0iC41RDXibbTy48LtNOi.jpg"
-        },
-        {
-          "name": "David Harbour",
-          "character": "",
-          "photo": "/qMFtMWlYVtFVyBoBhX5IoA5sN5a.jpg"
-        }
-      ],
-      "countries": [
-        "US",
-        "AE"
-      ],
-      "release": {
-        "date": "2027-05-05",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": null,
-      "match": 35,
-      "reasons": [
-        "You like Horror & Comedy",
-        "Themes: supernatural, manipulation, fraud"
       ]
     },
     {
@@ -2220,6 +1995,86 @@
       ]
     },
     {
+      "tmdb_id": 1145110,
+      "imdb_id": "tt28228084",
+      "title": "King",
+      "original_title": "किंग",
+      "tagline": "",
+      "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
+      "poster": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+      "backdrop": "/tInyP783MTHruydmJMSo7mfag1U.jpg",
+      "runtime": 197,
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "category": "general",
+      "directors": [
+        "Siddharth Anand"
+      ],
+      "writers": [
+        "Sujoy Ghosh",
+        "Sagar Pandya",
+        "Suresh Nair"
+      ],
+      "cast": [
+        {
+          "name": "Shah Rukh Khan",
+          "character": "King / Vijay",
+          "photo": "/tKeQhSyXyzlzxNtxFq24iIvzXrC.jpg"
+        },
+        {
+          "name": "Suhana Khan",
+          "character": "Mahek",
+          "photo": "/13UtaaBHz1UeX7Rm5tEQL20yI0b.jpg"
+        },
+        {
+          "name": "Deepika Padukone",
+          "character": "Ginni",
+          "photo": "/rzvvBQ0r6oiqDdzcsdTRB7jN4Rx.jpg"
+        },
+        {
+          "name": "Abhishek Bachchan",
+          "character": "Samar",
+          "photo": "/cALtfAvfUtS0Luf8MZaSiLfFRwd.jpg"
+        },
+        {
+          "name": "Rani Mukerji",
+          "character": "Cameo",
+          "photo": "/t82PAPb2ZGicWvHco72V2XEh0Lo.jpg"
+        },
+        {
+          "name": "Anil Kapoor",
+          "character": "Vikram Raizada",
+          "photo": "/dwvnpiwg9m2zj0VHzlgzEotFl0G.jpg"
+        },
+        {
+          "name": "Jaideep Ahlawat",
+          "character": "Jayant",
+          "photo": "/uILn4y8EWbMdeu71laMsh8zHY0M.jpg"
+        },
+        {
+          "name": "Raghav Juyal",
+          "character": "Ronnie",
+          "photo": "/ncJa8IBYfDknQLpjeciaQy6dXkH.jpg"
+        }
+      ],
+      "countries": [
+        "IN"
+      ],
+      "release": {
+        "date": "2026-12-24",
+        "type": "Cinema",
+        "where": "CH"
+      },
+      "trailer": "https://www.youtube.com/watch?v=6AEju7_sZxg",
+      "match": 34,
+      "reasons": [
+        "You like Action & Thriller",
+        "Themes: tragedy"
+      ]
+    },
+    {
       "tmdb_id": 1480503,
       "imdb_id": "tt31339071",
       "title": "CoComelon: The Movie",
@@ -2296,7 +2151,7 @@
         "where": "World"
       },
       "trailer": "https://www.youtube.com/watch?v=JciwN7x6mB8",
-      "match": 34,
+      "match": 33,
       "reasons": [
         "You like Adventure & Animation",
         "Themes: magic"
@@ -2379,6 +2234,87 @@
       "reasons": [
         "You like Action & Thriller",
         "Themes: detective, halloween"
+      ]
+    },
+    {
+      "tmdb_id": 1440769,
+      "imdb_id": "tt35935357",
+      "title": "The Beekeeper 2",
+      "original_title": "The Beekeeper 2",
+      "tagline": "He's been busy.",
+      "overview": "Pulled back into the fight when the Beekeeper organization goes rogue and sets its sights on controlling the government, Clay must take on the very group that made him.",
+      "poster": "/xlutnD8qZkrZmaDVyzIRCJlrUPp.jpg",
+      "backdrop": "/zdZmiPdzrBlioFVvROuA57kPs4G.jpg",
+      "runtime": 116,
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "category": "general",
+      "directors": [
+        "Timo Tjahjanto"
+      ],
+      "writers": [
+        "Kurt Wimmer",
+        "Zak Penn"
+      ],
+      "cast": [
+        {
+          "name": "Jason Statham",
+          "character": "Adam Clay",
+          "photo": "/8l6lmrmKFDvhDjMJPj6tBpJdhaA.jpg"
+        },
+        {
+          "name": "Jeremy Irons",
+          "character": "Wallace Westwyld",
+          "photo": "/w8Ct1q02Ht3sWdOSqfp3B85TzT.jpg"
+        },
+        {
+          "name": "Yara Shahidi",
+          "character": "",
+          "photo": "/wzd0Q3NvCPtSmu1o02GfD4iJdqR.jpg"
+        },
+        {
+          "name": "Emmy Raver-Lampman",
+          "character": "Agent Verona Parker",
+          "photo": "/cBkHUBzqoqrnkxDXWlqQmm91pD2.jpg"
+        },
+        {
+          "name": "Bobby Naderi",
+          "character": "Agent Matt Wiley",
+          "photo": "/3jfEwF7vyCTIDPPm2OFoFlEEVA0.jpg"
+        },
+        {
+          "name": "Jemma Redgrave",
+          "character": "President Danforth",
+          "photo": "/1Lgtd9zpwwuyKqjmd5ME2lN9FUq.jpg"
+        },
+        {
+          "name": "Pom Klementieff",
+          "character": "",
+          "photo": "/6Jih1fz178231Ne1eg3WNBQ9vnJ.jpg"
+        },
+        {
+          "name": "Adam Copeland",
+          "character": "",
+          "photo": "/rIhGY2Qk3BX7O34j6h7VarvfaA8.jpg"
+        }
+      ],
+      "countries": [
+        "US",
+        "GB"
+      ],
+      "release": {
+        "date": "2027-01-13",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": "https://www.youtube.com/watch?v=5HK3wimDxBI",
+      "match": 31,
+      "reasons": [
+        "You like Action & Thriller",
+        "Themes: sequel"
       ]
     },
     {
@@ -2540,165 +2476,6 @@
       ]
     },
     {
-      "tmdb_id": 1440769,
-      "imdb_id": "tt35935357",
-      "title": "The Beekeeper 2",
-      "original_title": "The Beekeeper 2",
-      "tagline": "He's been busy.",
-      "overview": "Pulled back into the fight when the Beekeeper organization goes rogue and sets its sights on controlling the government, Clay must take on the very group that made him.",
-      "poster": "/xlutnD8qZkrZmaDVyzIRCJlrUPp.jpg",
-      "backdrop": "/zdZmiPdzrBlioFVvROuA57kPs4G.jpg",
-      "runtime": 116,
-      "genres": [
-        "Action",
-        "Crime",
-        "Thriller"
-      ],
-      "category": "general",
-      "directors": [
-        "Timo Tjahjanto"
-      ],
-      "writers": [
-        "Kurt Wimmer",
-        "Zak Penn"
-      ],
-      "cast": [
-        {
-          "name": "Jason Statham",
-          "character": "Adam Clay",
-          "photo": "/8l6lmrmKFDvhDjMJPj6tBpJdhaA.jpg"
-        },
-        {
-          "name": "Jeremy Irons",
-          "character": "Wallace Westwyld",
-          "photo": "/w8Ct1q02Ht3sWdOSqfp3B85TzT.jpg"
-        },
-        {
-          "name": "Yara Shahidi",
-          "character": "",
-          "photo": "/wzd0Q3NvCPtSmu1o02GfD4iJdqR.jpg"
-        },
-        {
-          "name": "Emmy Raver-Lampman",
-          "character": "Agent Verona Parker",
-          "photo": "/cBkHUBzqoqrnkxDXWlqQmm91pD2.jpg"
-        },
-        {
-          "name": "Bobby Naderi",
-          "character": "Agent Matt Wiley",
-          "photo": "/3jfEwF7vyCTIDPPm2OFoFlEEVA0.jpg"
-        },
-        {
-          "name": "Jemma Redgrave",
-          "character": "President Danforth",
-          "photo": "/1Lgtd9zpwwuyKqjmd5ME2lN9FUq.jpg"
-        },
-        {
-          "name": "Pom Klementieff",
-          "character": "",
-          "photo": "/6Jih1fz178231Ne1eg3WNBQ9vnJ.jpg"
-        },
-        {
-          "name": "Adam Copeland",
-          "character": "",
-          "photo": "/rIhGY2Qk3BX7O34j6h7VarvfaA8.jpg"
-        }
-      ],
-      "countries": [
-        "US",
-        "GB"
-      ],
-      "release": {
-        "date": "2027-01-13",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": "https://www.youtube.com/watch?v=5HK3wimDxBI",
-      "match": 30,
-      "reasons": [
-        "You like Action & Thriller",
-        "Themes: sequel"
-      ]
-    },
-    {
-      "tmdb_id": 1534061,
-      "imdb_id": "tt38066158",
-      "title": "The Young People",
-      "original_title": "The Young People",
-      "tagline": "The kids are not alright.",
-      "overview": "Two school friends drift apart as one starts exhibiting disturbing behavior, turning their relationship sinister.",
-      "poster": "/gIUUujid6FA2knncgdLqftBTvCW.jpg",
-      "backdrop": "/7XaStL45HQ53oScREwqJT5jvadL.jpg",
-      "runtime": null,
-      "genres": [
-        "Horror"
-      ],
-      "category": "horror",
-      "directors": [
-        "Osgood Perkins"
-      ],
-      "writers": [
-        "Osgood Perkins"
-      ],
-      "cast": [
-        {
-          "name": "Lola Tung",
-          "character": "Kitty",
-          "photo": "/gnkrdZniagAbZQcYSoYcADKOQMg.jpg"
-        },
-        {
-          "name": "Nico Parker",
-          "character": "Sue",
-          "photo": "/gt0NJClVSCPCEfcPgcLj3f85uLa.jpg"
-        },
-        {
-          "name": "Lily Collias",
-          "character": "",
-          "photo": "/cy7BAIoU9PVvaADzaHb8Uykelhq.jpg"
-        },
-        {
-          "name": "Heather Graham",
-          "character": "Kitty’s Mom",
-          "photo": "/avYdNkeg1oTvmrNJbFDcTlBCkKs.jpg"
-        },
-        {
-          "name": "Nicole Kidman",
-          "character": "",
-          "photo": "/zR2319gcYHvCJTVQahxnSPfWEBN.jpg"
-        },
-        {
-          "name": "Johnny Knoxville",
-          "character": "",
-          "photo": "/7XDKsHsLC4uNYaGsuWG1tQXWRnu.jpg"
-        },
-        {
-          "name": "Tatiana Maslany",
-          "character": "",
-          "photo": "/mVdss3kBhKiWYWFFcrdOSAAfwC0.jpg"
-        },
-        {
-          "name": "Lexi Minetree",
-          "character": "Athena",
-          "photo": "/3WtXFA7rV6iU2nms1EY2yjNOhAZ.jpg"
-        }
-      ],
-      "countries": [
-        "US",
-        "CA"
-      ],
-      "release": {
-        "date": "2027-08-19",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": null,
-      "match": 30,
-      "reasons": [
-        "You like Horror",
-        "Themes: friendship, friends"
-      ]
-    },
-    {
       "tmdb_id": 1828176,
       "imdb_id": "tt53331930",
       "title": "Detective Conan: The Two Great Detectives",
@@ -2777,85 +2554,6 @@
       "reasons": [
         "You like Animation & Mystery",
         "Themes: detective, based on manga, anime"
-      ]
-    },
-    {
-      "tmdb_id": 1145110,
-      "imdb_id": "tt28228084",
-      "title": "King",
-      "original_title": "किंग",
-      "tagline": "",
-      "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
-      "poster": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
-      "backdrop": "/tInyP783MTHruydmJMSo7mfag1U.jpg",
-      "runtime": 198,
-      "genres": [
-        "Action",
-        "Thriller"
-      ],
-      "category": "general",
-      "directors": [
-        "Siddharth Anand"
-      ],
-      "writers": [
-        "Sujoy Ghosh",
-        "Sagar Pandya",
-        "Suresh Nair"
-      ],
-      "cast": [
-        {
-          "name": "Shah Rukh Khan",
-          "character": "King/Vijay",
-          "photo": "/tKeQhSyXyzlzxNtxFq24iIvzXrC.jpg"
-        },
-        {
-          "name": "Suhana Khan",
-          "character": "Meher",
-          "photo": "/iOwA7DenXjNqF9CpUnPoKeAZrRm.jpg"
-        },
-        {
-          "name": "Deepika Padukone",
-          "character": "",
-          "photo": "/rzvvBQ0r6oiqDdzcsdTRB7jN4Rx.jpg"
-        },
-        {
-          "name": "Abhishek Bachchan",
-          "character": "",
-          "photo": "/cALtfAvfUtS0Luf8MZaSiLfFRwd.jpg"
-        },
-        {
-          "name": "Rani Mukerji",
-          "character": "",
-          "photo": "/t82PAPb2ZGicWvHco72V2XEh0Lo.jpg"
-        },
-        {
-          "name": "Anil Kapoor",
-          "character": "",
-          "photo": "/dwvnpiwg9m2zj0VHzlgzEotFl0G.jpg"
-        },
-        {
-          "name": "Jaideep Ahlawat",
-          "character": "",
-          "photo": "/uILn4y8EWbMdeu71laMsh8zHY0M.jpg"
-        },
-        {
-          "name": "Raghav Juyal",
-          "character": "",
-          "photo": "/ncJa8IBYfDknQLpjeciaQy6dXkH.jpg"
-        }
-      ],
-      "countries": [
-        "IN"
-      ],
-      "release": {
-        "date": "2026-12-24",
-        "type": "Cinema",
-        "where": "CH"
-      },
-      "trailer": "https://www.youtube.com/watch?v=6AEju7_sZxg",
-      "match": 28,
-      "reasons": [
-        "You like Action & Thriller"
       ]
     },
     {
@@ -2940,6 +2638,85 @@
       "reasons": [
         "You like Animation & Family",
         "Starring David Dencik (Clayface)"
+      ]
+    },
+    {
+      "tmdb_id": 1494621,
+      "imdb_id": "tt36578708",
+      "title": "Dada",
+      "original_title": "దాదా",
+      "tagline": "",
+      "overview": "A stylish and uncompromising underworld don aggressively conquers the lawless Mumbai streets, weaponizing his fierce trademark justice to systematically dismantle a lethal corporate criminal syndicate.",
+      "poster": "/uE3exzMcZxMW4ExaeQH4sdUCLnO.jpg",
+      "backdrop": "/oOPV9HZmvVk0VV1BKdNpe5LN5Os.jpg",
+      "runtime": 160,
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "category": "general",
+      "directors": [
+        "Gopichand Malineni"
+      ],
+      "writers": [
+        "Gopichand Malineni",
+        "Sai Madhav Burra",
+        "Ramajogayya Sastry"
+      ],
+      "cast": [
+        {
+          "name": "Nandamuri Balakrishna",
+          "character": "",
+          "photo": "/vOqW5ByakRQOUOn6ipupgioxsM9.jpg"
+        },
+        {
+          "name": "Manchu Manoj",
+          "character": "Ajay Vardhan Kalinga",
+          "photo": "/eNIxi8fVrv97VAhwPFiw6iSU2Y1.jpg"
+        },
+        {
+          "name": "Kajal Aggarwal",
+          "character": "",
+          "photo": "/wDzYjnDRNzyigCPBEwc9gf1hZ0Q.jpg"
+        },
+        {
+          "name": "Samuthirakani",
+          "character": "",
+          "photo": "/z8mU71yAUfVLgKWHorsTIsyQwnt.jpg"
+        },
+        {
+          "name": "R. Sarathkumar",
+          "character": "",
+          "photo": "/z9hCUd4jzSF1WQS4qOCefOcdLwV.jpg"
+        },
+        {
+          "name": "Abhimanyu Singh",
+          "character": "",
+          "photo": "/ucGZIeHvG9SsW9B94InteMyOlpD.jpg"
+        },
+        {
+          "name": "Upendra Limaye",
+          "character": "",
+          "photo": "/vFELR5TiBfc6LkLvI5kC5lpEnHv.jpg"
+        },
+        {
+          "name": "Manish Wadhwa",
+          "character": "",
+          "photo": "/dtYKUHR1kZuOBX2Ud2mEhpnTS3x.jpg"
+        }
+      ],
+      "countries": [
+        "IN"
+      ],
+      "release": {
+        "date": "2026-12-24",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": null,
+      "match": 27,
+      "reasons": [
+        "You like Action & Drama"
       ]
     },
     {
@@ -3041,6 +2818,86 @@
       ]
     },
     {
+      "tmdb_id": 645708,
+      "imdb_id": "tt14697030",
+      "title": "Dragon",
+      "original_title": "డ్రాగన్",
+      "tagline": "",
+      "overview": "Set in 1967 around International Opium Trade by Afghan Trading Company and Golden Trading Company",
+      "poster": "/qKQEdXj8OFqMjj000RmlU7qQHWR.jpg",
+      "backdrop": "/t2hndJt7z8hg2UfUxqy6M1he3x7.jpg",
+      "runtime": null,
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "category": "general",
+      "directors": [
+        "Prashanth Neel"
+      ],
+      "writers": [
+        "Prashanth Neel",
+        "Vikram Kumar Kandimalla",
+        "Divya Thejaswi Pera"
+      ],
+      "cast": [
+        {
+          "name": "N.T. Rama Rao Jr.",
+          "character": "Luger",
+          "photo": "/5ycQgZ3SPUa12bq0yn1jpToBq9X.jpg"
+        },
+        {
+          "name": "Anil Kapoor",
+          "character": "Raghuveer Rathod",
+          "photo": "/dwvnpiwg9m2zj0VHzlgzEotFl0G.jpg"
+        },
+        {
+          "name": "Biju Menon",
+          "character": "Jaleel Rahman",
+          "photo": "/kSnzfoZphQGrnOBH7MfU3HMTKGJ.jpg"
+        },
+        {
+          "name": "Rukmini Vasanth",
+          "character": "",
+          "photo": "/tNK06M8gRSMSiaeD2rYc855YbvF.jpg"
+        },
+        {
+          "name": "Khusbhu Sundar",
+          "character": "",
+          "photo": "/cu6ABz6a7iR1hLlCvBUzDSM2vag.jpg"
+        },
+        {
+          "name": "Guru Somasundaram",
+          "character": "Rao",
+          "photo": "/eqjEcc6LnZI5teGwOrrArAr5vko.jpg"
+        },
+        {
+          "name": "Rajeev Kanakala",
+          "character": "",
+          "photo": "/29Czs1esSU744TOe3ddDzCuCa0g.jpg"
+        },
+        {
+          "name": "Ashutosh Rana",
+          "character": "Dada Sarkar",
+          "photo": "/jFlhAoEP3KGEXO3SXCA4YLM2Goc.jpg"
+        }
+      ],
+      "countries": [
+        "IN"
+      ],
+      "release": {
+        "date": "2027-06-10",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": null,
+      "match": 25,
+      "reasons": [
+        "You like Action & Drama"
+      ]
+    },
+    {
       "tmdb_id": 1340208,
       "imdb_id": "tt33295857",
       "title": "Karōshi",
@@ -3115,6 +2972,169 @@
       "match": 25,
       "reasons": [
         "You like Action & Thriller"
+      ]
+    },
+    {
+      "tmdb_id": 1504729,
+      "imdb_id": "tt37539458",
+      "title": "Athimanoharam",
+      "original_title": "അതിമനോഹരം",
+      "tagline": "",
+      "overview": "Sub-Inspector T. S. Lovelajan and his family navigate the grueling psychological toll of law enforcement as demanding professional duties directly clash with domestic life.",
+      "poster": "/7pu7DK7X1RxwimDee5dNPB2TMrV.jpg",
+      "backdrop": "/tGcLjQm3ZhScvdYIlUSygm3SoIb.jpg",
+      "runtime": 180,
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller",
+        "Action"
+      ],
+      "category": "general",
+      "directors": [
+        "Tharun Moorthy"
+      ],
+      "writers": [
+        "Retheesh Ravi",
+        "Anwar Ali",
+        "B. K. Hari Narayanan"
+      ],
+      "cast": [
+        {
+          "name": "Mohanlal",
+          "character": "T.S. Lovelajan",
+          "photo": "/wvoBULQimwguAGPOHZ8TDoy7jBJ.jpg"
+        },
+        {
+          "name": "Meera Jasmine",
+          "character": "Naicy",
+          "photo": "/8qCDXQY8GuYcy1bEjlUgl8lcap4.jpg"
+        },
+        {
+          "name": "Manoj K Jayan",
+          "character": "",
+          "photo": "/fMab8GC6imzyIzdNncaFRuYGxKj.jpg"
+        },
+        {
+          "name": "Jagadish",
+          "character": "",
+          "photo": "/ml3XX5bWPIdHUPvqhW2MYYZ8H7Y.jpg"
+        },
+        {
+          "name": "Lalu Alex",
+          "character": "",
+          "photo": "/vK4aDoB3W68Ln730mNY9TuYcaTP.jpg"
+        },
+        {
+          "name": "Binu Pappu",
+          "character": "",
+          "photo": "/zDVvCDE3cdxrAqfZ9J0LgqXfJpY.jpg"
+        },
+        {
+          "name": "Bhama Arun",
+          "character": "",
+          "photo": "/tFtpSXaRTddnRDAnQonDjVOIeDX.jpg"
+        },
+        {
+          "name": "Pramod Veliyanad",
+          "character": "",
+          "photo": "/ny9jQwPULaSUesCQBWWherDq7dd.jpg"
+        }
+      ],
+      "countries": [
+        "IN"
+      ],
+      "release": {
+        "date": "2026-12-24",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": null,
+      "match": 25,
+      "reasons": [
+        "You like Action & Drama"
+      ]
+    },
+    {
+      "tmdb_id": 1497464,
+      "imdb_id": "tt26443610",
+      "title": "Gatto",
+      "original_title": "Gatto",
+      "tagline": "This cat's on his last life...",
+      "overview": "After years of maneuvering the canal-ridden, superstitious city of Venice, Italy, a scrappy black cat named Nero begins to question whether he’s lived the right lives. Indebted to Rocco, a ruthless local feline mob boss, Nero finds himself in a quandary and is forced to forge a truly unexpected friendship that may finally lead him to his purpose—unless Venice gets the better of him first.",
+      "poster": "/jNDWZ8hV7LHATIhaA3pDV5iWWcZ.jpg",
+      "backdrop": "/etB2OT0nUknOAPZV7EgbEbt6HJh.jpg",
+      "runtime": null,
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Crime",
+        "Family"
+      ],
+      "category": "animation",
+      "directors": [
+        "Enrico Casarosa"
+      ],
+      "writers": [
+        "Enrico Casarosa",
+        "Tripper Clancy",
+        "Andy Siara"
+      ],
+      "cast": [
+        {
+          "name": "Mark Ruffalo",
+          "character": "Nero (voice)",
+          "photo": "/iYzEb3Aaz294F9QwXjqwNfXjLiG.jpg"
+        },
+        {
+          "name": "Laurence Fishburne",
+          "character": "Rocco (voice)",
+          "photo": "/2GbXERENPpl5MmlqOLlPVaVtifD.jpg"
+        },
+        {
+          "name": "Enrico Casarosa",
+          "character": "Saverio Piccionini (voice)",
+          "photo": "/1Y5cbZQN7fEZcCNCHUANPNfdVQK.jpg"
+        },
+        {
+          "name": "Bianca Babaşa",
+          "character": "Maja (voice)",
+          "photo": null
+        },
+        {
+          "name": "Sherry Cola",
+          "character": "Regina (voice)",
+          "photo": "/fO6t05iJo4gqsTkOgPO1jwF4B4t.jpg"
+        },
+        {
+          "name": "John Turturro",
+          "character": "Capitano Briganti (voice)",
+          "photo": "/6O9W9cJW0kCqMzYeLupV9oH0ftn.jpg"
+        },
+        {
+          "name": "Rumen Sali Shopov",
+          "character": "Papu Janko (voice)",
+          "photo": null
+        },
+        {
+          "name": "Rhys Darby",
+          "character": "Focaccia (voice)",
+          "photo": "/65Zy72IsUjopCkRt0s55Tk68GIm.jpg"
+        }
+      ],
+      "countries": [
+        "US"
+      ],
+      "release": {
+        "date": "2027-03-03",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": "https://www.youtube.com/watch?v=fq7Q-dtIZeM",
+      "match": 24,
+      "reasons": [
+        "You like Animation & Comedy",
+        "Themes: friendship"
       ]
     }
   ]
