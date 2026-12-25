@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T11:27:12.004Z",
+  "generated": "2026-12-25T11:30:32.817Z",
   "horror": [
     {
       "tmdb_id": 60159,
@@ -37,23 +37,6 @@
       ]
     },
     {
-      "tmdb_id": 315011,
-      "title": "Shin Godzilla",
-      "year": "2016",
-      "poster": "/jPNShaWZMpVF0iQ7j1dvTuZLD20.jpg",
-      "genre_ids": [
-        28,
-        878,
-        27
-      ],
-      "vote": 7.263,
-      "score": 3.4526,
-      "because": [
-        "Godzilla Minus Zero",
-        "Godzilla Minus One"
-      ]
-    },
-    {
       "tmdb_id": 39468,
       "title": "Godzilla vs. Megaguirus",
       "year": "2000",
@@ -66,23 +49,6 @@
       ],
       "vote": 6.665,
       "score": 3.333,
-      "because": [
-        "Godzilla Minus Zero",
-        "Godzilla Minus One"
-      ]
-    },
-    {
-      "tmdb_id": 340382,
-      "title": "Attack on Titan II: End of the World",
-      "year": "2015",
-      "poster": "/l9cJ5PKEkVJb6YUCiURtcMbTQ5D.jpg",
-      "genre_ids": [
-        27,
-        878,
-        28
-      ],
-      "vote": 6.363,
-      "score": 3.2726,
       "because": [
         "Godzilla Minus Zero",
         "Godzilla Minus One"
@@ -128,8 +94,8 @@
         27,
         878
       ],
-      "vote": 7.6,
-      "score": 1.76,
+      "vote": 7.601,
+      "score": 1.7601,
       "because": [
         "The Conjuring"
       ]
@@ -143,8 +109,8 @@
         27,
         53
       ],
-      "vote": 7.494,
-      "score": 1.7494,
+      "vote": 7.493,
+      "score": 1.7493,
       "because": [
         "The Conjuring"
       ]
@@ -220,26 +186,10 @@
       "genre_ids": [
         27
       ],
-      "vote": 6.941,
-      "score": 1.6941,
+      "vote": 6.939,
+      "score": 1.6939,
       "because": [
         "The Conjuring"
-      ]
-    },
-    {
-      "tmdb_id": 9599,
-      "title": "The Blob",
-      "year": "1988",
-      "poster": "/n6nT4SMY6fLozm7AuGySpXUmjry.jpg",
-      "genre_ids": [
-        27,
-        878,
-        53
-      ],
-      "vote": 6.9,
-      "score": 1.69,
-      "because": [
-        "Resident Evil"
       ]
     },
     {
@@ -259,35 +209,19 @@
       ]
     },
     {
-      "tmdb_id": 72190,
-      "title": "World War Z",
-      "year": "2013",
-      "poster": "/aCnVdvExw6UWSeQfr0tUH3jr4qG.jpg",
+      "tmdb_id": 9599,
+      "title": "The Blob",
+      "year": "1988",
+      "poster": "/n6nT4SMY6fLozm7AuGySpXUmjry.jpg",
       "genre_ids": [
-        28,
         27,
-        878
+        878,
+        53
       ],
-      "vote": 6.857,
-      "score": 1.6857,
+      "vote": 6.879,
+      "score": 1.6879,
       "because": [
         "Resident Evil"
-      ]
-    },
-    {
-      "tmdb_id": 39464,
-      "title": "Godzilla vs. Hedorah",
-      "year": "1971",
-      "poster": "/sy9k4VKud71zhY4a7kaq9flptw.jpg",
-      "genre_ids": [
-        878,
-        28,
-        27
-      ],
-      "vote": 6.833,
-      "score": 1.6833,
-      "because": [
-        "Godzilla Minus Zero"
       ]
     },
     {
@@ -319,6 +253,67 @@
       "score": 1.6687,
       "because": [
         "Resident Evil"
+      ]
+    },
+    {
+      "tmdb_id": 3160,
+      "title": "Frankenstein Conquers the World",
+      "year": "1965",
+      "poster": "/wXzG32nsY6i8mMslXGrsHMOZla9.jpg",
+      "genre_ids": [
+        27,
+        878,
+        28
+      ],
+      "vote": 6.65,
+      "score": 1.665,
+      "because": [
+        "Godzilla Minus One"
+      ]
+    },
+    {
+      "tmdb_id": 709631,
+      "title": "Cobweb",
+      "year": "2023",
+      "poster": "/cGXFosYUHYjjdKrOmA0bbjvzhKz.jpg",
+      "genre_ids": [
+        27
+      ],
+      "vote": 6.409,
+      "score": 1.6409,
+      "because": [
+        "The Conjuring"
+      ]
+    },
+    {
+      "tmdb_id": 1141182,
+      "title": "Die Alone",
+      "year": "2024",
+      "poster": "/dQdIj2OYELhLzECWONY932wGRxA.jpg",
+      "genre_ids": [
+        27,
+        53,
+        878
+      ],
+      "vote": 6.4,
+      "score": 1.6400000000000001,
+      "because": [
+        "Resident Evil"
+      ]
+    },
+    {
+      "tmdb_id": 345911,
+      "title": "Lights Out",
+      "year": "2016",
+      "poster": "/AjZXonSbqC3LdSr8xCUzMiQksrM.jpg",
+      "genre_ids": [
+        27,
+        9648
+      ],
+      "vote": 6.387,
+      "score": 1.6387,
+      "because": [
+        "The Conjuring"
       ]
     }
   ],
@@ -362,6 +357,23 @@
       ]
     },
     {
+      "tmdb_id": 449574,
+      "title": "Godzilla: Planet of the Monsters",
+      "year": "2017",
+      "poster": "/hAuZ7g6TqDLv5fOqXIPgYRguOkm.jpg",
+      "genre_ids": [
+        16,
+        28,
+        878
+      ],
+      "vote": 6.4,
+      "score": 3.2800000000000002,
+      "because": [
+        "Godzilla Minus Zero",
+        "Godzilla Minus One"
+      ]
+    },
+    {
       "tmdb_id": 324857,
       "title": "Spider-Man: Into the Spider-Verse",
       "year": "2018",
@@ -389,10 +401,27 @@
         12,
         878
       ],
-      "vote": 8.342,
-      "score": 1.8342,
+      "vote": 8.343,
+      "score": 1.8343,
       "because": [
         "Spider-Man: Beyond the Spider-Verse"
+      ]
+    },
+    {
+      "tmdb_id": 698687,
+      "title": "Transformers One",
+      "year": "2024",
+      "poster": "/iRCgqpdVE4wyLQvGYU3ZP7pAtUc.jpg",
+      "genre_ids": [
+        16,
+        878,
+        12,
+        10751
+      ],
+      "vote": 7.975,
+      "score": 1.7974999999999999,
+      "because": [
+        "Sonic the Hedgehog 4"
       ]
     },
     {
@@ -457,8 +486,8 @@
         28,
         80
       ],
-      "vote": 7.324,
-      "score": 1.7324,
+      "vote": 7.323,
+      "score": 1.7323,
       "because": [
         "Spider-Man: Beyond the Spider-Verse"
       ]
@@ -494,24 +523,6 @@
       "score": 1.7119,
       "because": [
         "Avengers: Doomsday"
-      ]
-    },
-    {
-      "tmdb_id": 979296,
-      "title": "Sonic Drone Home",
-      "year": "2022",
-      "poster": "/rnzJdIllWDn5SB1EhGPclSXLRDt.jpg",
-      "genre_ids": [
-        28,
-        10751,
-        35,
-        878,
-        16
-      ],
-      "vote": 7.1,
-      "score": 1.71,
-      "because": [
-        "Sonic the Hedgehog 4"
       ]
     },
     {
@@ -645,49 +656,14 @@
         878,
         35
       ],
-      "vote": 6.079,
-      "score": 1.6078999999999999,
-      "because": [
-        "Sonic the Hedgehog 4"
-      ]
-    },
-    {
-      "tmdb_id": 136793,
-      "title": "Dino Time",
-      "year": "2012",
-      "poster": "/pzOkddFfLexWtTozMMvPDUNe0AK.jpg",
-      "genre_ids": [
-        16,
-        12,
-        35,
-        10751
-      ],
-      "vote": 6,
-      "score": 1.6,
+      "vote": 6.066,
+      "score": 1.6066,
       "because": [
         "Sonic the Hedgehog 4"
       ]
     }
   ],
   "general": [
-    {
-      "tmdb_id": 141052,
-      "title": "Justice League",
-      "year": "2017",
-      "poster": "/eifGNCSDuxJeS1loAXil5bIGgvC.jpg",
-      "genre_ids": [
-        28,
-        12,
-        878
-      ],
-      "vote": 6.059,
-      "score": 4.8218,
-      "because": [
-        "Spider-Man: Brand New Day",
-        "Avengers: Doomsday",
-        "The Hunger Games: Sunrise on the Reaping"
-      ]
-    },
     {
       "tmdb_id": 447365,
       "title": "Guardians of the Galaxy Vol. 3",
@@ -765,11 +741,28 @@
         12,
         878
       ],
-      "vote": 6.568,
-      "score": 3.3137,
+      "vote": 6.6,
+      "score": 3.32,
       "because": [
         "Spider-Man: Brand New Day",
         "Spider-Man: Beyond the Spider-Verse"
+      ]
+    },
+    {
+      "tmdb_id": 246655,
+      "title": "X-Men: Apocalypse",
+      "year": "2016",
+      "poster": "/ikA8UhYdTGpqbatFa93nIf6noSr.jpg",
+      "genre_ids": [
+        878,
+        14,
+        28
+      ],
+      "vote": 6.532,
+      "score": 3.3064,
+      "because": [
+        "Spider-Man: Brand New Day",
+        "Avengers: Doomsday"
       ]
     },
     {
@@ -824,22 +817,6 @@
       ]
     },
     {
-      "tmdb_id": 299536,
-      "title": "Avengers: Infinity War",
-      "year": "2018",
-      "poster": "/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
-      "genre_ids": [
-        12,
-        28,
-        878
-      ],
-      "vote": 8.246,
-      "score": 1.8246,
-      "because": [
-        "Avengers: Doomsday"
-      ]
-    },
-    {
       "tmdb_id": 299534,
       "title": "Avengers: Endgame",
       "year": "2019",
@@ -851,6 +828,22 @@
       ],
       "vote": 8.245,
       "score": 1.8245,
+      "because": [
+        "Avengers: Doomsday"
+      ]
+    },
+    {
+      "tmdb_id": 299536,
+      "title": "Avengers: Infinity War",
+      "year": "2018",
+      "poster": "/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
+      "genre_ids": [
+        12,
+        28,
+        878
+      ],
+      "vote": 8.2,
+      "score": 1.8199999999999998,
       "because": [
         "Avengers: Doomsday"
       ]
@@ -872,6 +865,22 @@
       ]
     },
     {
+      "tmdb_id": 24428,
+      "title": "The Avengers",
+      "year": "2012",
+      "poster": "/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg",
+      "genre_ids": [
+        878,
+        28,
+        12
+      ],
+      "vote": 8.089,
+      "score": 1.8089,
+      "because": [
+        "Spider-Man: Brand New Day"
+      ]
+    },
+    {
       "tmdb_id": 634649,
       "title": "Spider-Man: No Way Home",
       "year": "2021",
@@ -881,8 +890,8 @@
         12,
         878
       ],
-      "vote": 7.941,
-      "score": 1.7941,
+      "vote": 7.942,
+      "score": 1.7942,
       "because": [
         "Spider-Man: Brand New Day"
       ]
@@ -895,8 +904,8 @@
       "genre_ids": [
         99
       ],
-      "vote": 7.821,
-      "score": 1.7821,
+      "vote": 7.824,
+      "score": 1.7824,
       "because": [
         "You Can See Everything"
       ]
@@ -912,8 +921,8 @@
         10749,
         12
       ],
-      "vote": 7.714,
-      "score": 1.7714,
+      "vote": 7.713,
+      "score": 1.7713,
       "because": [
         "Wildwood"
       ]
@@ -967,23 +976,6 @@
       ]
     },
     {
-      "tmdb_id": 939243,
-      "title": "Sonic the Hedgehog 3",
-      "year": "2024",
-      "poster": "/d8Ryb8AunYAuycVKDp5HpdWPKgC.jpg",
-      "genre_ids": [
-        28,
-        878,
-        35,
-        10751
-      ],
-      "vote": 7.582,
-      "score": 1.7582,
-      "because": [
-        "Sonic the Hedgehog 4"
-      ]
-    },
-    {
       "tmdb_id": 57158,
       "title": "The Hobbit: The Desolation of Smaug",
       "year": "2013",
@@ -993,8 +985,8 @@
         12,
         28
       ],
-      "vote": 7.58,
-      "score": 1.758,
+      "vote": 7.6,
+      "score": 1.76,
       "because": [
         "Wildwood"
       ]
@@ -1029,9 +1021,9 @@
         10765,
         80
       ],
-      "vote": 8.495,
+      "vote": 8.496,
       "media": "tv",
-      "score": 1.8495,
+      "score": 1.8496000000000001,
       "because": [
         "Fool Night"
       ]
@@ -1047,9 +1039,9 @@
         18,
         10765
       ],
-      "vote": 8.278,
+      "vote": 8.3,
       "media": "tv",
-      "score": 1.8278,
+      "score": 1.83,
       "because": [
         "Spirit Circle"
       ]
@@ -1072,22 +1064,6 @@
       ]
     },
     {
-      "tmdb_id": 69500,
-      "title": "Natsume's Book of Friends",
-      "year": "2008",
-      "poster": "/6iIoK9LEM92hBEZD3aVQVCWeaRC.jpg",
-      "genre_ids": [
-        16,
-        10765
-      ],
-      "vote": 8.152,
-      "media": "tv",
-      "score": 1.8152,
-      "because": [
-        "Spirit Circle"
-      ]
-    },
-    {
       "tmdb_id": 46195,
       "title": "Monogatari",
       "year": "2009",
@@ -1098,9 +1074,9 @@
         18,
         9648
       ],
-      "vote": 8.075,
+      "vote": 8.1,
       "media": "tv",
-      "score": 1.8074999999999999,
+      "score": 1.81,
       "because": [
         "Spirit Circle"
       ]
@@ -1115,9 +1091,26 @@
         10759,
         10765
       ],
-      "vote": 8.051,
+      "vote": 8.1,
       "media": "tv",
-      "score": 1.8051,
+      "score": 1.81,
+      "because": [
+        "Fool Night"
+      ]
+    },
+    {
+      "tmdb_id": 78102,
+      "title": "Steins;Gate 0",
+      "year": "2018",
+      "poster": "/4ztfZujsNN0c66OkE4ZKFQ0ZQTf.jpg",
+      "genre_ids": [
+        10765,
+        16,
+        18
+      ],
+      "vote": 8.099,
+      "media": "tv",
+      "score": 1.8099,
       "because": [
         "Fool Night"
       ]
@@ -1133,28 +1126,11 @@
         9648,
         80
       ],
-      "vote": 7.831,
+      "vote": 7.841,
       "media": "tv",
-      "score": 1.7831000000000001,
+      "score": 1.7841,
       "because": [
         "Fool Night"
-      ]
-    },
-    {
-      "tmdb_id": 196285,
-      "title": "Farming Life in Another World",
-      "year": "2023",
-      "poster": "/n8rforZjHAB9uxqbwy7g6EdertA.jpg",
-      "genre_ids": [
-        16,
-        35,
-        10765
-      ],
-      "vote": 7.7,
-      "media": "tv",
-      "score": 1.77,
-      "because": [
-        "Spirit Circle"
       ]
     },
     {
@@ -1186,29 +1162,11 @@
         10765,
         9648
       ],
-      "vote": 7.588,
+      "vote": 7.586,
       "media": "tv",
-      "score": 1.7588,
+      "score": 1.7586,
       "because": [
         "Spirit Circle"
-      ]
-    },
-    {
-      "tmdb_id": 110642,
-      "title": "RESIDENT EVIL: Infinite Darkness",
-      "year": "2021",
-      "poster": "/wWwTjKER5a8LRUGHrw86VU0gUy1.jpg",
-      "genre_ids": [
-        16,
-        18,
-        10759,
-        10765
-      ],
-      "vote": 7.5,
-      "media": "tv",
-      "score": 1.75,
-      "because": [
-        "Fool Night"
       ]
     },
     {
@@ -1230,6 +1188,41 @@
       ]
     },
     {
+      "tmdb_id": 65956,
+      "title": "The Morose Mononokean",
+      "year": "2016",
+      "poster": "/spX0QB8smjL2P7CDcVamnsIj5CD.jpg",
+      "genre_ids": [
+        16,
+        35,
+        10765
+      ],
+      "vote": 7.419,
+      "media": "tv",
+      "score": 1.7419,
+      "because": [
+        "Spirit Circle"
+      ]
+    },
+    {
+      "tmdb_id": 205743,
+      "title": "No Longer Allowed in Another World",
+      "year": "2024",
+      "poster": "/mKOeQuH7BRrd6Fu4Exx2r0rJF5b.jpg",
+      "genre_ids": [
+        16,
+        35,
+        18,
+        10765
+      ],
+      "vote": 7.2,
+      "media": "tv",
+      "score": 1.72,
+      "because": [
+        "Spirit Circle"
+      ]
+    },
+    {
       "tmdb_id": 42716,
       "title": "My-Otome",
       "year": "2005",
@@ -1247,19 +1240,19 @@
       ]
     },
     {
-      "tmdb_id": 205743,
-      "title": "No Longer Allowed in Another World",
-      "year": "2024",
-      "poster": "/mKOeQuH7BRrd6Fu4Exx2r0rJF5b.jpg",
+      "tmdb_id": 209604,
+      "title": "Tearmoon Empire",
+      "year": "2023",
+      "poster": "/ukaAsrpMczWl2AP7l27uYwdunvB.jpg",
       "genre_ids": [
         16,
         35,
         18,
         10765
       ],
-      "vote": 7.18,
+      "vote": 7.1,
       "media": "tv",
-      "score": 1.718,
+      "score": 1.71,
       "because": [
         "Spirit Circle"
       ]
@@ -1272,24 +1265,6 @@
       "genre_ids": [
         16,
         10759,
-        10765
-      ],
-      "vote": 7.1,
-      "media": "tv",
-      "score": 1.71,
-      "because": [
-        "Spirit Circle"
-      ]
-    },
-    {
-      "tmdb_id": 209604,
-      "title": "Tearmoon Empire",
-      "year": "2023",
-      "poster": "/ukaAsrpMczWl2AP7l27uYwdunvB.jpg",
-      "genre_ids": [
-        16,
-        35,
-        18,
         10765
       ],
       "vote": 7.1,
@@ -1318,18 +1293,19 @@
       ]
     },
     {
-      "tmdb_id": 12634,
-      "title": "Blue Seed",
+      "tmdb_id": 21733,
+      "title": "Macross Plus",
       "year": "1994",
-      "poster": "/xYigwpjKqbhEHDs8c1mlygs7vxQ.jpg",
+      "poster": "/tiGA38Um3IqBbyylUwy8iqAzFto.jpg",
       "genre_ids": [
         16,
+        10765,
         10759,
-        10765
+        18
       ],
-      "vote": 7,
+      "vote": 7.1,
       "media": "tv",
-      "score": 1.7,
+      "score": 1.71,
       "because": [
         "Fool Night"
       ]
@@ -1344,11 +1320,28 @@
         10759,
         10765
       ],
-      "vote": 6.804,
+      "vote": 6.8,
       "media": "tv",
-      "score": 1.6804000000000001,
+      "score": 1.68,
       "because": [
         "Spirit Circle"
+      ]
+    },
+    {
+      "tmdb_id": 214587,
+      "title": "Bye Bye, Earth",
+      "year": "2024",
+      "poster": "/iuo2jor1Hya3bT1imNxEScgoh5o.jpg",
+      "genre_ids": [
+        16,
+        10765,
+        10759
+      ],
+      "vote": 6.8,
+      "media": "tv",
+      "score": 1.68,
+      "because": [
+        "Fool Night"
       ]
     }
   ]
