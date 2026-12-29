@@ -1,6 +1,6 @@
 {
   "home_country": "CH",
-  "generated": "2026-12-28T13:03:26.948Z",
+  "generated": "2026-12-29T12:29:54.498Z",
   "movies": [
     {
       "tmdb_id": 1417668,
@@ -237,7 +237,7 @@
         "where": "World"
       },
       "trailer": "https://www.youtube.com/watch?v=a20LtkPALYM",
-      "match": 62,
+      "match": 63,
       "reasons": [
         "You like Action & Adventure",
         "Starring Idris Elba (Sonic the Hedgehog 4)",
@@ -311,7 +311,7 @@
         "where": "World"
       },
       "trailer": null,
-      "match": 62,
+      "match": 61,
       "reasons": [
         "You like Adventure & Family",
         "Starring Jason Momoa (Dune: Part Three)",
@@ -392,88 +392,6 @@
       ]
     },
     {
-      "tmdb_id": 1718699,
-      "imdb_id": "tt43609247",
-      "title": "Not Alone",
-      "original_title": "Not Alone",
-      "tagline": "Some connections are out of this world.",
-      "overview": "While preparing for a revolutionary space launch, Joe, an introverted rocket mechanic, and Fran, a brilliant astro-botanist, spark an unexpected romance—only for three runaway aliens to crash-land in Joe’s home, looking for a ride back to the stars.",
-      "poster": "/rcTPOhSlqNd30fdVJPjfc6X6nx1.jpg",
-      "backdrop": "/pu9qQUWDfWdp50Cy6sz9Apd9K7P.jpg",
-      "runtime": null,
-      "genres": [
-        "Animation",
-        "Science Fiction",
-        "Comedy",
-        "Romance",
-        "Family"
-      ],
-      "category": "animation",
-      "directors": [
-        "Eric Guillon",
-        "Claire Dodgson",
-        "Jonathan del Val"
-      ],
-      "writers": [],
-      "cast": [
-        {
-          "name": "Timothée Chalamet",
-          "character": "Joe (voice)",
-          "photo": "/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg"
-        },
-        {
-          "name": "Selena Gomez",
-          "character": "Fran (voice)",
-          "photo": "/fLjGtchxniZtAxnZsFzDn2lsWmY.jpg"
-        },
-        {
-          "name": "Rob Brydon",
-          "character": "Dunk (voice)",
-          "photo": "/xoKLZVwzaUgTUEvPX4vymXpC1fU.jpg"
-        },
-        {
-          "name": "Diane Morgan",
-          "character": "Welly (voice)",
-          "photo": "/46Mdcr9ycOaLCKApoj101Cx1c1S.jpg"
-        },
-        {
-          "name": "Jamie Demetriou",
-          "character": "Shirm (voice)",
-          "photo": "/txvWmokZ7KytXO1Ke1GEWoAQ9to.jpg"
-        },
-        {
-          "name": "Brett Goldstein",
-          "character": "Officer Zandro (voice)",
-          "photo": "/xYdFNE7EkncE8uiPJzT3RrkqcAQ.jpg"
-        },
-        {
-          "name": "Allison Janney",
-          "character": "(voice)",
-          "photo": "/AnpevvFjyFPRL3vDGo7o1Woina1.jpg"
-        },
-        {
-          "name": "Lamorne Morris",
-          "character": "(voice)",
-          "photo": "/9qPDnMsF7JbYSSn1K9yryFBmmXl.jpg"
-        }
-      ],
-      "countries": [
-        "US"
-      ],
-      "release": {
-        "date": "2027-04-14",
-        "type": "Cinema",
-        "where": "CH"
-      },
-      "trailer": "https://www.youtube.com/watch?v=pBfsgvaLN0M",
-      "match": 58,
-      "reasons": [
-        "You like Science Fiction & Animation",
-        "Starring Timothée Chalamet (Dune: Part Two)",
-        "Themes: space"
-      ]
-    },
-    {
       "tmdb_id": 1288438,
       "imdb_id": "tt32561550",
       "title": "Godzilla x Kong: Supernova",
@@ -550,6 +468,88 @@
       "reasons": [
         "You like Science Fiction & Action",
         "Themes: sequel"
+      ]
+    },
+    {
+      "tmdb_id": 1718699,
+      "imdb_id": "tt43609247",
+      "title": "Not Alone",
+      "original_title": "Not Alone",
+      "tagline": "Some connections are out of this world.",
+      "overview": "While preparing for a revolutionary space launch, Joe, an introverted rocket mechanic, and Fran, a brilliant astro-botanist, spark an unexpected romance—only for three runaway aliens to crash-land in Joe’s home, looking for a ride back to the stars.",
+      "poster": "/rcTPOhSlqNd30fdVJPjfc6X6nx1.jpg",
+      "backdrop": "/pu9qQUWDfWdp50Cy6sz9Apd9K7P.jpg",
+      "runtime": null,
+      "genres": [
+        "Animation",
+        "Science Fiction",
+        "Comedy",
+        "Romance",
+        "Family"
+      ],
+      "category": "animation",
+      "directors": [
+        "Eric Guillon",
+        "Claire Dodgson",
+        "Jonathan del Val"
+      ],
+      "writers": [],
+      "cast": [
+        {
+          "name": "Timothée Chalamet",
+          "character": "Joe (voice)",
+          "photo": "/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg"
+        },
+        {
+          "name": "Selena Gomez",
+          "character": "Fran (voice)",
+          "photo": "/fLjGtchxniZtAxnZsFzDn2lsWmY.jpg"
+        },
+        {
+          "name": "Rob Brydon",
+          "character": "Dunk (voice)",
+          "photo": "/xoKLZVwzaUgTUEvPX4vymXpC1fU.jpg"
+        },
+        {
+          "name": "Diane Morgan",
+          "character": "Welly (voice)",
+          "photo": "/46Mdcr9ycOaLCKApoj101Cx1c1S.jpg"
+        },
+        {
+          "name": "Jamie Demetriou",
+          "character": "Shirm (voice)",
+          "photo": "/txvWmokZ7KytXO1Ke1GEWoAQ9to.jpg"
+        },
+        {
+          "name": "Brett Goldstein",
+          "character": "Officer Zandro (voice)",
+          "photo": "/xYdFNE7EkncE8uiPJzT3RrkqcAQ.jpg"
+        },
+        {
+          "name": "Allison Janney",
+          "character": "(voice)",
+          "photo": "/AnpevvFjyFPRL3vDGo7o1Woina1.jpg"
+        },
+        {
+          "name": "Lamorne Morris",
+          "character": "(voice)",
+          "photo": "/9qPDnMsF7JbYSSn1K9yryFBmmXl.jpg"
+        }
+      ],
+      "countries": [
+        "US"
+      ],
+      "release": {
+        "date": "2027-04-14",
+        "type": "Cinema",
+        "where": "CH"
+      },
+      "trailer": "https://www.youtube.com/watch?v=pBfsgvaLN0M",
+      "match": 57,
+      "reasons": [
+        "You like Science Fiction & Animation",
+        "Starring Timothée Chalamet (Dune: Part Two)",
+        "Themes: space"
       ]
     },
     {
@@ -712,91 +712,10 @@
         "where": "World"
       },
       "trailer": null,
-      "match": 55,
+      "match": 56,
       "reasons": [
         "You like Science Fiction & Action",
         "Themes: based on novel or book"
-      ]
-    },
-    {
-      "tmdb_id": 1177369,
-      "imdb_id": "tt29873948",
-      "title": "The Legend of Zelda",
-      "original_title": "The Legend of Zelda",
-      "tagline": "Wisdom. Power. Courage.",
-      "overview": "A live-action adaptation of Nintendo's Legend of Zelda video game series.",
-      "poster": "/9qA9JEwEKbnkLuy03uPiRUpdHZ.jpg",
-      "backdrop": "/aquTdNuaS2wHOl7FPLMIRTOpIGg.jpg",
-      "runtime": null,
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy"
-      ],
-      "category": "general",
-      "directors": [
-        "Wes Ball"
-      ],
-      "writers": [
-        "T.S. Nowlin",
-        "Derek Connolly"
-      ],
-      "cast": [
-        {
-          "name": "Benjamin Evan Ainsworth",
-          "character": "Link",
-          "photo": "/y3AxpGZ2RkBIZmguo3DUH9jh64i.jpg"
-        },
-        {
-          "name": "Bo Bragason",
-          "character": "Princess Zelda",
-          "photo": "/vJzgeYUitRuSigGVs4adJuoYaV2.jpg"
-        },
-        {
-          "name": "Uli Latukefu",
-          "character": "Ganondorf",
-          "photo": "/m0wqEqbNrWkZ5vh6EZKliu86wgY.jpg"
-        },
-        {
-          "name": "Dichen Lachman",
-          "character": "Impa",
-          "photo": "/ySRHqthzU1gcEhV5rt7awZCzcwd.jpg"
-        },
-        {
-          "name": "Simon Helberg",
-          "character": "Beedle",
-          "photo": "/zGrQSfQEw0vO6otWdSXiBHfwv7S.jpg"
-        },
-        {
-          "name": "Sam Neill",
-          "character": "King Rhoam",
-          "photo": "/iIfuxalf37xUayuGyK0zG7z6WEZ.jpg"
-        },
-        {
-          "name": "Yvonne Strahovski",
-          "character": "",
-          "photo": "/giUmbTd2Kw5BSWHHSFLgVjJqIGl.jpg"
-        },
-        {
-          "name": "Lydia Peckham",
-          "character": "",
-          "photo": "/tcBJklZSsP2JuQIYataJHW3pJXE.jpg"
-        }
-      ],
-      "countries": [
-        "JP",
-        "US"
-      ],
-      "release": {
-        "date": "2027-04-28",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": "https://www.youtube.com/watch?v=yW3DHx51x-o",
-      "match": 55,
-      "reasons": [
-        "You like Action & Adventure",
-        "Themes: hero, magic, villain"
       ]
     },
     {
@@ -873,13 +792,94 @@
         "where": "World"
       },
       "trailer": null,
-      "match": 54,
+      "match": 55,
       "reasons": [
         "You like Animation & Drama",
         "Starring Natsuki Hanae (Demon Slayer: Kimetsu no Yaiba Infinity Castle)",
         "Starring Miyu Irino (Spirited Away)",
         "Starring Yoshimasa Hosoya (Demon Slayer: Kimetsu no Yaiba Infinity Castle)",
         "Themes: sequel, based on manga, shounen"
+      ]
+    },
+    {
+      "tmdb_id": 1177369,
+      "imdb_id": "tt29873948",
+      "title": "The Legend of Zelda",
+      "original_title": "The Legend of Zelda",
+      "tagline": "Wisdom. Power. Courage.",
+      "overview": "A live-action adaptation of the video game franchise. ‘The Legend of Zelda’ follows Link, a young warrior destined to protect the magical kingdom of Hyrule from the forces of darkness. The land is under threat from Ganon, a ruthless warlord who seeks the Triforce—an ancient relic said to grant limitless power. To stop him, Link must embark on a perilous journey, battling monstrous creatures, exploring treacherous dungeons, and solving intricate puzzles to uncover sacred artifacts that can aid him in his quest.",
+      "poster": "/9qA9JEwEKbnkLuy03uPiRUpdHZ.jpg",
+      "backdrop": "/aquTdNuaS2wHOl7FPLMIRTOpIGg.jpg",
+      "runtime": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "category": "general",
+      "directors": [
+        "Wes Ball"
+      ],
+      "writers": [
+        "T.S. Nowlin",
+        "Derek Connolly"
+      ],
+      "cast": [
+        {
+          "name": "Benjamin Evan Ainsworth",
+          "character": "Link",
+          "photo": "/y3AxpGZ2RkBIZmguo3DUH9jh64i.jpg"
+        },
+        {
+          "name": "Bo Bragason",
+          "character": "Princess Zelda",
+          "photo": "/vJzgeYUitRuSigGVs4adJuoYaV2.jpg"
+        },
+        {
+          "name": "Uli Latukefu",
+          "character": "Ganondorf",
+          "photo": "/m0wqEqbNrWkZ5vh6EZKliu86wgY.jpg"
+        },
+        {
+          "name": "Dichen Lachman",
+          "character": "Impa",
+          "photo": "/yLrpMHBNtuUAu3M9EjaYHnn5EEY.jpg"
+        },
+        {
+          "name": "Simon Helberg",
+          "character": "Beedle",
+          "photo": "/zGrQSfQEw0vO6otWdSXiBHfwv7S.jpg"
+        },
+        {
+          "name": "Sam Neill",
+          "character": "King Rhoam",
+          "photo": "/iIfuxalf37xUayuGyK0zG7z6WEZ.jpg"
+        },
+        {
+          "name": "Yvonne Strahovski",
+          "character": "",
+          "photo": "/giUmbTd2Kw5BSWHHSFLgVjJqIGl.jpg"
+        },
+        {
+          "name": "Lydia Peckham",
+          "character": "",
+          "photo": "/tcBJklZSsP2JuQIYataJHW3pJXE.jpg"
+        }
+      ],
+      "countries": [
+        "JP",
+        "US"
+      ],
+      "release": {
+        "date": "2027-04-28",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": "https://www.youtube.com/watch?v=yW3DHx51x-o",
+      "match": 54,
+      "reasons": [
+        "You like Action & Adventure",
+        "Themes: hero, magic, villain"
       ]
     },
     {
@@ -959,89 +959,10 @@
         "where": "World"
       },
       "trailer": "https://www.youtube.com/watch?v=_WJ7rBaAC_Y",
-      "match": 52,
+      "match": 53,
       "reasons": [
         "You like Science Fiction & Adventure",
         "Themes: friendship, monster, rescue mission"
-      ]
-    },
-    {
-      "tmdb_id": 1633794,
-      "imdb_id": "tt39382762",
-      "title": "Patlabor EZY File 3",
-      "original_title": "機動警察パトレイバー EZY　File 3",
-      "tagline": "",
-      "overview": "The third of a 3-part theatrical series taking place in 2036, 38 years after the events of Patlabor on Television and The New Files.",
-      "poster": "/dUI22PVdHqYyvN8K8eRR5tzkGNb.jpg",
-      "backdrop": "/rN32BMzoVjWdDZEAwgvafWTITml.jpg",
-      "runtime": 48,
-      "genres": [
-        "Animation",
-        "Science Fiction",
-        "Action"
-      ],
-      "category": "animation",
-      "directors": [
-        "Kozo Kaiho"
-      ],
-      "writers": [
-        "Kazunori Ito"
-      ],
-      "cast": [
-        {
-          "name": "Sumire Uesaka",
-          "character": "Towa Kuga (voice)",
-          "photo": "/83ErGFJ9ArGhd6VifYSwKnLnyk8.jpg"
-        },
-        {
-          "name": "Kikunosuke Toya",
-          "character": "Kippei Atori (voice)",
-          "photo": "/tSAHe7tjN7luUD1Tx5yPSCuCnuD.jpg"
-        },
-        {
-          "name": "Ami Koshimizu",
-          "character": "Saki Hirata (voice)",
-          "photo": "/e5sU0stGjTMtFoj0jjHH7OFUqYC.jpg"
-        },
-        {
-          "name": "Chikahiro Kobayashi",
-          "character": "Akihiko Hazama (voice)",
-          "photo": "/dD0xdWLQubyRKAnI3rWpeV35XxD.jpg"
-        },
-        {
-          "name": "Setsuji Sato",
-          "character": "Yūta Yanai (voice)",
-          "photo": "/hBY5SAWLpkZXoaXhG6ukHgIeova.jpg"
-        },
-        {
-          "name": "Yume Matsumura",
-          "character": "Hachikuma Yuzuki (voice)",
-          "photo": "/9ESc1NdsTl3hKdbjUwqa3IQy6tI.jpg"
-        },
-        {
-          "name": "Megumi Hayashibara",
-          "character": "Kimika Saeki (voice)",
-          "photo": "/3Alm4pmBIxpeeh0Sdippxdbkpne.jpg"
-        },
-        {
-          "name": "Kaori Nazuka",
-          "character": "Kaoru Mitarai (voice)",
-          "photo": "/cIMS99s6jpgGBbMnih8gx9hLPFi.jpg"
-        }
-      ],
-      "countries": [
-        "JP"
-      ],
-      "release": {
-        "date": "2027-03-05",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": null,
-      "match": 50,
-      "reasons": [
-        "You like Science Fiction & Action",
-        "Themes: anime"
       ]
     },
     {
@@ -1297,7 +1218,7 @@
       "original_title": "The Exorcist: Martyrs",
       "tagline": "Darkness must be hunted.",
       "overview": "Thirteen years ago, New York City detective Julie Miller ended the terror reign of satanic serial killer Father Sunday. The case made her a hero, and she has thrown herself into her work ever since. Now a new killer scrawls her name in an altar boy's blood on the walls of a church crypt, dragging her back into the darkness she believed she had buried with him.",
-      "poster": "/po4sBLwLy5gFmJaVWumsOf3KU5a.jpg",
+      "poster": "/i3kvS445sWWIhuxgXywPuUcsoP0.jpg",
       "backdrop": "/sxQeWzikY9ybw2VRhPXcPz2ng76.jpg",
       "runtime": null,
       "genres": [
@@ -1588,7 +1509,7 @@
         "where": "World"
       },
       "trailer": "https://www.youtube.com/watch?v=JIhs4ubu4LM",
-      "match": 41,
+      "match": 42,
       "reasons": [
         "You like Action & Adventure"
       ]
@@ -1674,6 +1595,84 @@
       ]
     },
     {
+      "tmdb_id": 1384758,
+      "imdb_id": "tt34512981",
+      "title": "Ice Age: Boiling Point",
+      "original_title": "Ice Age: Boiling Point",
+      "tagline": "Coming in hot.",
+      "overview": "A dinosaur-and-lava-filled madcap adventure takes Manny, Sid, Diego, Ellie, Buck, acorn-obsessed Scrat – this time joined by Baby Scrat and the enormous Jurassic Scrat – and the rest of the herd to visit never before-seen corners of the treacherous Lost World.",
+      "poster": "/h90ZGL00jrbCIwRoQJ86xN8Wdov.jpg",
+      "backdrop": "/pJfMliqzzVzTU634zpYDMfYNX6c.jpg",
+      "runtime": 88,
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Family",
+        "Comedy"
+      ],
+      "category": "animation",
+      "directors": [
+        "John Donkin"
+      ],
+      "writers": [],
+      "cast": [
+        {
+          "name": "Ray Romano",
+          "character": "Manny (voice)",
+          "photo": "/zWT03QvuVYySlrjmHCojKrNYjoC.jpg"
+        },
+        {
+          "name": "John Leguizamo",
+          "character": "Sid (voice)",
+          "photo": "/kwYCdxTlDh9zauUCg4mp2XTCQTw.jpg"
+        },
+        {
+          "name": "Denis Leary",
+          "character": "Diego (voice)",
+          "photo": "/ph4hP11V1GpiOegnSklflqdo62G.jpg"
+        },
+        {
+          "name": "Simon Pegg",
+          "character": "Buck (voice)",
+          "photo": "/jw8bEEoTOithyNf0qxu4Zt1yaKp.jpg"
+        },
+        {
+          "name": "Dana Owens",
+          "character": "Ellie (voice)",
+          "photo": "/AeNoPcSWTsl1mOxiyXAKjVnzrwl.jpg"
+        },
+        {
+          "name": "Ashley Park",
+          "character": "Zee (voice)",
+          "photo": "/4svlSinyW4IAapax4uk9oEdvPZR.jpg"
+        },
+        {
+          "name": "Josh Peck",
+          "character": "Eddie (voice)",
+          "photo": "/qoapD8slSdb550o1JEoepv1SvT0.jpg"
+        },
+        {
+          "name": "Vincent Tong",
+          "character": "Crash (voice)",
+          "photo": "/594ku7Ilei1EI1FtxgnrEzG2Nr0.jpg"
+        }
+      ],
+      "countries": [
+        "US"
+      ],
+      "release": {
+        "date": "2027-01-28",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": "https://www.youtube.com/watch?v=uYtay82EPfk",
+      "match": 41,
+      "reasons": [
+        "You like Adventure & Animation",
+        "Themes: sequel, snow"
+      ]
+    },
+    {
       "tmdb_id": 1324923,
       "imdb_id": "tt36495786",
       "title": "A Quiet Place Part III",
@@ -1746,88 +1745,88 @@
         "where": "World"
       },
       "trailer": null,
-      "match": 41,
+      "match": 40,
       "reasons": [
         "You like Science Fiction & Horror",
         "Themes: sequel"
       ]
     },
     {
-      "tmdb_id": 1384758,
-      "imdb_id": "tt34512981",
-      "title": "Ice Age: Boiling Point",
-      "original_title": "Ice Age: Boiling Point",
-      "tagline": "Coming in hot.",
-      "overview": "A dinosaur-and-lava-filled madcap adventure takes Manny, Sid, Diego, Ellie, Buck, acorn-obsessed Scrat – this time joined by Baby Scrat and the enormous Jurassic Scrat – and the rest of the herd to visit never before-seen corners of the treacherous Lost World.",
-      "poster": "/h90ZGL00jrbCIwRoQJ86xN8Wdov.jpg",
-      "backdrop": "/nTPXdweuKyYcNyFpyumEY1pCWvX.jpg",
-      "runtime": 88,
+      "tmdb_id": 1290379,
+      "imdb_id": "tt32367444",
+      "title": "Road House 2",
+      "original_title": "Road House 2",
+      "tagline": "",
+      "overview": "When a former lover's desperate plea sends him across the globe to track down his former mentor — her father — Dalton is pulled into a lethal underground tournament where the only rule is survival.",
+      "poster": "/9De4Y41RcC4xMrqj5u86CQInSCz.jpg",
+      "backdrop": "/kb2qV80l71WaXv9P70Aax1Hje9w.jpg",
+      "runtime": 100,
       "genres": [
-        "Adventure",
-        "Animation",
-        "Family",
-        "Comedy"
+        "Action"
       ],
-      "category": "animation",
+      "category": "general",
       "directors": [
-        "John Donkin"
+        "Ilya Naishuller"
       ],
-      "writers": [],
+      "writers": [
+        "Will Beall",
+        "R. Lance Hill"
+      ],
       "cast": [
         {
-          "name": "Ray Romano",
-          "character": "Manny (voice)",
-          "photo": "/zWT03QvuVYySlrjmHCojKrNYjoC.jpg"
+          "name": "Jake Gyllenhaal",
+          "character": "Dalton",
+          "photo": "/ct2Gh2sJSxd4yaMrSsqSt1HpIC3.jpg"
         },
         {
-          "name": "John Leguizamo",
-          "character": "Sid (voice)",
-          "photo": "/kwYCdxTlDh9zauUCg4mp2XTCQTw.jpg"
+          "name": "Dave Bautista",
+          "character": "",
+          "photo": "/snk6JiXOOoRjPtHU5VMoy6qbd32.jpg"
         },
         {
-          "name": "Denis Leary",
-          "character": "Diego (voice)",
-          "photo": "/ph4hP11V1GpiOegnSklflqdo62G.jpg"
+          "name": "Leila George",
+          "character": "Jessie",
+          "photo": "/s46DMiPDGSMq6qad5TL8mG5qfdy.jpg"
         },
         {
-          "name": "Simon Pegg",
-          "character": "Buck (voice)",
-          "photo": "/jw8bEEoTOithyNf0qxu4Zt1yaKp.jpg"
+          "name": "Aldis Hodge",
+          "character": "",
+          "photo": "/enDU0pemco1mFxxdLKUzWakC6sk.jpg"
         },
         {
-          "name": "Dana Owens",
-          "character": "Ellie (voice)",
-          "photo": "/AeNoPcSWTsl1mOxiyXAKjVnzrwl.jpg"
+          "name": "Peter Sarsgaard",
+          "character": "",
+          "photo": "/5UANyM4co2nwYPgSEmGeNlZRm7V.jpg"
         },
         {
-          "name": "Ashley Park",
-          "character": "Zee (voice)",
-          "photo": "/4svlSinyW4IAapax4uk9oEdvPZR.jpg"
+          "name": "Rob Delaney",
+          "character": "",
+          "photo": "/xirfT1znRkkughLiPemKu3NhkKQ.jpg"
         },
         {
-          "name": "Josh Peck",
-          "character": "Eddie (voice)",
-          "photo": "/qoapD8slSdb550o1JEoepv1SvT0.jpg"
+          "name": "Andrew Bachelor",
+          "character": "",
+          "photo": "/dReXjimiVOydELw2ASQwRcStkbo.jpg"
         },
         {
-          "name": "Vincent Tong",
-          "character": "Crash (voice)",
-          "photo": "/594ku7Ilei1EI1FtxgnrEzG2Nr0.jpg"
+          "name": "Iko Uwais",
+          "character": "",
+          "photo": "/9WngJ2lOCy3UczLv3L2JRZvX0UM.jpg"
         }
       ],
       "countries": [
         "US"
       ],
       "release": {
-        "date": "2027-01-28",
+        "date": "2027-03-31",
         "type": "Release",
         "where": "World"
       },
-      "trailer": "https://www.youtube.com/watch?v=uYtay82EPfk",
-      "match": 41,
+      "trailer": null,
+      "match": 39,
       "reasons": [
-        "You like Adventure & Animation",
-        "Themes: sequel, snow"
+        "You like Action",
+        "Themes: sequel, reboot"
       ]
     },
     {
@@ -1982,7 +1981,7 @@
         "type": "Release",
         "where": "World"
       },
-      "trailer": "https://www.youtube.com/watch?v=4uzj1c_PFMM",
+      "trailer": "https://www.youtube.com/watch?v=zNjDByVZ2LM",
       "match": 37,
       "reasons": [
         "You like Horror & Comedy",
@@ -2069,76 +2068,6 @@
       ]
     },
     {
-      "tmdb_id": 920167,
-      "imdb_id": "tt31970593",
-      "title": "Witch on the Holy Night",
-      "original_title": "魔法使いの夜",
-      "tagline": "",
-      "overview": "Aoko Aozaki, an ordinary high school girl, is actually a Magician who lives in the modern world...though she is still only an apprentice. As she spends her days living alongside her housemate, Alice Kuonji, striving to become a full-fledged Magician...she meets a boy, beginning of one young girl's story — the tale of a Witch.",
-      "poster": "/iJtcWNvcTPgfzJP1k0U7fbQ1HDZ.jpg",
-      "backdrop": "/eTs5EnaQtnMDfwawMFDoVZLs7Fp.jpg",
-      "runtime": null,
-      "genres": [
-        "Animation",
-        "Fantasy",
-        "Drama"
-      ],
-      "category": "animation",
-      "directors": [
-        "Hikaru Kondou",
-        "Masaru Takeuchi"
-      ],
-      "writers": [
-        "Kinoko Nasu"
-      ],
-      "cast": [
-        {
-          "name": "Haruka Tomatsu",
-          "character": "Aoko Aozaki (voice)",
-          "photo": "/geVvuA2zMGE5xzfc20aDelJSelu.jpg"
-        },
-        {
-          "name": "Kana Hanazawa",
-          "character": "Alice Kuonji (voice)",
-          "photo": "/mXdG6dBVQPJE7c1bnN72DHigP6F.jpg"
-        },
-        {
-          "name": "Yusuke Kobayashi",
-          "character": "Sojuro Shizuki (voice)",
-          "photo": "/y4ukKDSobZJNuB4H3k89hkrKCDC.jpg"
-        },
-        {
-          "name": "Shohei Kajikawa",
-          "character": "Housuke Kinomi (voice)",
-          "photo": "/yZccGkTo1lgdnDzBAH94B3i6ig5.jpg"
-        },
-        {
-          "name": "Chika Anzai",
-          "character": "Kojika Kumari (voice)",
-          "photo": "/lk3Az9O67qrXR69rctwDDHWqi9d.jpg"
-        },
-        {
-          "name": "Toshinari Fukamachi",
-          "character": "Tobimaru Tsukiji (voice)",
-          "photo": "/o7BCrhWApisvlVSsb9JAVVCNW5M.jpg"
-        }
-      ],
-      "countries": [
-        "JP"
-      ],
-      "release": {
-        "date": "2027-01-26",
-        "type": "Cinema",
-        "where": "CH"
-      },
-      "trailer": "https://www.youtube.com/watch?v=r0YiGg2e15Q",
-      "match": 36,
-      "reasons": [
-        "You like Animation & Fantasy",
-        "Themes: witch, magic, supernatural"
-      ]
-    },
-    {
       "tmdb_id": 1520592,
       "imdb_id": "tt33085567",
       "title": "River",
@@ -2213,7 +2142,77 @@
       "match": 36,
       "reasons": [
         "You like Horror & Thriller",
-        "Themes: survival, family, survival horror"
+        "Themes: survival, murder, family"
+      ]
+    },
+    {
+      "tmdb_id": 920167,
+      "imdb_id": "tt31970593",
+      "title": "Witch on the Holy Night",
+      "original_title": "魔法使いの夜",
+      "tagline": "",
+      "overview": "Aoko Aozaki, an ordinary high school girl, is actually a Magician who lives in the modern world...though she is still only an apprentice. As she spends her days living alongside her housemate, Alice Kuonji, striving to become a full-fledged Magician...she meets a boy, beginning of one young girl's story — the tale of a Witch.",
+      "poster": "/iJtcWNvcTPgfzJP1k0U7fbQ1HDZ.jpg",
+      "backdrop": "/eTs5EnaQtnMDfwawMFDoVZLs7Fp.jpg",
+      "runtime": null,
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Drama"
+      ],
+      "category": "animation",
+      "directors": [
+        "Hikaru Kondou",
+        "Masaru Takeuchi"
+      ],
+      "writers": [
+        "Kinoko Nasu"
+      ],
+      "cast": [
+        {
+          "name": "Haruka Tomatsu",
+          "character": "Aoko Aozaki (voice)",
+          "photo": "/geVvuA2zMGE5xzfc20aDelJSelu.jpg"
+        },
+        {
+          "name": "Kana Hanazawa",
+          "character": "Alice Kuonji (voice)",
+          "photo": "/mXdG6dBVQPJE7c1bnN72DHigP6F.jpg"
+        },
+        {
+          "name": "Yusuke Kobayashi",
+          "character": "Sojuro Shizuki (voice)",
+          "photo": "/y4ukKDSobZJNuB4H3k89hkrKCDC.jpg"
+        },
+        {
+          "name": "Shohei Kajikawa",
+          "character": "Housuke Kinomi (voice)",
+          "photo": "/yZccGkTo1lgdnDzBAH94B3i6ig5.jpg"
+        },
+        {
+          "name": "Chika Anzai",
+          "character": "Kojika Kumari (voice)",
+          "photo": "/lk3Az9O67qrXR69rctwDDHWqi9d.jpg"
+        },
+        {
+          "name": "Toshinari Fukamachi",
+          "character": "Tobimaru Tsukiji (voice)",
+          "photo": "/o7BCrhWApisvlVSsb9JAVVCNW5M.jpg"
+        }
+      ],
+      "countries": [
+        "JP"
+      ],
+      "release": {
+        "date": "2027-01-26",
+        "type": "Cinema",
+        "where": "CH"
+      },
+      "trailer": "https://www.youtube.com/watch?v=r0YiGg2e15Q",
+      "match": 36,
+      "reasons": [
+        "You like Animation & Fantasy",
+        "Themes: witch, magic, supernatural"
       ]
     },
     {
@@ -2379,90 +2378,6 @@
       ]
     },
     {
-      "tmdb_id": 1195803,
-      "imdb_id": "tt29611136",
-      "title": "Wicker",
-      "original_title": "Wicker",
-      "tagline": "Marriage material.",
-      "overview": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
-      "poster": "/1LLAI48AJwlWOd6IE6La0OXieBt.jpg",
-      "backdrop": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
-      "runtime": 105,
-      "genres": [
-        "Romance",
-        "Fantasy",
-        "Comedy"
-      ],
-      "category": "general",
-      "directors": [
-        "Alex Huston Fischer",
-        "Eleanor Wilson"
-      ],
-      "writers": [
-        "Ursula Wills-Jones",
-        "Alex Huston Fischer",
-        "Eleanor Wilson"
-      ],
-      "cast": [
-        {
-          "name": "Olivia Colman",
-          "character": "The Fisherwoman / Voice of the Wicker Woman (voice)",
-          "photo": "/lawJUdbLb1YW0niaYjiVGR9IBG8.jpg"
-        },
-        {
-          "name": "Alexander Skarsgård",
-          "character": "The Wicker Husband",
-          "photo": "/yOzQcgu2y1ABr7azSCRqFxBMFdq.jpg"
-        },
-        {
-          "name": "Peter Dinklage",
-          "character": "The Basketmaker",
-          "photo": "/9CAd7wr8QZyIN0E7nm8v1B6WkGn.jpg"
-        },
-        {
-          "name": "Elizabeth Debicki",
-          "character": "The Tailor's Wife",
-          "photo": "/rQfaJSFkOWDrANc1G6liK9O4wy3.jpg"
-        },
-        {
-          "name": "Marli Siu",
-          "character": "The Bottlewasher's Wife",
-          "photo": "/pNi3TfnnJuDz25m93Nr2AKIYV4R.jpg"
-        },
-        {
-          "name": "Nabhaan Rizwan",
-          "character": "The Tailor",
-          "photo": "/ljDpNmRnx9Mxe6DZbOMVZlGVXAN.jpg"
-        },
-        {
-          "name": "Richard E. Grant",
-          "character": "The Doctor",
-          "photo": "/92oaBntIXhndCxUXaGywUyILIIE.jpg"
-        },
-        {
-          "name": "Phil Daniels",
-          "character": "The Butcher",
-          "photo": "/6yNFNjo3cWEcuAUrl0CNQnAnQ5M.jpg"
-        }
-      ],
-      "countries": [
-        "GB",
-        "US"
-      ],
-      "release": {
-        "date": "2027-02-11",
-        "type": "Cinema",
-        "where": "CH"
-      },
-      "trailer": "https://www.youtube.com/watch?v=kA9NfV4pM_Q",
-      "match": 35,
-      "reasons": [
-        "You like Fantasy & Comedy",
-        "Starring Richard E. Grant (Wildwood)",
-        "Themes: based on novel or book, satirical"
-      ]
-    },
-    {
       "tmdb_id": 1442761,
       "imdb_id": "tt37360759",
       "title": "Slayground",
@@ -2539,6 +2454,47 @@
       "reasons": [
         "You like Action & Thriller",
         "Themes: detective, halloween"
+      ]
+    },
+    {
+      "tmdb_id": 1804909,
+      "imdb_id": null,
+      "title": "Alone on the Torre",
+      "original_title": "Alone on the Torre",
+      "tagline": "Colin Haley attempts a solo winter ascent of Cerro Torre",
+      "overview": "Elite alpinist Colin Haley lays everything on the line in a legendary winter solo push on Cerro Torre – one of Patagonia’s most iconic and unforgiving peaks",
+      "poster": "/d3RtDRYa5YIpBKvTCSwe1gmZIBm.jpg",
+      "backdrop": "/qO9hdKAxtwQ80cJraFL9LgZi0kE.jpg",
+      "runtime": null,
+      "genres": [
+        "Documentary",
+        "Adventure"
+      ],
+      "category": "general",
+      "directors": [
+        "Ty Lekki"
+      ],
+      "writers": [],
+      "cast": [
+        {
+          "name": "Colin Haley",
+          "character": "self",
+          "photo": "/aqJw5M4qVPmVxVctZGQuZuJb0qB.jpg"
+        }
+      ],
+      "countries": [
+        "US"
+      ],
+      "release": {
+        "date": "2027-01-15",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": "https://www.youtube.com/watch?v=KJ345dGPHJk",
+      "match": 32,
+      "reasons": [
+        "You like Adventure & Documentary",
+        "Themes: winter, snow"
       ]
     },
     {
@@ -2623,206 +2579,6 @@
       ]
     },
     {
-      "tmdb_id": 1150369,
-      "imdb_id": "tt36963968",
-      "title": "John Rambo",
-      "original_title": "John Rambo",
-      "tagline": "",
-      "overview": "The origin story of a young John Rambo during the Vietnam War.",
-      "poster": "/nNgeEw5b9cc1UFTEyLhlAQT3UG9.jpg",
-      "backdrop": "/2VpOfOcSTrMOM1dr1uoVXgJAsuj.jpg",
-      "runtime": null,
-      "genres": [
-        "Action",
-        "Drama",
-        "Thriller"
-      ],
-      "category": "general",
-      "directors": [
-        "Jalmari Helander"
-      ],
-      "writers": [
-        "David Morrell",
-        "Rory Haines",
-        "Sohrab Noshirvani"
-      ],
-      "cast": [
-        {
-          "name": "Noah Centineo",
-          "character": "John Rambo",
-          "photo": "/p1bcst401RyxfDGykx2iQLI7CV5.jpg"
-        },
-        {
-          "name": "David Harbour",
-          "character": "Major Trautman",
-          "photo": "/qMFtMWlYVtFVyBoBhX5IoA5sN5a.jpg"
-        },
-        {
-          "name": "Yao",
-          "character": "",
-          "photo": "/hRMKy14F6zvDnwM3nRGOCVMTDmQ.jpg"
-        },
-        {
-          "name": "Jason Tobin",
-          "character": "",
-          "photo": "/bXYxZkchxjozc8gPiImMOouG2ZA.jpg"
-        },
-        {
-          "name": "Quincy Isaiah",
-          "character": "",
-          "photo": "/szlTbGRFRTo0Mx9jtwXGqcGrZhP.jpg"
-        },
-        {
-          "name": "Jefferson White",
-          "character": "",
-          "photo": "/8QSrhrWpqTBGJN3rfijXCvmOcb5.jpg"
-        },
-        {
-          "name": "Tayme Thapthimthong",
-          "character": "",
-          "photo": "/Aq9AHZ7wSRFbdPZnPOupAAAHUnV.jpg"
-        },
-        {
-          "name": "James Franco",
-          "character": "",
-          "photo": "/bjmAntHGiibLZixH8nTNVBzaFQn.jpg"
-        }
-      ],
-      "countries": [
-        "US"
-      ],
-      "release": {
-        "date": "2027-06-03",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": null,
-      "match": 31,
-      "reasons": [
-        "You like Action & Drama",
-        "Themes: prequel"
-      ]
-    },
-    {
-      "tmdb_id": 1804909,
-      "imdb_id": null,
-      "title": "Alone on the Torre",
-      "original_title": "Alone on the Torre",
-      "tagline": "Colin Haley attempts a solo winter ascent of Cerro Torre",
-      "overview": "Elite alpinist Colin Haley lays everything on the line in a legendary winter solo push on Cerro Torre – one of Patagonia’s most iconic and unforgiving peaks",
-      "poster": "/d3RtDRYa5YIpBKvTCSwe1gmZIBm.jpg",
-      "backdrop": "/qO9hdKAxtwQ80cJraFL9LgZi0kE.jpg",
-      "runtime": null,
-      "genres": [
-        "Documentary",
-        "Adventure"
-      ],
-      "category": "general",
-      "directors": [
-        "Ty Lekki"
-      ],
-      "writers": [],
-      "cast": [
-        {
-          "name": "Colin Haley",
-          "character": "self",
-          "photo": "/aqJw5M4qVPmVxVctZGQuZuJb0qB.jpg"
-        }
-      ],
-      "countries": [
-        "US"
-      ],
-      "release": {
-        "date": "2027-01-15",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": "https://www.youtube.com/watch?v=KJ345dGPHJk",
-      "match": 31,
-      "reasons": [
-        "You like Adventure & Documentary",
-        "Themes: winter, snow"
-      ]
-    },
-    {
-      "tmdb_id": 1573054,
-      "imdb_id": "tt38492840",
-      "title": "Play House",
-      "original_title": "Play House",
-      "tagline": "Watch your nightmares come true.",
-      "overview": "While renovating a dilapidated house to win back his ex, a man discovers VHS tapes of an unaired children’s show that begins to invade his life and threaten his chance at reconciliation.",
-      "poster": "/fXdWxbQkAP50WBfyjZ1dpfBKXy6.jpg",
-      "backdrop": "/adokp1PQlFPXc3uCNC7MHtZ6yNS.jpg",
-      "runtime": 85,
-      "genres": [
-        "Horror"
-      ],
-      "category": "horror",
-      "directors": [
-        "Nicolas Curcio"
-      ],
-      "writers": [
-        "Kirby Gladstein",
-        "Nicolas Curcio"
-      ],
-      "cast": [
-        {
-          "name": "Will Harrison",
-          "character": "Elliot",
-          "photo": "/cBVQp3Q0nFl5dmeGVQJQYHImRkw.jpg"
-        },
-        {
-          "name": "Jessica Sula",
-          "character": "Cath",
-          "photo": "/2lLET7EhRy98ad5Mgc9jMk4Sb0S.jpg"
-        },
-        {
-          "name": "Jordan Gonzalez",
-          "character": "Alden",
-          "photo": "/i5GZ3xQ9kAHhUBRA0LDvnzok5dk.jpg"
-        },
-        {
-          "name": "James Urbaniak",
-          "character": "Mr. Morton",
-          "photo": "/7KUK2x6OI5XdPX5xrYAo9hxL49Z.jpg"
-        },
-        {
-          "name": "Nina Millin",
-          "character": "Dawn",
-          "photo": "/9zvP4oAr8sZ8BJBIc1RCwMEwhJe.jpg"
-        },
-        {
-          "name": "Kevin Keppy",
-          "character": "Melting Morton",
-          "photo": "/52KbtEvQylLmtfGpqFZW3jXme6Y.jpg"
-        },
-        {
-          "name": "Koda Zephyr",
-          "character": "Zombie Zeke / Grinner",
-          "photo": null
-        },
-        {
-          "name": "Chloe Cleary",
-          "character": "Shelley Skeleton / Buttons",
-          "photo": null
-        }
-      ],
-      "countries": [
-        "US"
-      ],
-      "release": {
-        "date": "2027-04-02",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": "https://www.youtube.com/watch?v=UYVF-4ZTXFw",
-      "match": 31,
-      "reasons": [
-        "You like Horror",
-        "Themes: supernatural, haunted house"
-      ]
-    },
-    {
       "tmdb_id": 1378760,
       "imdb_id": "tt34346117",
       "title": "Painter",
@@ -2898,6 +2654,163 @@
       "reasons": [
         "You like Action & Thriller",
         "Themes: rescue mission"
+      ]
+    },
+    {
+      "tmdb_id": 1321883,
+      "imdb_id": "tt33042320",
+      "title": "In a Violent Nature: Part 2",
+      "original_title": "In a Violent Nature: Part 2",
+      "tagline": "",
+      "overview": "Johnny heads to a summer camp, where he crosses paths with a young, outcast camper who is forced to spend the night with his counselor sister and her friends at their annual end-of-season party",
+      "poster": "/scxO00Kj3JglUyKYODEywmRM9fx.jpg",
+      "backdrop": "/frLRY2G4Xe6FkHJst1iH5jxsPXN.jpg",
+      "runtime": 88,
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "category": "horror",
+      "directors": [
+        "Nate Wilson",
+        "Chris Nash"
+      ],
+      "writers": [
+        "Chris Nash"
+      ],
+      "cast": [
+        {
+          "name": "Ry Barrett",
+          "character": "Johnny",
+          "photo": "/eDAKEhyBrFCU7nQOhQD8lySuJL4.jpg"
+        },
+        {
+          "name": "Lucas Nguyen",
+          "character": "Alex",
+          "photo": null
+        },
+        {
+          "name": "Olivia Scriven",
+          "character": "",
+          "photo": "/wQ5rN3mtg2yoIra3RPcR6P0lFKJ.jpg"
+        },
+        {
+          "name": "Laurie Babin",
+          "character": "",
+          "photo": "/bOcGYjSu9sMGoeOgWN2Rjwrlylo.jpg"
+        },
+        {
+          "name": "Fionn Laird",
+          "character": "",
+          "photo": "/rkXhob9jRnLsFJk04qSKi4og2rN.jpg"
+        },
+        {
+          "name": "Donald MacLean Jr.",
+          "character": "",
+          "photo": "/jYRYxYOADVOeDGtMHmkJiAXxLMq.jpg"
+        },
+        {
+          "name": "Evan Marsh",
+          "character": "",
+          "photo": "/abEhV2v27waWWOVt328tD5o9P0C.jpg"
+        },
+        {
+          "name": "Sienna Star",
+          "character": "Rachel",
+          "photo": null
+        }
+      ],
+      "countries": [
+        "CA"
+      ],
+      "release": {
+        "date": "2027-02-12",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": "https://www.youtube.com/watch?v=1nnW2jBOZEs",
+      "match": 30,
+      "reasons": [
+        "You like Horror & Thriller",
+        "Themes: sequel, murder"
+      ]
+    },
+    {
+      "tmdb_id": 1573054,
+      "imdb_id": "tt38492840",
+      "title": "Play House",
+      "original_title": "Play House",
+      "tagline": "Watch your nightmares come true.",
+      "overview": "While renovating a dilapidated house to win back his ex, a man discovers VHS tapes of an unaired children’s show that begins to invade his life and threaten his chance at reconciliation.",
+      "poster": "/fXdWxbQkAP50WBfyjZ1dpfBKXy6.jpg",
+      "backdrop": "/adokp1PQlFPXc3uCNC7MHtZ6yNS.jpg",
+      "runtime": 85,
+      "genres": [
+        "Horror"
+      ],
+      "category": "horror",
+      "directors": [
+        "Nicolas Curcio"
+      ],
+      "writers": [
+        "Kirby Gladstein",
+        "Nicolas Curcio"
+      ],
+      "cast": [
+        {
+          "name": "Will Harrison",
+          "character": "Elliot",
+          "photo": "/cBVQp3Q0nFl5dmeGVQJQYHImRkw.jpg"
+        },
+        {
+          "name": "Jessica Sula",
+          "character": "Cath",
+          "photo": "/2lLET7EhRy98ad5Mgc9jMk4Sb0S.jpg"
+        },
+        {
+          "name": "Jordan Gonzalez",
+          "character": "Alden",
+          "photo": "/i5GZ3xQ9kAHhUBRA0LDvnzok5dk.jpg"
+        },
+        {
+          "name": "James Urbaniak",
+          "character": "Mr. Morton",
+          "photo": "/7KUK2x6OI5XdPX5xrYAo9hxL49Z.jpg"
+        },
+        {
+          "name": "Nina Millin",
+          "character": "Dawn",
+          "photo": "/9zvP4oAr8sZ8BJBIc1RCwMEwhJe.jpg"
+        },
+        {
+          "name": "Kevin Keppy",
+          "character": "Melting Morton",
+          "photo": "/52KbtEvQylLmtfGpqFZW3jXme6Y.jpg"
+        },
+        {
+          "name": "Koda Zephyr",
+          "character": "Zombie Zeke / Grinner",
+          "photo": null
+        },
+        {
+          "name": "Chloe Cleary",
+          "character": "Shelley Skeleton / Buttons",
+          "photo": null
+        }
+      ],
+      "countries": [
+        "US"
+      ],
+      "release": {
+        "date": "2027-04-02",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": "https://www.youtube.com/watch?v=UYVF-4ZTXFw",
+      "match": 30,
+      "reasons": [
+        "You like Horror",
+        "Themes: supernatural, haunted house"
       ]
     },
     {
@@ -2979,6 +2892,90 @@
       ]
     },
     {
+      "tmdb_id": 1195803,
+      "imdb_id": "tt29611136",
+      "title": "Wicker",
+      "original_title": "Wicker",
+      "tagline": "Marriage material.",
+      "overview": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
+      "poster": "/1LLAI48AJwlWOd6IE6La0OXieBt.jpg",
+      "backdrop": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
+      "runtime": 105,
+      "genres": [
+        "Romance",
+        "Fantasy",
+        "Comedy"
+      ],
+      "category": "general",
+      "directors": [
+        "Eleanor Wilson",
+        "Alex Huston Fischer"
+      ],
+      "writers": [
+        "Ursula Wills-Jones",
+        "Alex Huston Fischer",
+        "Eleanor Wilson"
+      ],
+      "cast": [
+        {
+          "name": "Olivia Colman",
+          "character": "The Fisherwoman / Wicker Woman (voice)",
+          "photo": "/lawJUdbLb1YW0niaYjiVGR9IBG8.jpg"
+        },
+        {
+          "name": "Alexander Skarsgård",
+          "character": "The Wicker Husband",
+          "photo": "/yOzQcgu2y1ABr7azSCRqFxBMFdq.jpg"
+        },
+        {
+          "name": "Peter Dinklage",
+          "character": "The Basketmaker",
+          "photo": "/9CAd7wr8QZyIN0E7nm8v1B6WkGn.jpg"
+        },
+        {
+          "name": "Elizabeth Debicki",
+          "character": "The Tailor's Wife",
+          "photo": "/rQfaJSFkOWDrANc1G6liK9O4wy3.jpg"
+        },
+        {
+          "name": "Marli Siu",
+          "character": "The Bottlewasher's Wife",
+          "photo": "/pNi3TfnnJuDz25m93Nr2AKIYV4R.jpg"
+        },
+        {
+          "name": "Nabhaan Rizwan",
+          "character": "The Tailor",
+          "photo": "/ljDpNmRnx9Mxe6DZbOMVZlGVXAN.jpg"
+        },
+        {
+          "name": "Richard E. Grant",
+          "character": "The Doctor",
+          "photo": "/92oaBntIXhndCxUXaGywUyILIIE.jpg"
+        },
+        {
+          "name": "Phil Daniels",
+          "character": "The Butcher",
+          "photo": "/6yNFNjo3cWEcuAUrl0CNQnAnQ5M.jpg"
+        }
+      ],
+      "countries": [
+        "GB",
+        "US"
+      ],
+      "release": {
+        "date": "2027-02-11",
+        "type": "Cinema",
+        "where": "CH"
+      },
+      "trailer": "https://www.youtube.com/watch?v=kA9NfV4pM_Q",
+      "match": 30,
+      "reasons": [
+        "You like Fantasy & Comedy",
+        "Starring Richard E. Grant (Wildwood)",
+        "Themes: based on novel or book"
+      ]
+    },
+    {
       "tmdb_id": 1619315,
       "imdb_id": "tt48284343",
       "title": "Medalist Movie",
@@ -2997,8 +2994,8 @@
         "Yasutaka Yamamoto"
       ],
       "writers": [
-        "Tsurumaikada",
-        "Jukki Hanada"
+        "Jukki Hanada",
+        "Tsurumaikada"
       ],
       "cast": [
         {
@@ -3058,84 +3055,82 @@
       ]
     },
     {
-      "tmdb_id": 1828176,
-      "imdb_id": "tt53331930",
-      "title": "Detective Conan: The Two Great Detectives",
-      "original_title": "名探偵コナン ふたりの名探偵",
+      "tmdb_id": 1569292,
+      "imdb_id": "tt39089126",
+      "title": "Monster",
+      "original_title": "Monster",
       "tagline": "",
-      "overview": "The 31st installment in the Detective Conan film series. Plot TBA.",
-      "poster": "/t2XZoNXSCqST96iZbrH8LGzidSq.jpg",
-      "backdrop": "/gvzk4ccS3vicAqwBhNfoQcBbvnL.jpg",
+      "overview": "A man embarks on a mission of vengeance after his mother is murdered, navigating personal loss and emotional struggles while pursuing those responsible.",
+      "poster": "/pPpShlVLrOS0I6YF1wuED4UjHJX.jpg",
+      "backdrop": "/4CGm2teSUfT8lt64WNpW6LcpYze.jpg",
       "runtime": null,
       "genres": [
-        "Animation",
-        "Mystery",
-        "Crime",
-        "Romance"
+        "Action",
+        "Drama"
       ],
-      "category": "animation",
+      "category": "general",
       "directors": [
-        "Yuzuru Tachikawa"
+        "Vamshi Paidipally"
       ],
       "writers": [
-        "Yuzuru Tachikawa",
-        "Gosho Aoyama"
+        "Vamshi Paidipally",
+        "Ahishor Solomon",
+        "Hari"
       ],
       "cast": [
         {
-          "name": "Minami Takayama",
-          "character": "Conan Edogawa (voice)",
-          "photo": "/4Gunxt2UWnAX74ZoXKtqK2rI0e.jpg"
+          "name": "Salman Khan",
+          "character": "",
+          "photo": "/gxKwCCcs777HzsXRpdGsBV87pXn.jpg"
         },
         {
-          "name": "Kappei Yamaguchi",
-          "character": "Shinichi Kudo (voice)",
-          "photo": "/mJyxKRZxLv9D7LH5KcNSkjSKYOB.jpg"
+          "name": "Nayanthara",
+          "character": "",
+          "photo": "/sYUzvjsSsqeOgBblSzda6ZwwbEa.jpg"
         },
         {
-          "name": "Akemi Okamura",
-          "character": "Ran Mouri (voice)",
-          "photo": "/qEwVfsrA23SCzRZMSlghw2sHctQ.jpg"
+          "name": "Paresh Rawal",
+          "character": "",
+          "photo": "/xFVHMvDC8s4Ab2sLXrdVxMxZ33b.jpg"
         },
         {
-          "name": "Rikiya Koyama",
-          "character": "Kogoro Mouri (voice)",
-          "photo": "/hsZm87BORLpzhaycBaWOD5xpjVC.jpg"
+          "name": "Rajpal Yadav",
+          "character": "",
+          "photo": "/aJJAU9EPiiXRsWDuy60mXE8U6lT.jpg"
         },
         {
-          "name": "Megumi Hayashibara",
-          "character": "Ai Haibara (voice)",
-          "photo": "/3Alm4pmBIxpeeh0Sdippxdbkpne.jpg"
+          "name": "Arvind Swamy",
+          "character": "",
+          "photo": "/axg3WBjcK5j6YrstPtPdDKUJ0y2.jpg"
         },
         {
-          "name": "Ikue Otani",
-          "character": "Mitsuhiko Tsuburaya (voice)",
-          "photo": "/my8LBLQ4MsK4hRz1PAATIqtieaI.jpg"
+          "name": "Jackie Shroff",
+          "character": "",
+          "photo": "/1UNJypgEyuihUW2avLLVYj76jie.jpg"
         },
         {
-          "name": "Wataru Takagi",
-          "character": "Wataru Takagi / Genta Kojima (voice)",
-          "photo": "/amccLvyTl5JP7T9F05BojgQedNw.jpg"
+          "name": "Rahul Dev",
+          "character": "",
+          "photo": "/e4v690w2cgoGzRTyIit7E23DrFA.jpg"
         },
         {
-          "name": "Naoko Matsui",
-          "character": "Sonoko Suzuki (voice)",
-          "photo": "/xtBpoWzP90fY2od1Y90D83mMZ2G.jpg"
+          "name": "Abhimanyu Singh",
+          "character": "",
+          "photo": "/ucGZIeHvG9SsW9B94InteMyOlpD.jpg"
         }
       ],
       "countries": [
-        "JP"
+        "IN"
       ],
       "release": {
-        "date": "2027-04-16",
+        "date": "2027-05-27",
         "type": "Release",
         "where": "World"
       },
       "trailer": null,
-      "match": 28,
+      "match": 27,
       "reasons": [
-        "You like Animation & Mystery",
-        "Themes: detective, based on manga, anime"
+        "You like Action & Drama"
       ]
     }
   ]

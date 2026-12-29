@@ -1,6 +1,19 @@
 {
   "alerts": [
     {
+      "kind": "first-anywhere",
+      "text": "🎬 \"Spirit Circle\" is now legally available in 35 countries (AR, AT, AU, BE, BR, CA, CH, CL)",
+      "imdb_id": "tt50591156",
+      "date": "2026-12-29T12:29:38.970Z"
+    },
+    {
+      "kind": "home",
+      "text": "🇨🇭 \"Spirit Circle\" new in CH: Crunchyroll Amazon Channel (stream)",
+      "link": "https://www.themoviedb.org/tv/341099-supirittosakuru/watch?locale=CH",
+      "imdb_id": "tt50591156",
+      "date": "2026-12-29T12:29:38.970Z"
+    },
+    {
       "kind": "home",
       "text": "🇨🇭 \"Clayface\" new in CH: Amazon Video (buy)",
       "link": "https://www.themoviedb.org/movie/1400940-clayface/watch?locale=CH",
