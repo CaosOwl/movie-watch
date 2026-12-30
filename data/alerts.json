@@ -1,6 +1,13 @@
 {
   "alerts": [
     {
+      "kind": "home",
+      "text": "🇨🇭 \"Digger\" new in CH: blue TV (buy), Apple TV Store (buy), Rakuten TV (buy), Amazon Video (buy)",
+      "link": "https://www.themoviedb.org/movie/1248832-digger/watch?locale=CH",
+      "imdb_id": "tt31450459",
+      "date": "2026-12-30T11:51:16.677Z"
+    },
+    {
       "kind": "first-anywhere",
       "text": "🎬 \"Spirit Circle\" is now legally available in 35 countries (AR, AT, AU, BE, BR, CA, CH, CL)",
       "imdb_id": "tt50591156",
