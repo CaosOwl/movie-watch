@@ -2,6 +2,13 @@
   "alerts": [
     {
       "kind": "home",
+      "text": "🇨🇭 \"Resident Evil\" new in CH: Rakuten TV (rent), Amazon Video (rent)",
+      "link": "https://www.themoviedb.org/movie/1423191-resident-evil/watch?locale=CH",
+      "imdb_id": "tt35538033",
+      "date": "2026-12-31T12:17:34.572Z"
+    },
+    {
+      "kind": "home",
       "text": "🇨🇭 \"Digger\" new in CH: blue TV (buy), Apple TV Store (buy), Rakuten TV (buy), Amazon Video (buy)",
       "link": "https://www.themoviedb.org/movie/1248832-digger/watch?locale=CH",
       "imdb_id": "tt31450459",

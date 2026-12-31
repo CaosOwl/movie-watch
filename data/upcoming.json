@@ -1,6 +1,6 @@
 {
   "home_country": "CH",
-  "generated": "2026-12-30T11:51:31.801Z",
+  "generated": "2026-12-31T12:17:48.691Z",
   "movies": [
     {
       "tmdb_id": 1417668,
@@ -719,87 +719,6 @@
       ]
     },
     {
-      "tmdb_id": 1177369,
-      "imdb_id": "tt29873948",
-      "title": "The Legend of Zelda",
-      "original_title": "The Legend of Zelda",
-      "tagline": "Wisdom. Power. Courage.",
-      "overview": "A live-action adaptation of the video game franchise. ‘The Legend of Zelda’ follows Link, a young warrior destined to protect the magical kingdom of Hyrule from the forces of darkness. The land is under threat from Ganon, a ruthless warlord who seeks the Triforce—an ancient relic said to grant limitless power. To stop him, Link must embark on a perilous journey, battling monstrous creatures, exploring treacherous dungeons, and solving intricate puzzles to uncover sacred artifacts that can aid him in his quest.",
-      "poster": "/9qA9JEwEKbnkLuy03uPiRUpdHZ.jpg",
-      "backdrop": "/r7oFHcqNHbedefw5fPh9ETfTZK5.jpg",
-      "runtime": null,
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy"
-      ],
-      "category": "general",
-      "directors": [
-        "Wes Ball"
-      ],
-      "writers": [
-        "T.S. Nowlin",
-        "Derek Connolly"
-      ],
-      "cast": [
-        {
-          "name": "Benjamin Evan Ainsworth",
-          "character": "Link",
-          "photo": "/y3AxpGZ2RkBIZmguo3DUH9jh64i.jpg"
-        },
-        {
-          "name": "Bo Bragason",
-          "character": "Princess Zelda",
-          "photo": "/vJzgeYUitRuSigGVs4adJuoYaV2.jpg"
-        },
-        {
-          "name": "Uli Latukefu",
-          "character": "Ganondorf",
-          "photo": "/m0wqEqbNrWkZ5vh6EZKliu86wgY.jpg"
-        },
-        {
-          "name": "Dichen Lachman",
-          "character": "Impa",
-          "photo": "/yLrpMHBNtuUAu3M9EjaYHnn5EEY.jpg"
-        },
-        {
-          "name": "Simon Helberg",
-          "character": "Beedle",
-          "photo": "/zGrQSfQEw0vO6otWdSXiBHfwv7S.jpg"
-        },
-        {
-          "name": "Sam Neill",
-          "character": "King Rhoam",
-          "photo": "/iIfuxalf37xUayuGyK0zG7z6WEZ.jpg"
-        },
-        {
-          "name": "Yvonne Strahovski",
-          "character": "",
-          "photo": "/giUmbTd2Kw5BSWHHSFLgVjJqIGl.jpg"
-        },
-        {
-          "name": "Lydia Peckham",
-          "character": "",
-          "photo": "/tcBJklZSsP2JuQIYataJHW3pJXE.jpg"
-        }
-      ],
-      "countries": [
-        "JP",
-        "US"
-      ],
-      "release": {
-        "date": "2027-04-28",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": "https://www.youtube.com/watch?v=yW3DHx51x-o",
-      "match": 54,
-      "reasons": [
-        "You like Action & Adventure",
-        "Themes: hero, magic, villain"
-      ]
-    },
-    {
       "tmdb_id": 1012199,
       "imdb_id": "tt30476498",
       "title": "HAIKYU!! VS The Little Giant",
@@ -883,6 +802,87 @@
       ]
     },
     {
+      "tmdb_id": 1177369,
+      "imdb_id": "tt29873948",
+      "title": "The Legend of Zelda",
+      "original_title": "The Legend of Zelda",
+      "tagline": "Wisdom. Power. Courage.",
+      "overview": "A live-action adaptation of the video game franchise. ‘The Legend of Zelda’ follows Link, a young warrior destined to protect the magical kingdom of Hyrule from the forces of darkness. The land is under threat from Ganon, a ruthless warlord who seeks the Triforce—an ancient relic said to grant limitless power. To stop him, Link must embark on a perilous journey, battling monstrous creatures, exploring treacherous dungeons, and solving intricate puzzles to uncover sacred artifacts that can aid him in his quest.",
+      "poster": "/9qA9JEwEKbnkLuy03uPiRUpdHZ.jpg",
+      "backdrop": "/r7oFHcqNHbedefw5fPh9ETfTZK5.jpg",
+      "runtime": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "category": "general",
+      "directors": [
+        "Wes Ball"
+      ],
+      "writers": [
+        "T.S. Nowlin",
+        "Derek Connolly"
+      ],
+      "cast": [
+        {
+          "name": "Bo Bragason",
+          "character": "Princess Zelda",
+          "photo": "/vJzgeYUitRuSigGVs4adJuoYaV2.jpg"
+        },
+        {
+          "name": "Benjamin Evan Ainsworth",
+          "character": "Link",
+          "photo": "/y3AxpGZ2RkBIZmguo3DUH9jh64i.jpg"
+        },
+        {
+          "name": "Uli Latukefu",
+          "character": "Ganondorf",
+          "photo": "/m0wqEqbNrWkZ5vh6EZKliu86wgY.jpg"
+        },
+        {
+          "name": "Dichen Lachman",
+          "character": "Impa",
+          "photo": "/yLrpMHBNtuUAu3M9EjaYHnn5EEY.jpg"
+        },
+        {
+          "name": "Simon Helberg",
+          "character": "Beedle",
+          "photo": "/zGrQSfQEw0vO6otWdSXiBHfwv7S.jpg"
+        },
+        {
+          "name": "Sam Neill",
+          "character": "King Rhoam",
+          "photo": "/iIfuxalf37xUayuGyK0zG7z6WEZ.jpg"
+        },
+        {
+          "name": "Yvonne Strahovski",
+          "character": "",
+          "photo": "/giUmbTd2Kw5BSWHHSFLgVjJqIGl.jpg"
+        },
+        {
+          "name": "Lydia Peckham",
+          "character": "",
+          "photo": "/tcBJklZSsP2JuQIYataJHW3pJXE.jpg"
+        }
+      ],
+      "countries": [
+        "JP",
+        "US"
+      ],
+      "release": {
+        "date": "2027-04-28",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": "https://www.youtube.com/watch?v=yW3DHx51x-o",
+      "match": 53,
+      "reasons": [
+        "You like Action & Adventure",
+        "Themes: hero, magic, villain"
+      ]
+    },
+    {
       "tmdb_id": 1450980,
       "imdb_id": "tt31888498",
       "title": "FING!",
@@ -959,89 +959,10 @@
         "where": "World"
       },
       "trailer": "https://www.youtube.com/watch?v=_WJ7rBaAC_Y",
-      "match": 53,
+      "match": 52,
       "reasons": [
         "You like Science Fiction & Adventure",
         "Themes: friendship, monster, rescue mission"
-      ]
-    },
-    {
-      "tmdb_id": 1633794,
-      "imdb_id": "tt39382762",
-      "title": "Patlabor EZY File 3",
-      "original_title": "機動警察パトレイバー EZY　File 3",
-      "tagline": "",
-      "overview": "The third of a 3-part theatrical series taking place in 2036, 38 years after the events of Patlabor on Television and The New Files.",
-      "poster": "/dUI22PVdHqYyvN8K8eRR5tzkGNb.jpg",
-      "backdrop": "/rN32BMzoVjWdDZEAwgvafWTITml.jpg",
-      "runtime": null,
-      "genres": [
-        "Animation",
-        "Science Fiction",
-        "Action"
-      ],
-      "category": "animation",
-      "directors": [
-        "Kozo Kaiho"
-      ],
-      "writers": [
-        "Kazunori Ito"
-      ],
-      "cast": [
-        {
-          "name": "Sumire Uesaka",
-          "character": "Towa Kuga (voice)",
-          "photo": "/83ErGFJ9ArGhd6VifYSwKnLnyk8.jpg"
-        },
-        {
-          "name": "Kikunosuke Toya",
-          "character": "Kippei Atori (voice)",
-          "photo": "/tSAHe7tjN7luUD1Tx5yPSCuCnuD.jpg"
-        },
-        {
-          "name": "Ami Koshimizu",
-          "character": "Saki Hirata (voice)",
-          "photo": "/e5sU0stGjTMtFoj0jjHH7OFUqYC.jpg"
-        },
-        {
-          "name": "Chikahiro Kobayashi",
-          "character": "Akihiko Hazama (voice)",
-          "photo": "/dD0xdWLQubyRKAnI3rWpeV35XxD.jpg"
-        },
-        {
-          "name": "Setsuji Sato",
-          "character": "Yūta Yanai (voice)",
-          "photo": "/hBY5SAWLpkZXoaXhG6ukHgIeova.jpg"
-        },
-        {
-          "name": "Yume Matsumura",
-          "character": "Hachikuma Yuzuki (voice)",
-          "photo": "/9ESc1NdsTl3hKdbjUwqa3IQy6tI.jpg"
-        },
-        {
-          "name": "Megumi Hayashibara",
-          "character": "Kimika Saeki (voice)",
-          "photo": "/3Alm4pmBIxpeeh0Sdippxdbkpne.jpg"
-        },
-        {
-          "name": "Kaori Nazuka",
-          "character": "Kaoru Mitarai (voice)",
-          "photo": "/cIMS99s6jpgGBbMnih8gx9hLPFi.jpg"
-        }
-      ],
-      "countries": [
-        "JP"
-      ],
-      "release": {
-        "date": "2027-03-05",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": null,
-      "match": 50,
-      "reasons": [
-        "You like Science Fiction & Action",
-        "Themes: anime"
       ]
     },
     {
@@ -1207,6 +1128,90 @@
       ]
     },
     {
+      "tmdb_id": 1627840,
+      "imdb_id": "tt39555302",
+      "title": "Red Zone: Dead City",
+      "original_title": "Zona Merah",
+      "tagline": "Indonesia's Biggest Zombie Outbreak",
+      "overview": "Two weeks after a devastating zombie outbreak destroys their home, a resilient young woman and her band of refugees flee to a neighboring safe zone, only to be hunted by paranoid locals convinced the outsiders are harboring the lethal virus.",
+      "poster": "/uAg5MGUi6q3biapfxbFgWICpHXk.jpg",
+      "backdrop": "/Aau0VL8zDd4VjEND42gJRrcQvui.jpg",
+      "runtime": 115,
+      "genres": [
+        "Horror",
+        "Action",
+        "Fantasy",
+        "Thriller"
+      ],
+      "category": "horror",
+      "directors": [
+        "Sidharta Tata",
+        "Fajar Martha Santosa"
+      ],
+      "writers": [
+        "Dinda Putri Anjani",
+        "Sidharta Tata"
+      ],
+      "cast": [
+        {
+          "name": "Aghniny Haque",
+          "character": "Maya",
+          "photo": "/5pFyssmQGxxCu5geM4WgCBJGrcU.jpg"
+        },
+        {
+          "name": "Andri Mashadi",
+          "character": "Risang",
+          "photo": "/A4pylDeQctiJ98lNYOJel0hs7ad.jpg"
+        },
+        {
+          "name": "Devano",
+          "character": "Adi",
+          "photo": "/5g1qxAJyukHCTdouAyGoHWNgQ6c.jpg"
+        },
+        {
+          "name": "Maria Theodore",
+          "character": "Ella",
+          "photo": "/si3yxyn7FotKcQMmR4WylSe2fK9.jpg"
+        },
+        {
+          "name": "Myesha Lin",
+          "character": "Olivia",
+          "photo": "/5pmOPFMGO1KCkyJHpDL8gfFjocF.jpg"
+        },
+        {
+          "name": "Bryan Domani",
+          "character": "Omar",
+          "photo": "/pxERf75X0lJhmphLz5O6hQDMOEl.jpg"
+        },
+        {
+          "name": "Shindy Huang",
+          "character": "Hana",
+          "photo": "/gqYZctGtXbGFoKSiD97d82C9jg2.jpg"
+        },
+        {
+          "name": "Luna Maya",
+          "character": "Jenny",
+          "photo": "/ethJoMXX2J3xjcxPOkAcIxCvbLO.jpg"
+        }
+      ],
+      "countries": [
+        "ID",
+        "KR",
+        "MY"
+      ],
+      "release": {
+        "date": "2027-01-14",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": "https://www.youtube.com/watch?v=3Hd17-gjFNU",
+      "match": 46,
+      "reasons": [
+        "You like Action & Horror",
+        "Themes: zombie, zombie apocalypse, virus"
+      ]
+    },
+    {
       "tmdb_id": 1554353,
       "imdb_id": "tt38561132",
       "title": "The Simpsons vs. the Future: The Movie",
@@ -1351,90 +1356,6 @@
       ]
     },
     {
-      "tmdb_id": 1627840,
-      "imdb_id": "tt39555302",
-      "title": "Red Zone: Dead City",
-      "original_title": "Zona Merah",
-      "tagline": "Indonesia's Biggest Zombie Outbreak",
-      "overview": "Two weeks after a devastating zombie outbreak destroys their home, a resilient young woman and her band of refugees flee to a neighboring safe zone, only to be hunted by paranoid locals convinced the outsiders are harboring the lethal virus.",
-      "poster": "/uAg5MGUi6q3biapfxbFgWICpHXk.jpg",
-      "backdrop": "/Aau0VL8zDd4VjEND42gJRrcQvui.jpg",
-      "runtime": 115,
-      "genres": [
-        "Horror",
-        "Action",
-        "Fantasy",
-        "Thriller"
-      ],
-      "category": "horror",
-      "directors": [
-        "Sidharta Tata",
-        "Fajar Martha Santosa"
-      ],
-      "writers": [
-        "Dinda Putri Anjani",
-        "Sidharta Tata"
-      ],
-      "cast": [
-        {
-          "name": "Aghniny Haque",
-          "character": "Maya",
-          "photo": "/5pFyssmQGxxCu5geM4WgCBJGrcU.jpg"
-        },
-        {
-          "name": "Andri Mashadi",
-          "character": "Risang",
-          "photo": "/A4pylDeQctiJ98lNYOJel0hs7ad.jpg"
-        },
-        {
-          "name": "Devano",
-          "character": "Adi",
-          "photo": "/5g1qxAJyukHCTdouAyGoHWNgQ6c.jpg"
-        },
-        {
-          "name": "Maria Theodore",
-          "character": "Ella",
-          "photo": "/si3yxyn7FotKcQMmR4WylSe2fK9.jpg"
-        },
-        {
-          "name": "Myesha Lin",
-          "character": "Olivia",
-          "photo": "/5pmOPFMGO1KCkyJHpDL8gfFjocF.jpg"
-        },
-        {
-          "name": "Bryan Domani",
-          "character": "Omar",
-          "photo": "/pxERf75X0lJhmphLz5O6hQDMOEl.jpg"
-        },
-        {
-          "name": "Shindy Huang",
-          "character": "Hana",
-          "photo": "/gqYZctGtXbGFoKSiD97d82C9jg2.jpg"
-        },
-        {
-          "name": "Luna Maya",
-          "character": "Jenny",
-          "photo": "/ethJoMXX2J3xjcxPOkAcIxCvbLO.jpg"
-        }
-      ],
-      "countries": [
-        "ID",
-        "KR",
-        "MY"
-      ],
-      "release": {
-        "date": "2027-01-14",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": "https://www.youtube.com/watch?v=3Hd17-gjFNU",
-      "match": 45,
-      "reasons": [
-        "You like Action & Horror",
-        "Themes: zombie, zombie apocalypse, virus"
-      ]
-    },
-    {
       "tmdb_id": 1297467,
       "imdb_id": "tt32492552",
       "title": "The Exorcist: Martyrs",
@@ -1512,6 +1433,85 @@
         "You like Horror & Thriller",
         "Starring Scarlett Johansson (Ray Gunn)",
         "Themes: based on novel or book, supernatural, exorcism"
+      ]
+    },
+    {
+      "tmdb_id": 1419019,
+      "imdb_id": "tt43032933",
+      "title": "Dawn of Soengsang",
+      "original_title": "สมิงที่เสิงสาง",
+      "tagline": "The ultimate squad assembles!",
+      "overview": "In the era when the communists ruled the city, the red zone of the struggle for power, hid the evil legend of the forest, roaring and fanging, occupying the haunted land for hundreds of years.",
+      "poster": "/sOOxDsgDG8quEHXXf7iyFiA66YJ.jpg",
+      "backdrop": "/fSloCoc1aZBhEi8Q1ehSkX0WPsq.jpg",
+      "runtime": 115,
+      "genres": [
+        "Action",
+        "Horror",
+        "Adventure"
+      ],
+      "category": "horror",
+      "directors": [
+        "Taweewat Wantha"
+      ],
+      "writers": [
+        "Nakarin Gakhan",
+        "Taweewat Wantha"
+      ],
+      "cast": [
+        {
+          "name": "Mario Maurer",
+          "character": "Santi",
+          "photo": "/wbBpsHWCgey3VsWw0GAAWrsYxc0.jpg"
+        },
+        {
+          "name": "Natsha Taechamongkalapiwat",
+          "character": "Chomchay / Khudkui (voice)",
+          "photo": "/f5XbXeqIJ8vrpvTkgPZvBzypzhp.jpg"
+        },
+        {
+          "name": "Ongart Cheamcharoenpornkul",
+          "character": "Thawin",
+          "photo": "/i3e4IuDngcByoViRZ8HMwNMNdRw.jpg"
+        },
+        {
+          "name": "Prakasit Bosuwan",
+          "character": "Chakhat",
+          "photo": "/iBo6x5jGTldCdYZiIuTfJVZwdiG.jpg"
+        },
+        {
+          "name": "Gun Pakdeevijit",
+          "character": "Thap",
+          "photo": null
+        },
+        {
+          "name": "Naraphat Ngodngam",
+          "character": "Kiang",
+          "photo": "/gnOoIGhQMuBGtF6Y380OVk5bjXm.jpg"
+        },
+        {
+          "name": "Chris Chaafe",
+          "character": "Rang",
+          "photo": null
+        },
+        {
+          "name": "Surachai Juntimatorn",
+          "character": "Thep",
+          "photo": null
+        }
+      ],
+      "countries": [
+        "TH"
+      ],
+      "release": {
+        "date": "2026-12-31",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": "https://www.youtube.com/watch?v=JIhs4ubu4LM",
+      "match": 41,
+      "reasons": [
+        "You like Action & Adventure"
       ]
     },
     {
@@ -1602,7 +1602,7 @@
       "tagline": "Coming in hot.",
       "overview": "A dinosaur-and-lava-filled madcap adventure takes Manny, Sid, Diego, Ellie, Buck, acorn-obsessed Scrat – this time joined by Baby Scrat and the enormous Jurassic Scrat – and the rest of the herd to visit never before-seen corners of the treacherous Lost World.",
       "poster": "/h90ZGL00jrbCIwRoQJ86xN8Wdov.jpg",
-      "backdrop": "/pJfMliqzzVzTU634zpYDMfYNX6c.jpg",
+      "backdrop": "/nTPXdweuKyYcNyFpyumEY1pCWvX.jpg",
       "runtime": 88,
       "genres": [
         "Adventure",
@@ -1614,7 +1614,11 @@
       "directors": [
         "John Donkin"
       ],
-      "writers": [],
+      "writers": [
+        "Ray DeLaurentis",
+        "William Schifrin",
+        "Michael Berg"
+      ],
       "cast": [
         {
           "name": "Ray Romano",
@@ -1673,82 +1677,160 @@
       ]
     },
     {
-      "tmdb_id": 1419019,
-      "imdb_id": "tt43032933",
-      "title": "Dawn of Soengsang",
-      "original_title": "สมิงที่เสิงสาง",
-      "tagline": "The ultimate squad assembles!",
-      "overview": "In the era when the communists ruled the city, the red zone of the struggle for power, hid the evil legend of the forest, roaring and fanging, occupying the haunted land for hundreds of years.",
-      "poster": "/sOOxDsgDG8quEHXXf7iyFiA66YJ.jpg",
-      "backdrop": "/fSloCoc1aZBhEi8Q1ehSkX0WPsq.jpg",
-      "runtime": 115,
+      "tmdb_id": 1324923,
+      "imdb_id": "tt36495786",
+      "title": "A Quiet Place Part III",
+      "original_title": "A Quiet Place Part III",
+      "tagline": "",
+      "overview": "The third installment in the franchise. Plot TBA.",
+      "poster": "/37XcaePjgtaga0gB3dFNSc7QnuS.jpg",
+      "backdrop": "/t9FIKABadNBLQaHTu3jnmT5tnhL.jpg",
+      "runtime": null,
       "genres": [
-        "Action",
         "Horror",
-        "Adventure"
+        "Science Fiction",
+        "Thriller"
       ],
       "category": "horror",
       "directors": [
-        "Taweewat Wantha"
+        "John Krasinski"
       ],
       "writers": [
-        "Nakarin Gakhan",
-        "Taweewat Wantha"
+        "John Krasinski"
       ],
       "cast": [
         {
-          "name": "Mario Maurer",
-          "character": "Santi",
-          "photo": "/wbBpsHWCgey3VsWw0GAAWrsYxc0.jpg"
+          "name": "Emily Blunt",
+          "character": "Evelyn Abbott",
+          "photo": "/5nCSG5TL1bP1geD8aaBfaLnLLCD.jpg"
         },
         {
-          "name": "Natsha Taechamongkalapiwat",
-          "character": "Chomchay / Khudkhui (voice)",
-          "photo": "/f5XbXeqIJ8vrpvTkgPZvBzypzhp.jpg"
+          "name": "Cillian Murphy",
+          "character": "Emmett",
+          "photo": "/llkbyWKwpfowZ6C8peBjIV9jj99.jpg"
         },
         {
-          "name": "Ongart Cheamcharoenpornkul",
-          "character": "Thawin",
-          "photo": "/i3e4IuDngcByoViRZ8HMwNMNdRw.jpg"
+          "name": "Noah Jupe",
+          "character": "Marcus Abbott",
+          "photo": "/xbswZN0SHgeCbyo5GQ0xfZKH3vs.jpg"
         },
         {
-          "name": "Prakasit Bosuwan",
-          "character": "Chakhat",
-          "photo": "/iBo6x5jGTldCdYZiIuTfJVZwdiG.jpg"
+          "name": "Millicent Simmonds",
+          "character": "Regan Abbott",
+          "photo": "/clNmG7JlsI5qZTVjYoXiGZ3Pvbq.jpg"
         },
         {
-          "name": "Gun Pakdeevijit",
-          "character": "Thap",
-          "photo": null
-        },
-        {
-          "name": "Naraphat Ngodngam",
-          "character": "Kiang",
-          "photo": "/gnOoIGhQMuBGtF6Y380OVk5bjXm.jpg"
-        },
-        {
-          "name": "Chris Chaafe",
-          "character": "Rang",
-          "photo": null
-        },
-        {
-          "name": "Somjai Chanmoontree",
+          "name": "Jack O'Connell",
           "character": "",
-          "photo": null
+          "photo": "/tCzR4clrIkbkijuJBYsNoEuwRDa.jpg"
+        },
+        {
+          "name": "Jason Clarke",
+          "character": "",
+          "photo": "/quH4y2dto3UAgZOfaM0QriyRLPN.jpg"
+        },
+        {
+          "name": "Katy O'Brian",
+          "character": "",
+          "photo": "/b7i6dQrHhCYu4Z9bgaXO5U2hrgP.jpg"
+        },
+        {
+          "name": "Alex Wolff",
+          "character": "Reuben",
+          "photo": "/7PMu5zFOEH7PqFDzrKThgKD4Ndf.jpg"
         }
       ],
       "countries": [
-        "TH"
+        "US"
       ],
       "release": {
-        "date": "2026-12-31",
+        "date": "2027-07-28",
         "type": "Release",
         "where": "World"
       },
-      "trailer": "https://www.youtube.com/watch?v=JIhs4ubu4LM",
-      "match": 40,
+      "trailer": null,
+      "match": 39,
       "reasons": [
-        "You like Action & Adventure"
+        "You like Science Fiction & Horror",
+        "Themes: sequel"
+      ]
+    },
+    {
+      "tmdb_id": 1290379,
+      "imdb_id": "tt32367444",
+      "title": "Road House 2",
+      "original_title": "Road House 2",
+      "tagline": "",
+      "overview": "When a former lover's desperate plea sends him across the globe to track down his former mentor — her father — Dalton is pulled into a lethal underground tournament where the only rule is survival.",
+      "poster": "/9De4Y41RcC4xMrqj5u86CQInSCz.jpg",
+      "backdrop": "/kb2qV80l71WaXv9P70Aax1Hje9w.jpg",
+      "runtime": 100,
+      "genres": [
+        "Action"
+      ],
+      "category": "general",
+      "directors": [
+        "Ilya Naishuller"
+      ],
+      "writers": [
+        "Will Beall",
+        "R. Lance Hill"
+      ],
+      "cast": [
+        {
+          "name": "Jake Gyllenhaal",
+          "character": "Dalton",
+          "photo": "/ct2Gh2sJSxd4yaMrSsqSt1HpIC3.jpg"
+        },
+        {
+          "name": "Dave Bautista",
+          "character": "",
+          "photo": "/snk6JiXOOoRjPtHU5VMoy6qbd32.jpg"
+        },
+        {
+          "name": "Leila George",
+          "character": "Jessie",
+          "photo": "/s46DMiPDGSMq6qad5TL8mG5qfdy.jpg"
+        },
+        {
+          "name": "Aldis Hodge",
+          "character": "",
+          "photo": "/enDU0pemco1mFxxdLKUzWakC6sk.jpg"
+        },
+        {
+          "name": "Peter Sarsgaard",
+          "character": "",
+          "photo": "/5UANyM4co2nwYPgSEmGeNlZRm7V.jpg"
+        },
+        {
+          "name": "Rob Delaney",
+          "character": "",
+          "photo": "/xirfT1znRkkughLiPemKu3NhkKQ.jpg"
+        },
+        {
+          "name": "Andrew Bachelor",
+          "character": "",
+          "photo": "/dReXjimiVOydELw2ASQwRcStkbo.jpg"
+        },
+        {
+          "name": "Iko Uwais",
+          "character": "",
+          "photo": "/9WngJ2lOCy3UczLv3L2JRZvX0UM.jpg"
+        }
+      ],
+      "countries": [
+        "US"
+      ],
+      "release": {
+        "date": "2027-03-31",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": null,
+      "match": 39,
+      "reasons": [
+        "You like Action",
+        "Themes: sequel, reboot"
       ]
     },
     {
@@ -1819,65 +1901,6 @@
       "reasons": [
         "You like Animation & Fantasy",
         "Themes: witch, magic, supernatural"
-      ]
-    },
-    {
-      "tmdb_id": 1286030,
-      "imdb_id": "tt9810236",
-      "title": "Apophis 2029",
-      "original_title": "Apophis 2029",
-      "tagline": "",
-      "overview": "On April 13, 2029, the asteroid Apophis will pass close enough to Earth, it will be below our satellites. It will dip below and pop back out.",
-      "poster": "/m4XqrmHjRXtsWLtxDO974LA4yIE.jpg",
-      "backdrop": null,
-      "runtime": 96,
-      "genres": [
-        "Science Fiction",
-        "Comedy"
-      ],
-      "category": "general",
-      "directors": [
-        "Jeffrey Schneider"
-      ],
-      "writers": [
-        "Jeffrey Schneider",
-        "Abel Martinez Jr."
-      ],
-      "cast": [
-        {
-          "name": "Nick Dent",
-          "character": "President Alexander Roth",
-          "photo": "/qnzx1kSqzuWJ5nGg93sFszt5uP0.jpg"
-        },
-        {
-          "name": "Geno Romo",
-          "character": "Eric",
-          "photo": null
-        },
-        {
-          "name": "Bob Olin",
-          "character": "Uncle Mark",
-          "photo": "/iQdNnfw9pUa5OPNYktnMRVkIa45.jpg"
-        },
-        {
-          "name": "Jeffrey Schneider",
-          "character": "Commander Jacobs",
-          "photo": null
-        }
-      ],
-      "countries": [
-        "US"
-      ],
-      "release": {
-        "date": "2026-12-30",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": null,
-      "match": 36,
-      "reasons": [
-        "You like Science Fiction & Comedy",
-        "Themes: space"
       ]
     },
     {
@@ -2288,7 +2311,7 @@
       "tagline": "Fear runs deep.",
       "overview": "After the death of their father, three siblings take a boat trip to spread their dad's ashes. However, they discover they have inadvertently stumbled onto the hunting grounds of a strange pair of masked killers, and must fight for their lives on a busted motorboat.",
       "poster": "/xe9V5utoUjyb92g5eBWbro1MSKd.jpg",
-      "backdrop": "/6wg1yoSjhPZCTuTCJDYg97aB5Ar.jpg",
+      "backdrop": "/jc99hPAJ5hykOwMwg9J5yDbFHxN.jpg",
       "runtime": 93,
       "genres": [
         "Horror",
@@ -2356,6 +2379,52 @@
       "reasons": [
         "You like Horror & Thriller",
         "Themes: survival, murder, family"
+      ]
+    },
+    {
+      "tmdb_id": 1220552,
+      "imdb_id": "tt30519866",
+      "title": "The Eminence in Shadow: Lost Echoes",
+      "original_title": "劇場版 陰の実力者になりたくて！ 残響編",
+      "tagline": "",
+      "overview": "After defeating Mordred, one of the Cult's highest executives, Shadow is suddenly pulled into a gate that opens to another world. With Beta diving in after him, Shadow finds himself somewhere impossible: Japan, the world where he once lived as Minoru Kageno. His once-familiar homeland has been transformed into a ruined world overrun by magical beasts. While searching for a way back, he decides to make the most of the situation and enjoy playing the role of \"the Eminence in Shadow\" in this dying world. Meanwhile, Akane Nishino, a classmate from his previous life, is fighting as part of a resistance movement to protect the people. Amidst this, she encounters a mysterious, handsome boy with amnesia named Minoru. A certain tragedy from a year ago. The disappearance of humanity's hope, the \"First Knight.\" In a Japan swirling with mystery, suspicion, and conspiracy, Shadow begins to pull the strings from the shadows... Don't look away from the truth—",
+      "poster": "/fTMIL2ZWYRBbEx7RNb0yEVjihp7.jpg",
+      "backdrop": null,
+      "runtime": null,
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Adventure",
+        "Fantasy"
+      ],
+      "category": "animation",
+      "directors": [
+        "Kazuya Nakanishi"
+      ],
+      "writers": [
+        "Daisuke Aizawa",
+        "Kanichi Kato"
+      ],
+      "cast": [
+        {
+          "name": "Seiichiro Yamashita",
+          "character": "Cid Kagenou / Shadow (voice)",
+          "photo": "/zym6WY3rxL4FdbHoLzG2CnqnR7.jpg"
+        }
+      ],
+      "countries": [
+        "JP"
+      ],
+      "release": {
+        "date": "2027-05-01",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": null,
+      "match": 33,
+      "reasons": [
+        "You like Adventure & Animation",
+        "Themes: anime"
       ]
     },
     {
@@ -2571,8 +2640,8 @@
       "runtime": 105,
       "genres": [
         "Romance",
-        "Fantasy",
-        "Comedy"
+        "Comedy",
+        "Fantasy"
       ],
       "category": "general",
       "directors": [
@@ -2636,11 +2705,90 @@
         "where": "CH"
       },
       "trailer": "https://www.youtube.com/watch?v=kA9NfV4pM_Q",
-      "match": 31,
+      "match": 30,
       "reasons": [
         "You like Fantasy & Comedy",
         "Starring Richard E. Grant (Wildwood)",
         "Themes: based on novel or book"
+      ]
+    },
+    {
+      "tmdb_id": 1321883,
+      "imdb_id": "tt33042320",
+      "title": "In a Violent Nature: Part 2",
+      "original_title": "In a Violent Nature: Part 2",
+      "tagline": "",
+      "overview": "Johnny heads to a summer camp, where he crosses paths with a young, outcast camper who is forced to spend the night with his counselor sister and her friends at their annual end-of-season party",
+      "poster": "/scxO00Kj3JglUyKYODEywmRM9fx.jpg",
+      "backdrop": "/frLRY2G4Xe6FkHJst1iH5jxsPXN.jpg",
+      "runtime": 88,
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "category": "horror",
+      "directors": [
+        "Nate Wilson",
+        "Chris Nash"
+      ],
+      "writers": [
+        "Chris Nash"
+      ],
+      "cast": [
+        {
+          "name": "Ry Barrett",
+          "character": "Johnny",
+          "photo": "/eDAKEhyBrFCU7nQOhQD8lySuJL4.jpg"
+        },
+        {
+          "name": "Lucas Nguyen",
+          "character": "Alex",
+          "photo": null
+        },
+        {
+          "name": "Olivia Scriven",
+          "character": "",
+          "photo": "/wQ5rN3mtg2yoIra3RPcR6P0lFKJ.jpg"
+        },
+        {
+          "name": "Laurie Babin",
+          "character": "",
+          "photo": "/bOcGYjSu9sMGoeOgWN2Rjwrlylo.jpg"
+        },
+        {
+          "name": "Fionn Laird",
+          "character": "",
+          "photo": "/rkXhob9jRnLsFJk04qSKi4og2rN.jpg"
+        },
+        {
+          "name": "Donald MacLean Jr.",
+          "character": "",
+          "photo": "/jYRYxYOADVOeDGtMHmkJiAXxLMq.jpg"
+        },
+        {
+          "name": "Evan Marsh",
+          "character": "",
+          "photo": "/abEhV2v27waWWOVt328tD5o9P0C.jpg"
+        },
+        {
+          "name": "Sienna Star",
+          "character": "Rachel",
+          "photo": null
+        }
+      ],
+      "countries": [
+        "CA"
+      ],
+      "release": {
+        "date": "2027-02-04",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": "https://www.youtube.com/watch?v=1nnW2jBOZEs",
+      "match": 29,
+      "reasons": [
+        "You like Horror & Thriller",
+        "Themes: sequel, murder"
       ]
     },
     {
@@ -2723,82 +2871,161 @@
       ]
     },
     {
-      "tmdb_id": 1321883,
-      "imdb_id": "tt33042320",
-      "title": "In a Violent Nature: Part 2",
-      "original_title": "In a Violent Nature: Part 2",
+      "tmdb_id": 1569292,
+      "imdb_id": "tt39089126",
+      "title": "Monster",
+      "original_title": "Monster",
       "tagline": "",
-      "overview": "Johnny heads to a summer camp, where he crosses paths with a young, outcast camper who is forced to spend the night with his counselor sister and her friends at their annual end-of-season party",
-      "poster": "/scxO00Kj3JglUyKYODEywmRM9fx.jpg",
-      "backdrop": "/frLRY2G4Xe6FkHJst1iH5jxsPXN.jpg",
-      "runtime": 88,
+      "overview": "A man embarks on a mission of vengeance after his mother is murdered, navigating personal loss and emotional struggles while pursuing those responsible.",
+      "poster": "/pPpShlVLrOS0I6YF1wuED4UjHJX.jpg",
+      "backdrop": "/4CGm2teSUfT8lt64WNpW6LcpYze.jpg",
+      "runtime": null,
       "genres": [
-        "Horror",
-        "Thriller"
+        "Action",
+        "Drama"
       ],
-      "category": "horror",
+      "category": "general",
       "directors": [
-        "Nate Wilson",
-        "Chris Nash"
+        "Vamshi Paidipally"
       ],
       "writers": [
-        "Chris Nash"
+        "Vamshi Paidipally",
+        "Ahishor Solomon",
+        "Hari"
       ],
       "cast": [
         {
-          "name": "Ry Barrett",
-          "character": "Johnny",
-          "photo": "/eDAKEhyBrFCU7nQOhQD8lySuJL4.jpg"
-        },
-        {
-          "name": "Lucas Nguyen",
-          "character": "Alex",
-          "photo": null
-        },
-        {
-          "name": "Olivia Scriven",
+          "name": "Salman Khan",
           "character": "",
-          "photo": "/wQ5rN3mtg2yoIra3RPcR6P0lFKJ.jpg"
+          "photo": "/gxKwCCcs777HzsXRpdGsBV87pXn.jpg"
         },
         {
-          "name": "Laurie Babin",
+          "name": "Nayanthara",
           "character": "",
-          "photo": "/bOcGYjSu9sMGoeOgWN2Rjwrlylo.jpg"
+          "photo": "/blZpbGHG3pEO9e1yiIxr0qENtWd.jpg"
         },
         {
-          "name": "Fionn Laird",
+          "name": "Paresh Rawal",
           "character": "",
-          "photo": "/rkXhob9jRnLsFJk04qSKi4og2rN.jpg"
+          "photo": "/xFVHMvDC8s4Ab2sLXrdVxMxZ33b.jpg"
         },
         {
-          "name": "Donald MacLean Jr.",
+          "name": "Rajpal Yadav",
           "character": "",
-          "photo": "/jYRYxYOADVOeDGtMHmkJiAXxLMq.jpg"
+          "photo": "/aJJAU9EPiiXRsWDuy60mXE8U6lT.jpg"
         },
         {
-          "name": "Evan Marsh",
+          "name": "Arvind Swamy",
           "character": "",
-          "photo": "/abEhV2v27waWWOVt328tD5o9P0C.jpg"
+          "photo": "/axg3WBjcK5j6YrstPtPdDKUJ0y2.jpg"
         },
         {
-          "name": "Sienna Star",
-          "character": "Rachel",
-          "photo": null
+          "name": "Jackie Shroff",
+          "character": "",
+          "photo": "/1UNJypgEyuihUW2avLLVYj76jie.jpg"
+        },
+        {
+          "name": "Rahul Dev",
+          "character": "",
+          "photo": "/e4v690w2cgoGzRTyIit7E23DrFA.jpg"
+        },
+        {
+          "name": "Abhimanyu Singh",
+          "character": "",
+          "photo": "/ucGZIeHvG9SsW9B94InteMyOlpD.jpg"
         }
       ],
       "countries": [
-        "CA"
+        "IN"
       ],
       "release": {
-        "date": "2027-02-04",
+        "date": "2027-05-27",
         "type": "Release",
         "where": "World"
       },
-      "trailer": "https://www.youtube.com/watch?v=1nnW2jBOZEs",
-      "match": 28,
+      "trailer": null,
+      "match": 27,
       "reasons": [
-        "You like Horror & Thriller",
-        "Themes: sequel, murder"
+        "You like Action & Drama"
+      ]
+    },
+    {
+      "tmdb_id": 1533741,
+      "imdb_id": "tt37727259",
+      "title": "Kaaka",
+      "original_title": "కాకా",
+      "tagline": "",
+      "overview": "",
+      "poster": "/sbcCbQApINFCNeNiSkSov5H6txe.jpg",
+      "backdrop": "/sUIL64d1Q0Emo32l4CguoasaWXV.jpg",
+      "runtime": null,
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "category": "general",
+      "directors": [
+        "K.S. Ravindra"
+      ],
+      "writers": [
+        "K.S. Ravindra",
+        "Lohith NK",
+        "Kona Venkat"
+      ],
+      "cast": [
+        {
+          "name": "Chiranjeevi",
+          "character": "K. Sathyam / Kadiri Kalidas",
+          "photo": "/jRCxnhftb7NprH92cdfah8KoAHg.jpg"
+        },
+        {
+          "name": "Anaswara Rajan",
+          "character": "Ammulu Paapa",
+          "photo": "/h7f5vPeQ7NyBXQBoFnzDmATyvW8.jpg"
+        },
+        {
+          "name": "Nivetha Pethuraj",
+          "character": "Mariyam",
+          "photo": "/8OzmSIrwJ3zg7TGWtpKLLyawzt4.jpg"
+        },
+        {
+          "name": "Anurag Kashyap",
+          "character": "Anwar Malik",
+          "photo": "/wS1aF7dFDnKC44ZbFkbDcIpmFq5.jpg"
+        },
+        {
+          "name": "Sunil Varma",
+          "character": "",
+          "photo": "/2ueRNLlbB8jaivO6yb7zfIlFhh7.jpg"
+        },
+        {
+          "name": "Bandla Ganesh",
+          "character": "",
+          "photo": "/874gkTlQBZRawZbvF28bslX09KJ.jpg"
+        },
+        {
+          "name": "Murali Sharma",
+          "character": "",
+          "photo": "/8m4L7L9lK4Z2YK4Jg97pMbA0Le5.jpg"
+        },
+        {
+          "name": "Getup Srinu",
+          "character": "",
+          "photo": "/xb2lJ213oU3DS6kMkDuqlf7EFeG.jpg"
+        }
+      ],
+      "countries": [
+        "IN"
+      ],
+      "release": {
+        "date": "2027-01-12",
+        "type": "Release",
+        "where": "World"
+      },
+      "trailer": null,
+      "match": 27,
+      "reasons": [
+        "You like Action & Drama"
       ]
     },
     {
@@ -2873,246 +3100,10 @@
         "where": "World"
       },
       "trailer": "https://www.youtube.com/watch?v=UYVF-4ZTXFw",
-      "match": 28,
+      "match": 27,
       "reasons": [
         "You like Horror",
         "Themes: supernatural, haunted house"
-      ]
-    },
-    {
-      "tmdb_id": 1569292,
-      "imdb_id": "tt39089126",
-      "title": "Monster",
-      "original_title": "Monster",
-      "tagline": "",
-      "overview": "A man embarks on a mission of vengeance after his mother is murdered, navigating personal loss and emotional struggles while pursuing those responsible.",
-      "poster": "/pPpShlVLrOS0I6YF1wuED4UjHJX.jpg",
-      "backdrop": "/4CGm2teSUfT8lt64WNpW6LcpYze.jpg",
-      "runtime": null,
-      "genres": [
-        "Action",
-        "Drama"
-      ],
-      "category": "general",
-      "directors": [
-        "Vamshi Paidipally"
-      ],
-      "writers": [
-        "Vamshi Paidipally",
-        "Ahishor Solomon",
-        "Hari"
-      ],
-      "cast": [
-        {
-          "name": "Salman Khan",
-          "character": "",
-          "photo": "/gxKwCCcs777HzsXRpdGsBV87pXn.jpg"
-        },
-        {
-          "name": "Nayanthara",
-          "character": "",
-          "photo": "/sYUzvjsSsqeOgBblSzda6ZwwbEa.jpg"
-        },
-        {
-          "name": "Paresh Rawal",
-          "character": "",
-          "photo": "/xFVHMvDC8s4Ab2sLXrdVxMxZ33b.jpg"
-        },
-        {
-          "name": "Rajpal Yadav",
-          "character": "",
-          "photo": "/aJJAU9EPiiXRsWDuy60mXE8U6lT.jpg"
-        },
-        {
-          "name": "Arvind Swamy",
-          "character": "",
-          "photo": "/axg3WBjcK5j6YrstPtPdDKUJ0y2.jpg"
-        },
-        {
-          "name": "Jackie Shroff",
-          "character": "",
-          "photo": "/1UNJypgEyuihUW2avLLVYj76jie.jpg"
-        },
-        {
-          "name": "Rahul Dev",
-          "character": "",
-          "photo": "/e4v690w2cgoGzRTyIit7E23DrFA.jpg"
-        },
-        {
-          "name": "Abhimanyu Singh",
-          "character": "",
-          "photo": "/ucGZIeHvG9SsW9B94InteMyOlpD.jpg"
-        }
-      ],
-      "countries": [
-        "IN"
-      ],
-      "release": {
-        "date": "2027-05-27",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": null,
-      "match": 27,
-      "reasons": [
-        "You like Action & Drama"
-      ]
-    },
-    {
-      "tmdb_id": 1533741,
-      "imdb_id": "tt37727259",
-      "title": "Kaaka",
-      "original_title": "కాకా",
-      "tagline": "",
-      "overview": "",
-      "poster": "/sbcCbQApINFCNeNiSkSov5H6txe.jpg",
-      "backdrop": "/c7L332GlkV7RKqzYY5SgdwUHUW6.jpg",
-      "runtime": null,
-      "genres": [
-        "Action",
-        "Drama"
-      ],
-      "category": "general",
-      "directors": [
-        "K.S. Ravindra"
-      ],
-      "writers": [
-        "K.S. Ravindra",
-        "Lohith NK",
-        "Kona Venkat"
-      ],
-      "cast": [
-        {
-          "name": "Chiranjeevi",
-          "character": "K. Sathyam / Kadiri Kalidas",
-          "photo": "/jRCxnhftb7NprH92cdfah8KoAHg.jpg"
-        },
-        {
-          "name": "Anaswara Rajan",
-          "character": "Ammulu Paapa",
-          "photo": "/h7f5vPeQ7NyBXQBoFnzDmATyvW8.jpg"
-        },
-        {
-          "name": "Nivetha Pethuraj",
-          "character": "Mariyam",
-          "photo": "/8OzmSIrwJ3zg7TGWtpKLLyawzt4.jpg"
-        },
-        {
-          "name": "Anurag Kashyap",
-          "character": "Anwar Malik",
-          "photo": "/wS1aF7dFDnKC44ZbFkbDcIpmFq5.jpg"
-        },
-        {
-          "name": "Sunil Varma",
-          "character": "",
-          "photo": "/2ueRNLlbB8jaivO6yb7zfIlFhh7.jpg"
-        },
-        {
-          "name": "Bandla Ganesh",
-          "character": "",
-          "photo": "/874gkTlQBZRawZbvF28bslX09KJ.jpg"
-        },
-        {
-          "name": "Murali Sharma",
-          "character": "",
-          "photo": "/8m4L7L9lK4Z2YK4Jg97pMbA0Le5.jpg"
-        },
-        {
-          "name": "Getup Srinu",
-          "character": "",
-          "photo": "/xb2lJ213oU3DS6kMkDuqlf7EFeG.jpg"
-        }
-      ],
-      "countries": [
-        "IN"
-      ],
-      "release": {
-        "date": "2027-01-12",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": null,
-      "match": 27,
-      "reasons": [
-        "You like Action & Drama"
-      ]
-    },
-    {
-      "tmdb_id": 1534061,
-      "imdb_id": "tt38066158",
-      "title": "The Young People",
-      "original_title": "The Young People",
-      "tagline": "The kids are not alright.",
-      "overview": "Two school friends drift apart as one starts exhibiting disturbing behavior, turning their relationship sinister.",
-      "poster": "/gIUUujid6FA2knncgdLqftBTvCW.jpg",
-      "backdrop": "/7XaStL45HQ53oScREwqJT5jvadL.jpg",
-      "runtime": null,
-      "genres": [
-        "Horror"
-      ],
-      "category": "horror",
-      "directors": [
-        "Osgood Perkins"
-      ],
-      "writers": [
-        "Osgood Perkins"
-      ],
-      "cast": [
-        {
-          "name": "Lola Tung",
-          "character": "Kitty",
-          "photo": "/gnkrdZniagAbZQcYSoYcADKOQMg.jpg"
-        },
-        {
-          "name": "Nico Parker",
-          "character": "Sue",
-          "photo": "/gt0NJClVSCPCEfcPgcLj3f85uLa.jpg"
-        },
-        {
-          "name": "Lily Collias",
-          "character": "",
-          "photo": "/cy7BAIoU9PVvaADzaHb8Uykelhq.jpg"
-        },
-        {
-          "name": "Heather Graham",
-          "character": "Kitty’s Mom",
-          "photo": "/avYdNkeg1oTvmrNJbFDcTlBCkKs.jpg"
-        },
-        {
-          "name": "Nicole Kidman",
-          "character": "",
-          "photo": "/zR2319gcYHvCJTVQahxnSPfWEBN.jpg"
-        },
-        {
-          "name": "Johnny Knoxville",
-          "character": "",
-          "photo": "/7XDKsHsLC4uNYaGsuWG1tQXWRnu.jpg"
-        },
-        {
-          "name": "Tatiana Maslany",
-          "character": "",
-          "photo": "/mVdss3kBhKiWYWFFcrdOSAAfwC0.jpg"
-        },
-        {
-          "name": "Lexi Minetree",
-          "character": "Athena",
-          "photo": "/3WtXFA7rV6iU2nms1EY2yjNOhAZ.jpg"
-        }
-      ],
-      "countries": [
-        "US",
-        "CA"
-      ],
-      "release": {
-        "date": "2027-08-19",
-        "type": "Release",
-        "where": "World"
-      },
-      "trailer": null,
-      "match": 27,
-      "reasons": [
-        "You like Horror",
-        "Themes: friendship, friends"
       ]
     }
   ]
