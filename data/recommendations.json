@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T12:17:36.417Z",
+  "generated": "2027-01-01T12:46:19.057Z",
   "horror": [
     {
       "tmdb_id": 60159,
@@ -29,25 +29,26 @@
         28,
         27
       ],
-      "vote": 7.311,
-      "score": 3.4618,
+      "vote": 7.307,
+      "score": 3.4614000000000003,
       "because": [
         "Godzilla Minus Zero",
         "Godzilla Minus One"
       ]
     },
     {
-      "tmdb_id": 340382,
-      "title": "Attack on Titan II: End of the World",
-      "year": "2015",
-      "poster": "/l9cJ5PKEkVJb6YUCiURtcMbTQ5D.jpg",
+      "tmdb_id": 39468,
+      "title": "Godzilla vs. Megaguirus",
+      "year": "2000",
+      "poster": "/2KTmuhq1KJOsBBC0yK22sWZ6IX5.jpg",
       "genre_ids": [
-        27,
+        28,
         878,
-        28
+        53,
+        27
       ],
-      "vote": 6.362,
-      "score": 3.2724,
+      "vote": 6.665,
+      "score": 3.333,
       "because": [
         "Godzilla Minus Zero",
         "Godzilla Minus One"
@@ -71,6 +72,20 @@
       ]
     },
     {
+      "tmdb_id": 9552,
+      "title": "The Exorcist",
+      "year": "1973",
+      "poster": "/5x0CeVHJI8tcDx8tUUwYHQSNILq.jpg",
+      "genre_ids": [
+        27
+      ],
+      "vote": 7.748,
+      "score": 1.7748,
+      "because": [
+        "The Conjuring"
+      ]
+    },
+    {
       "tmdb_id": 10331,
       "title": "Night of the Living Dead",
       "year": "1968",
@@ -79,8 +94,8 @@
         27,
         878
       ],
-      "vote": 7.6,
-      "score": 1.76,
+      "vote": 7.601,
+      "score": 1.7601,
       "because": [
         "The Conjuring"
       ]
@@ -94,8 +109,8 @@
         27,
         53
       ],
-      "vote": 7.5,
-      "score": 1.75,
+      "vote": 7.49,
+      "score": 1.749,
       "because": [
         "The Conjuring"
       ]
@@ -133,21 +148,6 @@
       ]
     },
     {
-      "tmdb_id": 49018,
-      "title": "Insidious",
-      "year": "2011",
-      "poster": "/tmlDFIUpGRKiuWm9Ixc6CYDk4y0.jpg",
-      "genre_ids": [
-        27,
-        53
-      ],
-      "vote": 7,
-      "score": 1.7,
-      "because": [
-        "The Conjuring"
-      ]
-    },
-    {
       "tmdb_id": 1084199,
       "title": "Companion",
       "year": "2025",
@@ -157,10 +157,25 @@
         878,
         53
       ],
-      "vote": 6.98,
-      "score": 1.698,
+      "vote": 6.981,
+      "score": 1.6981,
       "because": [
         "Clayface"
+      ]
+    },
+    {
+      "tmdb_id": 49018,
+      "title": "Insidious",
+      "year": "2011",
+      "poster": "/tmlDFIUpGRKiuWm9Ixc6CYDk4y0.jpg",
+      "genre_ids": [
+        27,
+        53
+      ],
+      "vote": 6.958,
+      "score": 1.6958,
+      "because": [
+        "The Conjuring"
       ]
     },
     {
@@ -171,10 +186,26 @@
       "genre_ids": [
         27
       ],
-      "vote": 6.938,
-      "score": 1.6938,
+      "vote": 6.939,
+      "score": 1.6939,
       "because": [
         "The Conjuring"
+      ]
+    },
+    {
+      "tmdb_id": 9599,
+      "title": "The Blob",
+      "year": "1988",
+      "poster": "/n6nT4SMY6fLozm7AuGySpXUmjry.jpg",
+      "genre_ids": [
+        27,
+        878,
+        53
+      ],
+      "vote": 6.9,
+      "score": 1.69,
+      "because": [
+        "Resident Evil"
       ]
     },
     {
@@ -187,8 +218,8 @@
         878,
         27
       ],
-      "vote": 6.9,
-      "score": 1.69,
+      "vote": 6.881,
+      "score": 1.6881,
       "because": [
         "Clayface"
       ]
@@ -202,8 +233,8 @@
         27,
         53
       ],
-      "vote": 6.707,
-      "score": 1.6707,
+      "vote": 6.706,
+      "score": 1.6706,
       "because": [
         "The Conjuring"
       ]
@@ -284,38 +315,6 @@
       "because": [
         "The Conjuring"
       ]
-    },
-    {
-      "tmdb_id": 1141182,
-      "title": "Die Alone",
-      "year": "2024",
-      "poster": "/dQdIj2OYELhLzECWONY932wGRxA.jpg",
-      "genre_ids": [
-        27,
-        53,
-        878
-      ],
-      "vote": 6.4,
-      "score": 1.6400000000000001,
-      "because": [
-        "Resident Evil"
-      ]
-    },
-    {
-      "tmdb_id": 1577,
-      "title": "Resident Evil: Apocalypse",
-      "year": "2004",
-      "poster": "/qZkjglcHFEy58KZeFRMXtTLGeWd.jpg",
-      "genre_ids": [
-        27,
-        28,
-        878
-      ],
-      "vote": 6.377,
-      "score": 1.6377,
-      "because": [
-        "Resident Evil"
-      ]
     }
   ],
   "animation": [
@@ -348,8 +347,8 @@
         10751,
         14
       ],
-      "vote": 8.803,
-      "score": 1.8803,
+      "vote": 8.802,
+      "score": 1.8801999999999999,
       "because": [
         "Wildwood"
       ]
@@ -382,8 +381,8 @@
         12,
         878
       ],
-      "vote": 8.344,
-      "score": 1.8344,
+      "vote": 8.3,
+      "score": 1.83,
       "because": [
         "Spider-Man: Beyond the Spider-Verse"
       ]
@@ -416,8 +415,8 @@
         35,
         10751
       ],
-      "vote": 7.832,
-      "score": 1.7832,
+      "vote": 7.831,
+      "score": 1.7831000000000001,
       "because": [
         "Wildwood"
       ]
@@ -539,27 +538,10 @@
         12,
         878
       ],
-      "vote": 7.058,
-      "score": 1.7058,
+      "vote": 7.055,
+      "score": 1.7055,
       "because": [
         "Spider-Man: Beyond the Spider-Verse"
-      ]
-    },
-    {
-      "tmdb_id": 610445,
-      "title": "Mosley",
-      "year": "2019",
-      "poster": "/tozlkmWRBT7orZIVnX6nSs7QQbI.jpg",
-      "genre_ids": [
-        16,
-        10751,
-        12,
-        14
-      ],
-      "vote": 6.9,
-      "score": 1.69,
-      "because": [
-        "Wildwood"
       ]
     },
     {
@@ -615,24 +597,6 @@
       ]
     },
     {
-      "tmdb_id": 280217,
-      "title": "The Lego Movie 2: The Second Part",
-      "year": "2019",
-      "poster": "/QTESAsBVZwjtGJNDP7utiGV37z.jpg",
-      "genre_ids": [
-        28,
-        12,
-        16,
-        35,
-        10751
-      ],
-      "vote": 6.631,
-      "score": 1.6631,
-      "because": [
-        "Sonic the Hedgehog 4"
-      ]
-    },
-    {
       "tmdb_id": 10539,
       "title": "James and the Giant Peach",
       "year": "1996",
@@ -650,6 +614,24 @@
       ]
     },
     {
+      "tmdb_id": 280217,
+      "title": "The Lego Movie 2: The Second Part",
+      "year": "2019",
+      "poster": "/QTESAsBVZwjtGJNDP7utiGV37z.jpg",
+      "genre_ids": [
+        28,
+        12,
+        16,
+        35,
+        10751
+      ],
+      "vote": 6.6,
+      "score": 1.66,
+      "because": [
+        "Sonic the Hedgehog 4"
+      ]
+    },
+    {
       "tmdb_id": 116711,
       "title": "Epic",
       "year": "2013",
@@ -660,10 +642,27 @@
         10751,
         14
       ],
-      "vote": 6.6,
-      "score": 1.66,
+      "vote": 6.573,
+      "score": 1.6573,
       "because": [
         "Wildwood"
+      ]
+    },
+    {
+      "tmdb_id": 284274,
+      "title": "Iron Man & Captain America: Heroes United",
+      "year": "2014",
+      "poster": "/CX7eRlaxFXiW3UGQBdQUoSVZRi.jpg",
+      "genre_ids": [
+        12,
+        16,
+        28,
+        878
+      ],
+      "vote": 6.431,
+      "score": 1.6431,
+      "because": [
+        "Spider-Man: Beyond the Spider-Verse"
       ]
     }
   ],
@@ -696,7 +695,7 @@
         28
       ],
       "vote": 7.606,
-      "score": 3.5212,
+      "score": 3.5210999999999997,
       "because": [
         "Spider-Man: Brand New Day",
         "Avengers: Doomsday"
@@ -717,6 +716,23 @@
       "because": [
         "Spider-Man: Brand New Day",
         "Avengers: Doomsday"
+      ]
+    },
+    {
+      "tmdb_id": 12636,
+      "title": "Godzilla Against MechaGodzilla",
+      "year": "2002",
+      "poster": "/Kg6J3qyf80cwnKkv1YorSjkNaK.jpg",
+      "genre_ids": [
+        28,
+        878,
+        53
+      ],
+      "vote": 7.4,
+      "score": 3.48,
+      "because": [
+        "Godzilla Minus Zero",
+        "Godzilla Minus One"
       ]
     },
     {
@@ -762,8 +778,8 @@
         878,
         28
       ],
-      "vote": 6.855,
-      "score": 3.3708,
+      "vote": 6.853,
+      "score": 3.3706,
       "because": [
         "Godzilla Minus Zero",
         "Godzilla Minus One"
@@ -779,8 +795,8 @@
         12,
         878
       ],
-      "vote": 6.846,
-      "score": 3.3684000000000003,
+      "vote": 6.838,
+      "score": 3.3676,
       "because": [
         "Godzilla Minus Zero",
         "Godzilla Minus One"
@@ -813,8 +829,8 @@
         12,
         878
       ],
-      "vote": 6.176,
-      "score": 3.2352999999999996,
+      "vote": 6.177,
+      "score": 3.2354,
       "because": [
         "Spider-Man: Brand New Day",
         "Avengers: Doomsday"
@@ -830,11 +846,28 @@
         878,
         28
       ],
-      "vote": 6.1,
-      "score": 3.2199999999999998,
+      "vote": 6.096,
+      "score": 3.2192,
       "because": [
         "Dune: Part Three",
         "The Hunger Games: Sunrise on the Reaping"
+      ]
+    },
+    {
+      "tmdb_id": 141052,
+      "title": "Justice League",
+      "year": "2017",
+      "poster": "/eifGNCSDuxJeS1loAXil5bIGgvC.jpg",
+      "genre_ids": [
+        28,
+        12,
+        878
+      ],
+      "vote": 6.1,
+      "score": 3.2159999999999997,
+      "because": [
+        "Spider-Man: Brand New Day",
+        "Avengers: Doomsday"
       ]
     },
     {
@@ -863,26 +896,10 @@
         53,
         878
       ],
-      "vote": 8.182,
-      "score": 1.8182,
+      "vote": 8.183,
+      "score": 1.8183,
       "because": [
         "Clayface"
-      ]
-    },
-    {
-      "tmdb_id": 24428,
-      "title": "The Avengers",
-      "year": "2012",
-      "poster": "/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg",
-      "genre_ids": [
-        878,
-        28,
-        12
-      ],
-      "vote": 8.09,
-      "score": 1.809,
-      "because": [
-        "Spider-Man: Brand New Day"
       ]
     },
     {
@@ -895,8 +912,8 @@
         12,
         878
       ],
-      "vote": 7.9,
-      "score": 1.79,
+      "vote": 7.941,
+      "score": 1.7941,
       "because": [
         "Spider-Man: Brand New Day"
       ]
@@ -909,8 +926,8 @@
       "genre_ids": [
         99
       ],
-      "vote": 7.826,
-      "score": 1.7826,
+      "vote": 7.824,
+      "score": 1.7824,
       "because": [
         "You Can See Everything"
       ]
@@ -941,8 +958,8 @@
         12,
         878
       ],
-      "vote": 7.649,
-      "score": 1.7649,
+      "vote": 7.65,
+      "score": 1.7650000000000001,
       "because": [
         "Spider-Man: Brand New Day"
       ]
@@ -978,22 +995,6 @@
       "score": 1.7541,
       "because": [
         "Avengers: Doomsday"
-      ]
-    },
-    {
-      "tmdb_id": 500664,
-      "title": "Upgrade",
-      "year": "2018",
-      "poster": "/ivSTLNOWNhMKBxBR9NaFHkeleEH.jpg",
-      "genre_ids": [
-        28,
-        53,
-        878
-      ],
-      "vote": 7.511,
-      "score": 1.7511,
-      "because": [
-        "Clayface"
       ]
     }
   ],
@@ -1070,7 +1071,7 @@
     },
     {
       "tmdb_id": 46195,
-      "title": "Monogatari",
+      "title": "MONOGATARI Series",
       "year": "2009",
       "poster": "/zCEjjb1NH3LLsWeZx47wOeqkezf.jpg",
       "genre_ids": [
@@ -1132,9 +1133,9 @@
         9648,
         80
       ],
-      "vote": 7.848,
+      "vote": 7.846,
       "media": "tv",
-      "score": 1.7848,
+      "score": 1.7846,
       "because": [
         "Fool Night"
       ]
@@ -1176,19 +1177,19 @@
       ]
     },
     {
-      "tmdb_id": 31718,
-      "title": "Darker than Black",
-      "year": "2007",
-      "poster": "/mPvVMKMsQGCV6dlLAtCKT9CsSWN.jpg",
+      "tmdb_id": 99624,
+      "title": "The 8th Son? Are You Kidding Me?",
+      "year": "2020",
+      "poster": "/vczlgbCyJPIzjhyyiI9mGVL1gTg.jpg",
       "genre_ids": [
         16,
         10759,
         10765,
-        9648
+        35
       ],
-      "vote": 7.586,
+      "vote": 7.5,
       "media": "tv",
-      "score": 1.7586,
+      "score": 1.75,
       "because": [
         "Spirit Circle"
       ]
@@ -1204,29 +1205,11 @@
         10765,
         9648
       ],
-      "vote": 7.496,
+      "vote": 7.5,
       "media": "tv",
-      "score": 1.7496,
+      "score": 1.75,
       "because": [
         "Fool Night"
-      ]
-    },
-    {
-      "tmdb_id": 209649,
-      "title": "Am I Actually the Strongest?",
-      "year": "2023",
-      "poster": "/og42meOPOiq37wUSfQV0lqb1U0Q.jpg",
-      "genre_ids": [
-        16,
-        35,
-        10759,
-        10765
-      ],
-      "vote": 7.3,
-      "media": "tv",
-      "score": 1.73,
-      "because": [
-        "Spirit Circle"
       ]
     },
     {
@@ -1348,6 +1331,25 @@
       "score": 1.68,
       "because": [
         "Fool Night"
+      ]
+    },
+    {
+      "tmdb_id": 13915,
+      "title": "Lunar Legend Tsukihime",
+      "year": "2003",
+      "poster": "/cUCAzXjLXg4Zr2NP03fYtxmCYsR.jpg",
+      "genre_ids": [
+        16,
+        18,
+        10765,
+        10759,
+        9648
+      ],
+      "vote": 6.7,
+      "media": "tv",
+      "score": 1.67,
+      "because": [
+        "Spirit Circle"
       ]
     }
   ]

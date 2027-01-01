@@ -2,6 +2,13 @@
   "alerts": [
     {
       "kind": "home",
+      "text": "🇨🇭 \"Resident Evil\" new in CH: Apple TV Store (rent)",
+      "link": "https://www.themoviedb.org/movie/1423191-resident-evil/watch?locale=CH",
+      "imdb_id": "tt35538033",
+      "date": "2027-01-01T12:46:16.764Z"
+    },
+    {
+      "kind": "home",
       "text": "🇨🇭 \"Resident Evil\" new in CH: Rakuten TV (rent), Amazon Video (rent)",
       "link": "https://www.themoviedb.org/movie/1423191-resident-evil/watch?locale=CH",
       "imdb_id": "tt35538033",
